@@ -252,7 +252,7 @@ def sc_home():
     belt(s, 380, 860, G - 120)
     for x in (420, 520, 780):
         card(s, x, G - 160, "answer", w=82)
-    gate(s, 620, stroke=RUST)
+    gate(s, 620)
     desk_top = desk(s, 920, 220)
     screen(s, 960, desk_top - 120, 150, 120, ["Is this safe", "to send?"])
     s.person(900, G, 1.25, arm=(30, -40))
@@ -433,6 +433,24 @@ def sc_l8():
     return s.done("Power lines cross the land to a data center full of racks; the line into the building is marked; a cooling tower draws water from a river; houses and people stand nearby.")
 
 
+def hero_home():
+    """A compact, text-free version of the home drawing for the first screen: training racks, answers on a belt
+    through the outside check (the one rust thing), and a person reading at a desk. Its words are in the caption."""
+    s = S.Sheet("hero-home", "From training to an answer on a screen", w=600, h=520, frame=False)
+    s.add(f'<rect width="600" height="{G}" fill="{s.pat("grid")}" opacity=".5"/>')
+    s.ground(G, x0=0, x1=600)
+    rack(s, 24, w=56, h=200); rack(s, 88, w=56, h=200); rack(s, 152, w=56, h=170)
+    belt(s, 222, 470, G - 120)
+    for x in (236, 284):
+        doc(s, x, G - 176, 40, 52, 3)
+    gate(s, 334, w=100, h=240, stroke=RUST)
+    t = desk(s, 470, 120)
+    screen(s, 484, t - 92, 92, 92, [])
+    s.person(560, G, 1.15, face=-1, arm=(30, -40))
+    sc = s.done("Racks of chips train a model; its answers ride a belt through a separate outside check; a person reads them at a desk.")
+    return sc.svg.replace('viewBox="0 0 600 520"', 'viewBox="0 190 600 320"')
+
+
 SCENES = {"home": sc_home, "laws-of-thought-symbolic-connectionist": sc_l1, "ingredients-of-intelligence-memory-abstraction": sc_l2,
           "building-frontier-ai-scaling-reasoning": sc_l3, "ai-alignment-post-training-jailbreaks": sc_l4,
           "ai-and-human-knowledge-learning-commons": sc_l5, "ai-as-social-actor-socioaffective-sycophancy": sc_l6,
@@ -456,4 +474,4 @@ def icon(slug, size=40):
     g = one_rust((KIT / "glyphs" / "more" / f"{ICONS[slug]}.svg").read_text().strip(), None)
     # line icons follow the text colour, so they show in both themes
     g = re.sub(r'(stroke|fill)="#[0-9A-Fa-f]{6}"', r'\1="currentColor"', g)
-    return g.replace("<svg ", f'<svg width="{size}" height="{size}" role="img" aria-label="" style="color:var(--ink,currentColor)" ', 1)
+    return g.replace("<svg ", f'<svg width="{size}" height="{size}" role="img" aria-label="" style="stroke:currentColor;color:inherit" ', 1)
