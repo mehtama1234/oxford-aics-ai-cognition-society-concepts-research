@@ -5,66 +5,66 @@
   "domain_id": "oxford-aics-ai-cognition-society-concepts-research",
   "title": "Why did distributed neural networks beat hand-written logic rules on everyday language?",
   "question_and_purpose": "Why did distributed neural networks beat hand-written logic rules on everyday language?",
-  "prior_understanding": "Assumes zero prior background in Artificial Intelligence (AI), psychology, or economics.",
+  "prior_understanding": "You need no prior training in Artificial Intelligence (AI), psychology or economics.",
   "everyday_words": [
     "rules",
     "weights",
     "patterns",
     "errors"
   ],
-  "layer_1_plain_answer": "Hand-written rules break on messy everyday speech. Layered numeric networks learn word patterns directly from large text examples.",
+  "layer_1_plain_answer": "Rules written by hand break on messy everyday speech. Some programs instead learn word patterns from huge amounts of example text. These programs cope with typos, slang and new ways of saying things.",
   "why_ladder": {
-    "what_changed": "Early thinkers from Leibniz and Boole to symbolic AI engineers wrote explicit logic rules, while connectionists trained layered numeric networks to predict words from data.",
-    "why_it_helps": "Distributed numeric representations capture fuzzy word meaning, context, and rare phrasing that fixed grammar trees fail to enumerate.",
-    "why_that_matters": "Modern language models handle real ambiguity that decades of hand-coded grammar rules could not cover.",
+    "what_changed": "Early thinkers, from Leibniz and Boole to symbolic AI engineers, wrote out explicit logic rules. Symbolic AI means programs built from such hand-written rules. Connectionists took another path. They trained layered networks of numbers to predict words from data.",
+    "why_it_helps": "In a network, each word is stored as many numbers spread across it (a distributed representation). These numbers capture fuzzy word meaning, context and rare phrasing. Fixed grammar trees cannot list all of these cases.",
+    "why_that_matters": "Modern language models handle real ambiguity in language. Decades of hand-coded grammar rules could not cover it.",
     "fundamental_limit": "information",
-    "simple_picture": "A rigid grammar tree rejects any sentence with a typo or slang, while a weighted network scores similarity across many learned word features.",
-    "disproof_test": "Test both a symbolic parser and a neural classifier on clean nested logic versus noisy real-world paraphrases and compare exact accuracy."
+    "simple_picture": "A fixed grammar tree is a set of hand-written rules for how sentences are built. It rejects any sentence with a typo or slang. A trained network instead scores how close a sentence is to many learned word features.",
+    "disproof_test": "Test two programs. One is a symbolic parser, which breaks sentences into parts by fixed rules. The other is a neural classifier, a trained network that sorts text into labels. Use clean, nested logic sentences and noisy real-world rewordings. Compare the exact share each gets right on each set. If the network does not do better on noisy text, the explanation is wrong."
   },
   "familiar_situation": {
-    "example": "A support desk router using fixed keyword rules misses a customer who writes 'screen went dark' instead of 'display failed', whereas a trained text network maps both phrases to the same repair queue.",
-    "what_analogy_does_not_preserve": "Matching nearby phrasing does not guarantee the network obeys strict mathematical or legal logic."
+    "example": "A support desk uses fixed keyword rules to send messages to the right team. A customer writes 'screen went dark' instead of 'display failed'. The rules miss the message. A trained text network sends both phrases to the same repair queue.",
+    "what_analogy_does_not_preserve": "The example shows one kind of wording change only. It does not show tasks that need strict logic. Matching nearby phrasing does not guarantee the network obeys strict mathematical or legal logic."
   },
   "concepts": [
     {
       "word": "rules",
-      "meaning": "Core everyday factor governing The Laws of Thought: Symbolic Rules vs. Neural Networks."
+      "meaning": "Instructions written by people that tell a program exactly what to do. This idea is part of the course topic The Laws of Thought: Symbolic Rules vs. Neural Networks."
     },
     {
       "word": "weights",
-      "meaning": "Key lever engineers and researchers adjust in Lecture 1: The laws of thought."
+      "meaning": "Adjustable numbers in a network that change during training. Engineers and researchers adjust them. They are covered in Lecture 1: The laws of thought."
     }
   ],
   "relationships": [
-    "Replacing fixed syntax rules with learned numeric weights increases coverage on noisy text but removes strict logical guarantees."
+    "Swapping fixed grammar rules for learned number weights covers more noisy text. But it removes strict logical guarantees."
   ],
   "mechanism": [
-    "Convert each input word into a list of learned numbers.",
-    "Pass those numbers through layered weighted sums to predict the next word or label.",
-    "Adjust weights slightly after every wrong prediction across millions of examples."
+    "Turn each input word into a list of learned numbers.",
+    "Pass those numbers through layers of weighted sums to predict the next word or a label.",
+    "After every wrong prediction, adjust the weights slightly. Repeat this across millions of examples."
   ],
-  "boundary": "Pure pattern prediction lacks built-in logical guarantees, so networks can violate simple compositional rules when phrasing shifts outside training text.",
+  "boundary": "Pure pattern prediction has no built-in logical guarantees. So a network can break simple rules for combining parts. This happens when phrasing moves outside its training text.",
   "precise_terms": [
     {
       "term": "Connectionist Neural Network",
-      "plain_anchor": "a layered grid of adjustable numbers trained by reducing prediction error on examples"
+      "plain_anchor": "a layered grid of adjustable numbers, trained by cutting its prediction errors on examples"
     }
   ],
   "evidence": {
     "source": "research/deep-surveys/laws-of-thought-symbolic-connectionist.md",
     "inspection_scope": "selected_sections_read",
-    "what_proof_does_not_establish": "Pinned course lectures and lab simulations measure controlled mechanisms rather than predicting every future social outcome.",
-    "source_sha256": "ea5b1fb13feda0e6399d777daa498eb855f3df7796fedd02a28e58a4e9a27ec5"
+    "what_proof_does_not_establish": "The source is a set of course lecture notes plus this repo's own lab simulations. They show how a mechanism works in controlled settings. They do not predict every future outcome in society. This is a draft; no person has reviewed it yet.",
+    "source_sha256": "8fde641d43bd91a3bafdac7b5d0677803a8297193d31128d3d53c25c45649e09"
   },
   "challenge": "Describe how AI research and cognitive science were shaped by the debate between symbolist and connectionist approaches. Have key controversies been resolved today?",
   "transfer": {
-    "scenario": "A support desk router using fixed keyword rules misses a customer who writes 'screen went dark' instead of 'display failed', whereas a trained text network maps both phrases to the same repair queue.",
-    "question": "How would you test whether information is causing failure in this setting?"
+    "scenario": "A bank uses a trained text model to read fee terms in contracts. One contract says a fee applies 'unless not waived'. The model reads the double negative the wrong way round.",
+    "question": "How would you test whether missing logical structure in what the model learned (information) is causing the failure here?"
   },
   "rubric": {
-    "strong": "Names the exact mechanism, links failure to information, and specifies a concrete disproof test.",
-    "partial": "Describes the surface outcome accurately but omits the physical or cognitive limit causing failure.",
-    "misconception": "Treats short-term benchmark speed or user approval as proof of lasting reliability or safety."
+    "strong": "Says the model learned word patterns, not strict logic rules. Links the failure to information: its training text did not give it the logic of double negatives. Names a test: compare it with a symbolic parser on contract sentences with double negatives.",
+    "partial": "Says the model misread the contract. Does not explain that pattern learning gives no logical guarantee.",
+    "misconception": "Treats right readings of ordinary sentences as proof that the model follows strict logic."
   },
   "revision_data": {
     "version": 1,

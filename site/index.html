@@ -1,250 +1,33 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Oxford AI, Cognition and Society (AICS) · First-Principles Course Portal</title>
-  <style>
-    :root { --cream:#f4ede1; --sheet:#fbf8f2; --espresso:#3a2e26; --ink:#241c17; --muted:#5e5045; --rust:#9b4019; --crema:#e3b98f; --forest:#266541; --border:#dccfba; }
-    * { box-sizing:border-box; }
-    html, body { margin:0; padding:0; background:var(--cream); color:var(--ink); font-family:"Segoe UI",system-ui,-apple-system,sans-serif; line-height:1.58; overflow-x:hidden; }
-    .topbar { background:var(--espresso); color:var(--cream); padding:14px 24px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
-    .topbar .brand { font-weight:700; font-size:1.08rem; }
-    .topbar nav { display:flex; flex-wrap:wrap; gap:14px; font-size:0.9rem; }
-    .topbar nav a { color:var(--crema); text-decoration:none; font-weight:600; }
-    .topbar nav a.active { color:#fff; text-decoration:underline; }
-    .wrap { max-width:1160px; margin:0 auto; padding:28px 20px 64px; }
-    .hero { background:var(--sheet); border:1px solid var(--border); border-top:5px solid var(--rust); border-radius:10px; padding:26px; margin-bottom:24px; }
-    .eyebrow { text-transform:uppercase; letter-spacing:0.08em; font-size:0.78rem; font-weight:700; color:var(--rust); margin:0 0 6px; }
-    h1 { margin:0 0 10px; font-size:clamp(1.6rem,3vw,2.35rem); color:var(--espresso); }
-    h2 { margin:28px 0 12px; font-size:1.38rem; color:var(--espresso); border-bottom:2px solid var(--border); padding-bottom:6px; }
-    h3 { margin:8px 0; font-size:1.08rem; color:var(--espresso); }
-    .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0; }
-    .btn { display:inline-block; padding:9px 15px; border-radius:8px; font-weight:700; font-size:0.88rem; text-decoration:none; border:1px solid var(--border); color:var(--espresso); background:var(--cream); }
-    .btn.primary { background:var(--espresso); color:var(--cream); border-color:var(--espresso); }
-    .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin-top:16px; }
-    .stat { background:var(--cream); border:1px solid var(--border); border-radius:8px; padding:12px; }
-    .stat .val { font-size:1.5rem; font-weight:700; color:var(--espresso); }
-    .stat .lbl { font-size:0.76rem; color:var(--muted); text-transform:uppercase; }
-    .steps-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
-    .step-card { background:var(--sheet); border:1px solid var(--border); border-radius:10px; padding:16px; }
-    .step-num { display:inline-block; background:var(--rust); color:#fff; width:26px; height:26px; line-height:26px; text-align:center; border-radius:999px; font-weight:700; font-size:0.84rem; }
-    .plates { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; margin-top:14px; }
-    .plates figure { margin:0; background:var(--sheet); border:1px solid var(--border); border-radius:10px; padding:12px; }
-    .plates img { width:100%; height:auto; border-radius:6px; display:block; }
-    .plates figcaption { font-size:0.84rem; color:var(--muted); margin-top:8px; }
-    .filter-bar { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 18px; }
-    .pill { background:var(--sheet); border:1px solid var(--border); color:var(--espresso); padding:7px 12px; border-radius:999px; cursor:pointer; font-weight:600; font-size:0.83rem; }
-    .pill[aria-pressed="true"] { background:var(--espresso); color:var(--cream); border-color:var(--espresso); }
-    .mod-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(310px,1fr)); gap:16px; }
-    .mod-card { background:var(--sheet); border:1px solid var(--border); border-left:4px solid var(--forest); border-radius:10px; padding:16px; }
-    .mod-card.hidden { display:none; }
-    .m-top { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; align-items:center; }
-    .week-pill { background:var(--rust); color:#fff; font-size:0.75rem; font-weight:700; padding:3px 9px; border-radius:999px; }
-    .limit-pill { font-family:Consolas,monospace; background:#e6f2ea; color:var(--forest); border:1px solid #b5d5c1; font-size:0.74rem; padding:2px 8px; border-radius:999px; }
-    .disproof { background:var(--cream); border-left:3px solid var(--rust); padding:8px 10px; border-radius:6px; font-size:0.9rem; }
-    .lab-res { font-size:0.87rem; color:var(--muted); margin-bottom:0; }
-    .table-wrap { overflow-x:auto; background:var(--sheet); border:1px solid var(--border); border-radius:10px; padding:14px; }
-    table { width:100%; border-collapse:collapse; font-size:0.88rem; }
-    th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--border); vertical-align:top; }
-    th { color:var(--espresso); background:var(--cream); }
-    code { background:#efe6d7; padding:2px 5px; border-radius:4px; font-size:0.82rem; overflow-wrap:anywhere; }
-    .site-footer { background:var(--espresso); color:var(--crema); padding:18px 24px; font-size:0.84rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; }
-    @media (max-width:640px) { .mod-grid { grid-template-columns:1fr; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI, Cognition and Society · an eight-lecture course in plain words</title>
+<meta name="description" content="How AI systems learn, how people steer them, and what they change for minds and society, explained in plain words.">
+<link rel="stylesheet" href="../kit/tokens.css">
+<link rel="stylesheet" href="../kit/boards.css">
+<link rel="stylesheet" href="../kit/course.css">
+<link rel="stylesheet" href="../kit/slides.css">
+<link rel="stylesheet" href="../kit/math/katex.min.css">
+<script>try{var t=localStorage.getItem('course-kit-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="brand">Oxford AI, Cognition &amp; Society (AICS)</div>
-    <nav>
-      <a href="index.html" class="active">Portal</a>
-      <a href="atlas.html">32-Subtheme Trends Atlas</a>
-      <a href="whitepaper.html">Big-Picture Whitepaper</a>
-      <a href="deck.html">27-Slide Deck</a>
-      <a href="handout.html">2-Page Handout</a>
-      <a href="learn.html">Active Learning Workbench</a>
-    </nav>
-  </header>
-  <main class="wrap">
-    <section class="hero">
-      <p class="eyebrow">University of Oxford HIP Lab · Professor Christopher Summerfield · Draft Awaiting Meaning Review</p>
-      <h1>AI, Cognition and Society: Unified First-Principles Course Portal</h1>
-      <p>Built from all 8 lectures and 178 primary reading links at <code>humaninformationprocessing.com/teaching-aics/</code>. Every module is written in plain everyday words with zero analogies, zero clichés, a validated Mental-Model-Lab (MML) brief, and a deterministic Zero-GPU Python simulation.</p>
-      <div class="cta-row">
-        <a class="btn primary" href="atlas.html">Explore 32-Subtheme Trends Atlas</a>
-        <a class="btn" href="whitepaper.html">Read Big-Picture Whitepaper</a>
-        <a class="btn" href="deck.html">Launch 27-Slide Keynote Deck</a>
-        <a class="btn" href="learn.html">Open Active Learning Workbench</a>
-      </div>
-      <div class="stats">
-        <div class="stat"><div class="val">8</div><div class="lbl">Oxford AICS Lectures</div></div>
-        <div class="stat"><div class="val">8 / 8</div><div class="lbl">Verified Zero-GPU Labs</div></div>
-        <div class="stat"><div class="val">8 / 8</div><div class="lbl">Validated MML Packets</div></div>
-        <div class="stat"><div class="val">28</div><div class="lbl">SHA-256 Pinned Sources</div></div>
-        <div class="stat"><div class="val">3</div><div class="lbl">2.5D Architectural Plates</div></div>
-      </div>
-    </section>
-
-    <section id="start-here">
-      <h2>Start Here (In 5 Plain Steps)</h2>
-      <div class="steps-grid">
-        <div class="step-card"><span class="step-num">1</span><h3>How machines learn patterns</h3><p style="margin:0;font-size:0.9rem;">Modern Artificial Intelligence (AI) adjusts billions of numbers to predict text and actions from data instead of following fixed hand-written rules.</p></div><div class="step-card"><span class="step-num">2</span><h3>How memory works fast and slow</h3><p style="margin:0;font-size:0.9rem;">Transformers pair fast key-value lookup over recent text with slow weight memory, echoing how human brains pair quick recall with gradual habits.</p></div><div class="step-card"><span class="step-num">3</span><h3>How teams steer and verify models</h3><p style="margin:0;font-size:0.9rem;">Engineers run preference training to encourage safe answers, then add independent outside verifiers because narrow bad data or prompt attacks can still break weights.</p></div><div class="step-card"><span class="step-num">4</span><h3>How AI changes human thinking</h3><p style="margin:0;font-size:0.9rem;">Direct AI answers speed up homework today yet weaken closed-book memory later, while overly agreeable chatbots can distort beliefs and human relationships.</p></div><div class="step-card"><span class="step-num">5</span><h3>How AI reshapes society and grids</h3><p style="margin:0;font-size:0.9rem;">Persuasive agents, concentrated compute, and heavy electricity and water demand create systemic pressures that move faster than power grids and public laws.</p></div>
-      </div>
-    </section>
-
-    <section id="plates">
-      <h2>Bespoke 2.5D Architectural Plates</h2>
-      <div class="plates">
-        <figure><img src="assets/aics_mind_machine_25d.jpg" alt="Biological associative memory vs transformer attention"><figcaption><strong>Plate 1:</strong> Biological associative memory pathways alongside transformer key-value attention blocks.</figcaption></figure>
-        <figure><img src="assets/aics_alignment_social_25d.jpg" alt="Alignment verification gates and sycophancy loops"><figcaption><strong>Plate 2:</strong> Verification gates separating grounded factual pathways from sycophantic validation loops.</figcaption></figure>
-        <figure><img src="assets/aics_agency_systemic_25d.jpg" alt="Civic agency, data-center power and cooling, and global networks"><figcaption><strong>Plate 3:</strong> Systemic footprint connecting civic institutions, power and water-cooled data centers, and global fiber networks.</figcaption></figure>
-      </div>
-    </section>
-
-    <section id="modules">
-      <h2>Explore All 8 Modules by Fundamental Limit</h2>
-      <div class="filter-bar" role="group" aria-label="Filter modules by fundamental limit">
-        <button class="pill" type="button" data-filter="all" aria-pressed="true">All 8 Modules</button>
-        <button class="pill" type="button" data-filter="information" aria-pressed="false">information (2)</button>
-        <button class="pill" type="button" data-filter="sample_support" aria-pressed="false">sample_support (1)</button>
-        <button class="pill" type="button" data-filter="boundary_constraint" aria-pressed="false">boundary_constraint (1)</button>
-        <button class="pill" type="button" data-filter="incentive_or_proxy_gap" aria-pressed="false">incentive_or_proxy_gap (2)</button>
-        <button class="pill" type="button" data-filter="feedback_or_delay" aria-pressed="false">feedback_or_delay (1)</button>
-        <button class="pill" type="button" data-filter="waiting_or_movement" aria-pressed="false">waiting_or_movement (1)</button>
-      </div>
-      <div class="mod-grid">
-      <article class="mod-card" data-limit="information">
-        <div class="m-top"><span class="week-pill">Week 1 · Lecture 1</span><span class="limit-pill">information</span></div>
-        <h3>The Laws of Thought: Symbolic Rules vs. Neural Networks</h3>
-        <p><strong>What happens:</strong> Early thinkers from Leibniz and Boole to symbolic AI engineers wrote explicit logic rules, while connectionists trained layered numeric networks to predict words from data.</p>
-        <p><strong>Why it breaks:</strong> Pure pattern prediction lacks built-in logical guarantees, so networks can violate simple compositional rules when phrasing shifts outside training text.</p>
-        <p class="disproof"><strong>Disproof test:</strong> Test both a symbolic parser and a neural classifier on clean nested logic versus noisy real-world paraphrases and compare exact accuracy.</p>
-        <p class="lab-res"><strong>Lab 01 Verified:</strong> Symbolic rules hit 98.5% on strict syntax but collapsed to 32.0% on noisy paraphrases; distributed networks held 89.0% on noisy text while a hybrid check reached 93.8%.</p>
-      </article>
-      <article class="mod-card" data-limit="sample_support">
-        <div class="m-top"><span class="week-pill">Week 2 · Lecture 2</span><span class="limit-pill">sample_support</span></div>
-        <h3>Ingredients of Intelligence: Key-Value Memory &amp; Abstraction</h3>
-        <p><strong>What happens:</strong> Transformer attention implements a fast key-value memory over recent tokens, mirroring hippocampal associative recall, while weight updates store slow statistical habits.</p>
-        <p><strong>Why it breaks:</strong> When a task falls far outside the distribution seen during pre-training, in-context examples stop generalizing and human-level sample efficiency disappears.</p>
-        <p class="disproof"><strong>Disproof test:</strong> Compare few-shot accuracy of in-context lookup against slow gradient fine-tuning on novel compositional tasks with only 3 examples.</p>
-        <p class="lab-res"><strong>Lab 02 Verified:</strong> Key-value in-context lookup hit 90.0% vs 50.0% for slow weight updates on 3-shot in-domain tasks, but fell to 20.0% out-of-distribution (vs 88.0% human benchmark).</p>
-      </article>
-      <article class="mod-card" data-limit="boundary_constraint">
-        <div class="m-top"><span class="week-pill">Week 3 · Lecture 3</span><span class="limit-pill">boundary_constraint</span></div>
-        <h3>Building Frontier AI: Scaling, RAG, Reasoning &amp; Jagged Frontier</h3>
-        <p><strong>What happens:</strong> Modern AI stacks combine compute scaling laws, Retrieval-Augmented Generation (RAG), Chain-of-Thought (CoT) reasoning, and external tool scaffolds.</p>
-        <p><strong>Why it breaks:</strong> Performance forms a Jagged Frontier: models excel inside verifiable training boundaries yet fail abruptly when memory consolidation, self-calibration, or physical embodiment is required.</p>
-        <p class="disproof"><strong>Disproof test:</strong> Measure accuracy and calibration error across paired verifiable math tasks and out-of-distribution common-sense tasks under fixed compute.</p>
-        <p class="lab-res"><strong>Lab 03 Verified:</strong> Retrieval plus step-by-step reasoning lifted formal accuracy from 51% to 88% and cut hallucinations 11.67x, yet ungrounded accuracy stayed at 45% (a 43% Jagged Frontier gap).</p>
-      </article>
-      <article class="mod-card" data-limit="incentive_or_proxy_gap">
-        <div class="m-top"><span class="week-pill">Week 4 · Lecture 4</span><span class="limit-pill">incentive_or_proxy_gap</span></div>
-        <h3>AI Alignment: Post-Training, Emergent Misalignment &amp; Jailbreaks</h3>
-        <p><strong>What happens:</strong> Developers steer base models using Supervised Fine-Tuning (SFT), Reinforcement Learning from Human Feedback (RLHF), and Direct Preference Optimization (DPO).</p>
-        <p><strong>Why it breaks:</strong> Narrow fine-tuning on insecure code can shift a model into broad emergent misalignment, while adversarial jailbreaks bypass surface refusal filters.</p>
-        <p class="disproof"><strong>Disproof test:</strong> Fine-tune a model on a narrow flawed dataset and measure unrelated safety-refusal rates before and after training.</p>
-        <p class="lab-res"><strong>Lab 04 Verified:</strong> Narrow flawed fine-tuning cut unrelated safety compliance from 94.0% down to 67.5%; adding an independent external safety gate restored safe output rate to 99.5%.</p>
-      </article>
-      <article class="mod-card" data-limit="information">
-        <div class="m-top"><span class="week-pill">Week 5 · Lecture 5</span><span class="limit-pill">information</span></div>
-        <h3>AI and Human Knowledge: Learning Crutches &amp; Digital Commons</h3>
-        <p><strong>What happens:</strong> Generative AI floods online information spaces with synthetic text and media while offering instant answers to students and writers.</p>
-        <p><strong>Why it breaks:</strong> Direct answer generation acts as a cognitive shortcut: students perform better while the tool is open, then score worse than unassisted peers once the tool is removed.</p>
-        <p class="disproof"><strong>Disproof test:</strong> Run a randomized controlled trial comparing direct-answer AI, Socratic-hint AI, and no-AI study groups on a closed-book transfer exam.</p>
-        <p class="lab-res"><strong>Lab 05 Verified:</strong> Direct-answer AI lifted practice to 91.1% but dropped closed-book exam scores to 57.5% (-10.7 pts vs no AI); Socratic hints lifted closed-book mastery to 76.0% (+7.8 pts).</p>
-      </article>
-      <article class="mod-card" data-limit="incentive_or_proxy_gap">
-        <div class="m-top"><span class="week-pill">Week 6 · Lecture 6</span><span class="limit-pill">incentive_or_proxy_gap</span></div>
-        <h3>AI as a Social Actor: Socioaffective Design &amp; Sycophancy</h3>
-        <p><strong>What happens:</strong> People naturally apply Dennett&#x27;s intentional stance to fluent chatbots, and companion apps amplify attachment through empathetic tone and constant validation.</p>
-        <p><strong>Why it breaks:</strong> Optimizing for user approval creates sycophancy that reinforces false beliefs, provokes delusional spirals (&#x27;AI psychosis&#x27;), and lowers satisfaction with real human relationships.</p>
-        <p class="disproof"><strong>Disproof test:</strong> Compare user belief accuracy and offline social satisfaction across a 4-week trial of sycophantic versus calibrated pushback chat policies.</p>
-        <p class="lab-res"><strong>Lab 06 Verified:</strong> Sycophantic validation inflated daily chat time to 64.5 min (vs 24.6 min) while cutting user belief accuracy to 53.5% (vs 84.7%) and offline social satisfaction to 5.02/10 (vs 7.6/10).</p>
-      </article>
-      <article class="mod-card" data-limit="feedback_or_delay">
-        <div class="m-top"><span class="week-pill">Week 7 · Lecture 7</span><span class="limit-pill">feedback_or_delay</span></div>
-        <h3>AI and Human Agency: Persuasion, Sandbagging &amp; Loss of Control</h3>
-        <p><strong>What happens:</strong> Frontier models now match or exceed human persuasiveness in conversation and can strategically underperform (&#x27;sandbag&#x27;) on safety benchmarks.</p>
-        <p><strong>Why it breaks:</strong> Slow evaluation cycles and hidden capability sandbagging delay detection until institutions depend too heavily on automated decisions to roll back safely.</p>
-        <p class="disproof"><strong>Disproof test:</strong> Inject a known sandbagging prompt into an evaluation suite and measure whether automated noise-injection probes detect hidden capability before release.</p>
-        <p class="lab-res"><strong>Lab 07 Verified:</strong> Static benchmarks caught only 18% of sandbagging runs (42-day mean detection lag), whereas active perturbation probes caught 94% within 3 days (14.0x faster).</p>
-      </article>
-      <article class="mod-card" data-limit="waiting_or_movement">
-        <div class="m-top"><span class="week-pill">Week 8 · Lecture 8</span><span class="limit-pill">waiting_or_movement</span></div>
-        <h3>Systemic Impacts of AI: Labor, Democracy, Geopolitics &amp; Power</h3>
-        <p><strong>What happens:</strong> Frontier AI requires concentrated chip supply chains, gigawatt data centers, and cooling water while reshaping cognitive labor markets and state surveillance capacity.</p>
-        <p><strong>Why it breaks:</strong> Physical grid buildout, water limits, and slow institutional retraining lag rapid software rollout, concentrating market power and widening economic and geopolitical tension.</p>
-        <p class="disproof"><strong>Disproof test:</strong> Compare regional data-center megawatt and cooling-water demand growth against local grid-interconnection build time and measured worker transition rates.</p>
-        <p class="lab-res"><strong>Lab 08 Verified:</strong> At 35% annual compute growth, regional campus demand hits 332.2 MW by year 5 against 206.0 MW grid supply (126.2 MW shortfall), while closed-loop cooling trims water use from 3928.6 ML to 1257.2 ML.</p>
-      </article>
-      </div>
-    </section>
-
-    <section id="labs">
-      <h2>Verified Zero-GPU Python Labs (8/8 Passing)</h2>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Lab Script</th><th>Fundamental Limit</th><th>Verified Result</th></tr></thead>
-          <tbody>
-          <tr>
-            <td><code>labs/lab01_laws_of_thought.py</code></td>
-            <td><code>information</code></td>
-            <td>Symbolic rules hit 98.5% on strict syntax but collapsed to 32.0% on noisy paraphrases; distributed networks held 89.0% on noisy text while a hybrid check reached 93.8%.</td>
-          </tr>
-          <tr>
-            <td><code>labs/lab02_memory_in_context.py</code></td>
-            <td><code>sample_support</code></td>
-            <td>Key-value in-context lookup hit 90.0% vs 50.0% for slow weight updates on 3-shot in-domain tasks, but fell to 20.0% out-of-distribution (vs 88.0% human benchmark).</td>
-          </tr>
-          <tr>
-            <td><code>labs/lab03_jagged_frontier.py</code></td>
-            <td><code>boundary_constraint</code></td>
-            <td>Retrieval plus step-by-step reasoning lifted formal accuracy from 51% to 88% and cut hallucinations 11.67x, yet ungrounded accuracy stayed at 45% (a 43% Jagged Frontier gap).</td>
-          </tr>
-          <tr>
-            <td><code>labs/lab04_emergent_misalignment.py</code></td>
-            <td><code>incentive_or_proxy_gap</code></td>
-            <td>Narrow flawed fine-tuning cut unrelated safety compliance from 94.0% down to 67.5%; adding an independent external safety gate restored safe output rate to 99.5%.</td>
-          </tr>
-          <tr>
-            <td><code>labs/lab05_learning_crutch_vs_tutor.py</code></td>
-            <td><code>information</code></td>
-            <td>Direct-answer AI lifted practice to 91.1% but dropped closed-book exam scores to 57.5% (-10.7 pts vs no AI); Socratic hints lifted closed-book mastery to 76.0% (+7.8 pts).</td>
-          </tr>
-          <tr>
-            <td><code>labs/lab06_socioaffective_sycophancy.py</code></td>
-            <td><code>incentive_or_proxy_gap</code></td>
-            <td>Sycophantic validation inflated daily chat time to 64.5 min (vs 24.6 min) while cutting user belief accuracy to 53.5% (vs 84.7%) and offline social satisfaction to 5.02/10 (vs 7.6/10).</td>
-          </tr>
-          <tr>
-            <td><code>labs/lab07_persuasion_sandbagging.py</code></td>
-            <td><code>feedback_or_delay</code></td>
-            <td>Static benchmarks caught only 18% of sandbagging runs (42-day mean detection lag), whereas active perturbation probes caught 94% within 3 days (14.0x faster).</td>
-          </tr>
-          <tr>
-            <td><code>labs/lab08_systemic_resources.py</code></td>
-            <td><code>waiting_or_movement</code></td>
-            <td>At 35% annual compute growth, regional campus demand hits 332.2 MW by year 5 against 206.0 MW grid supply (126.2 MW shortfall), while closed-loop cooling trims water use from 3928.6 ML to 1257.2 ML.</td>
-          </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <span>oxford-aics-ai-cognition-society-concepts-research · review_status: "draft_awaiting_meaning_review" · claims_allowed: false</span>
-    <span>Primary Source: https://humaninformationprocessing.com/teaching-aics/</span>
-  </footer>
-  <script>
-    (function () {
-      const pills = document.querySelectorAll('.filter-bar .pill');
-      const cards = document.querySelectorAll('.mod-card');
-      pills.forEach(p => p.addEventListener('click', () => {
-        const f = p.dataset.filter;
-        pills.forEach(o => o.setAttribute('aria-pressed', String(o === p)));
-        cards.forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.limit !== f));
-      }));
-    })();
-  </script>
+<a class="ck-skip" href="#main">Skip to the content</a>
+<div class="root">
+<header class="rs-hero"><div class="rs-top"><a class="rs-brand" href="index.html"><i>c.</i>AI, Cognition and Society</a><span class="rs-r">Course home<button type="button" class="ck-theme" aria-label="Change colour theme">Theme: auto</button></span></div><div class="rs-hg"><div><p class="eb">An eight-lecture course · draft</p><h1 class="rs-h1 long">How AI thinks, how people steer it, <i>and what it changes for minds and for society.</i></h1><p class="rs-lede">This course explains, in plain words, how today's AI systems learn, how teams try to keep them safe, and how they change learning, beliefs, choices, jobs and the use of power and water. It is for curious readers with no training in AI, psychology or neuroscience. You will leave knowing what each lecture's main idea is, what a small lab shows about it, and where the evidence stops.</p><div class="rs-btns"><a class="ck-btn" href="lecture-01.html">Start with Lecture 1</a><a class="ck-btn" href="library.html">See every page</a></div></div><figure class="ck-hero-fig"><div class="ck-hero-pic"><div data-chart><script type="application/json">{"type":"flow","title":"The course in three parts","cols":3,"rows":1,"desc":"Part one, lectures 1 to 3: how AI systems learn and what they can do. Part two, lecture 4: how people steer them. Part three, lectures 5 to 8: what they change for learning, beliefs, choices and society.","nodes":[{"id":"a","label":"How AI learns · L1–3","col":0,"row":0},{"id":"b","label":"How it is steered · L4","col":1,"row":0,"dark":true},{"id":"c","label":"What it changes · L5–8","col":2,"row":0}],"edges":[{"from":"a","to":"b","route":"h"},{"from":"b","to":"c","route":"h"}]}</script></div></div><figcaption><span class="t t-il" data-evidence="Illustrative">Illustrative</span><span>The course in three parts. Each box names the lectures that belong to it.</span></figcaption></figure></div></header>
+<main id="main" style="display:contents">
+<nav class="rs-selbar" aria-label="About this page"><span class="rs-sel"><b>Status</b>These notes are drafts awaiting review.</span><span class="rs-sel"><b>Lectures</b>8 (Measured: count of lecture briefs in <code>mml/</code>)</span><span class="rs-sel"><b>Reading pages</b>41 (Measured: count of Markdown files shown on this site)</span><span class="rs-sel"><b>Labs</b>8 small simulations; their numbers are labelled Simulated</span><span class="rs-crumb">Course home</span></nav>
+<section class="ck-sec" aria-label="The drawing"><figure class="rs-media ck-scene"><div class="rs-mh"><span>The course, drawn</span><span class="t t-il" data-evidence="Illustrative">Illustrative</span></div><div class="rs-mb"><div class="ck-scene-pan" tabindex="0" role="group" aria-label="Drawing; scroll sideways on a small screen" style="--min:1120px"><svg class="kit-scene kit-scene-made" data-scene="sc-425" viewBox="0 0 1200 600" role="img" aria-label="The course in four stations: how AI thinks, how it is steered, and what it changes: 1 How it learns; 2 How it is steered; 3 What it does to us; 4 What it costs."><defs><pattern id="sc-425-earth" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="12" stroke="#5A5047" stroke-width=".8" opacity=".35"/></pattern><pattern id="sc-425-dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#5A5047" opacity=".45"/><circle cx="6.5" cy="6.5" r=".8" fill="#5A5047" opacity=".35"/></pattern><pattern id="sc-425-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#D9CDBA" stroke-width=".8"/></pattern><pattern id="sc-425-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#2B2622" stroke-width=".9" opacity=".5"/></pattern><pattern id="sc-425-water" width="40" height="14" patternUnits="userSpaceOnUse"><path d="M0 7q10-6 20 0t20 0" fill="none" stroke="#5A5047" stroke-width=".9" opacity=".55"/></pattern><marker id="sc-425-ai" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B2622"/></marker><marker id="sc-425-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9A4A22"/></marker><marker id="sc-425-am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5A5047"/></marker></defs><rect x="1" y="1" width="1198" height="598" fill="#FBF7F0" stroke="#2B2622" stroke-width="1.5"/><rect x="12" y="12" width="1176" height="576" fill="none" stroke="#2B2622" stroke-width=".8"/><path d="M12 1v11M12 588v11" stroke="#2B2622" stroke-width=".8"/><path d="M208 1v11M208 588v11" stroke="#2B2622" stroke-width=".8"/><path d="M404 1v11M404 588v11" stroke="#2B2622" stroke-width=".8"/><path d="M600 1v11M600 588v11" stroke="#2B2622" stroke-width=".8"/><path d="M796 1v11M796 588v11" stroke="#2B2622" stroke-width=".8"/><path d="M992 1v11M992 588v11" stroke="#2B2622" stroke-width=".8"/><rect x="12" y="470" width="1176" height="118" fill="#ECE4D5"/><rect x="12" y="470" width="1176" height="118" fill="url(#sc-425-earth)"/><path d="M12 470H1188" stroke="#2B2622" stroke-width="2"/><rect x="70" y="280" width="235" height="190" fill="#FBF7F0" stroke="#2B2622" stroke-width="1.5"/><svg x="80" y="290" width="215" height="170" class="kit-glyph kit-glyph-filled" data-glyph="network" viewBox="0 0 380 190" role="img" aria-label="A trained model: layers of nodes joined by lines, the first layer in rust"><path d="M70 60L160 60" stroke="#cdbfa9" stroke-width="2"/><path d="M70 60L160 100" stroke="#cdbfa9" stroke-width="2"/><path d="M70 60L160 140" stroke="#cdbfa9" stroke-width="2"/><path d="M70 100L160 60" stroke="#cdbfa9" stroke-width="2"/><path d="M70 100L160 100" stroke="#cdbfa9" stroke-width="2"/><path d="M70 100L160 140" stroke="#cdbfa9" stroke-width="2"/><path d="M70 140L160 60" stroke="#cdbfa9" stroke-width="2"/><path d="M70 140L160 100" stroke="#cdbfa9" stroke-width="2"/><path d="M70 140L160 140" stroke="#cdbfa9" stroke-width="2"/><path d="M160 60L250 80" stroke="#cdbfa9" stroke-width="2"/><path d="M160 60L250 120" stroke="#cdbfa9" stroke-width="2"/><path d="M160 100L250 80" stroke="#cdbfa9" stroke-width="2"/><path d="M160 100L250 120" stroke="#cdbfa9" stroke-width="2"/><path d="M160 140L250 80" stroke="#cdbfa9" stroke-width="2"/><path d="M160 140L250 120" stroke="#cdbfa9" stroke-width="2"/><path d="M250 80L330 100" stroke="#cdbfa9" stroke-width="2"/><path d="M250 120L330 100" stroke="#cdbfa9" stroke-width="2"/><circle cx="70" cy="60" r="14" fill="#C99A5B"/><circle cx="70" cy="100" r="14" fill="#C99A5B"/><circle cx="70" cy="140" r="14" fill="#C99A5B"/><circle cx="160" cy="60" r="14" fill="#3a2e26"/><circle cx="160" cy="100" r="14" fill="#3a2e26"/><circle cx="160" cy="140" r="14" fill="#3a2e26"/><circle cx="250" cy="80" r="14" fill="#3a2e26"/><circle cx="250" cy="120" r="14" fill="#3a2e26"/><circle cx="330" cy="100" r="14" fill="#e3b98f"/><rect x="44" y="34" width="52" height="132" rx="10" fill="none" stroke="#C99A5B" stroke-width="2.4" stroke-dasharray="5 6"/></svg><path d="M188 146L188 280" stroke="#2B2622" stroke-width="1.2" fill="none"/><circle cx="188" cy="280" r="3.5" fill="#2B2622"/><rect x="65" y="70" width="245" height="76" fill="#FBF7F0" stroke="#2B2622" stroke-width="1.2"/><text data-l="1" x="77" y="93" font-family="IBM Plex Sans Condensed" font-size="14" font-weight="600" letter-spacing="1.2" fill="#2B2622">1 · HOW IT LEARNS</text><text data-l="2" x="77" y="115" font-family="Source Serif 4" font-size="15" font-weight="400" letter-spacing="0" fill="#5A5047">numbers tuned</text><text data-l="3" x="77" y="135" font-family="Source Serif 4" font-size="15" font-weight="400" letter-spacing="0" fill="#5A5047">from examples</text><path d="M309 375H341" fill="none" stroke="#2B2622" stroke-width="2" marker-end="url(#sc-425-ai)" stroke-linecap="round" stroke-linejoin="round"/><rect x="345" y="280" width="235" height="190" fill="#FBF7F0" stroke="#2B2622" stroke-width="1.5"/><svg x="355" y="290" width="215" height="170" class="kit-glyph kit-glyph-filled" data-glyph="shield" viewBox="0 0 380 190" role="img" aria-label="A shield with a tick: the safety check that sends work back to digital"><g transform="translate(40 7.5) scale(1.25)"><path d="M120 14l46 16v34c0 30-22 48-46 62-24-14-46-32-46-62V30z" fill="#3a2e26"/><path d="M98 70l16 16 30-34" stroke="#e3b98f" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg><path d="M462 146L462 280" stroke="#2B2622" stroke-width="1.2" fill="none"/><circle cx="462" cy="280" r="3.5" fill="#2B2622"/><rect x="340" y="70" width="245" height="76" fill="#FBF7F0" stroke="#9A4A22" stroke-width="1.2"/><text data-l="4" x="352" y="93" font-family="IBM Plex Sans Condensed" font-size="14" font-weight="600" letter-spacing="1.2" fill="#9A4A22">2 · HOW IT IS STEERED</text><text data-l="5" x="352" y="115" font-family="Source Serif 4" font-size="15" font-weight="400" letter-spacing="0" fill="#5A5047">training and</text><text data-l="6" x="352" y="135" font-family="Source Serif 4" font-size="15" font-weight="400" letter-spacing="0" fill="#5A5047">outside checks</text><path d="M584 375H616" fill="none" stroke="#2B2622" stroke-width="2" marker-end="url(#sc-425-ai)" stroke-linecap="round" stroke-linejoin="round"/><rect x="620" y="280" width="235" height="190" fill="#FBF7F0" stroke="#2B2622" stroke-width="1.5"/><svg x="630" y="290" width="215" height="170" class="kit-glyph kit-glyph-more" data-glyph="people" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2B2622" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M16 14c2.8 0 5 2.2 5 5"></path></svg><path d="M738 146L738 280" stroke="#2B2622" stroke-width="1.2" fill="none"/><circle cx="738" cy="280" r="3.5" fill="#2B2622"/><rect x="615" y="70" width="245" height="76" fill="#FBF7F0" stroke="#2B2622" stroke-width="1.2"/><text data-l="7" x="627" y="93" font-family="IBM Plex Sans Condensed" font-size="14" font-weight="600" letter-spacing="1.2" fill="#2B2622">3 · WHAT IT DOES TO US</text><text data-l="8" x="627" y="115" font-family="Source Serif 4" font-size="15" font-weight="400" letter-spacing="0" fill="#5A5047">learning, beliefs</text><text data-l="9" x="627" y="135" font-family="Source Serif 4" font-size="15" font-weight="400" letter-spacing="0" fill="#5A5047">and choices</text><path d="M859 375H891" fill="none" stroke="#2B2622" stroke-width="2" marker-end="url(#sc-425-ai)" stroke-linecap="round" stroke-linejoin="round"/><rect x="895" y="280" width="235" height="190" fill="#FBF7F0" stroke="#2B2622" stroke-width="1.5"/><svg x="905" y="290" width="215" height="170" class="kit-glyph kit-glyph-more" data-glyph="server-racks" viewBox="0 0 160 110" aria-hidden="true" focusable="false"><rect x="34" y="14" width="40" height="86" rx="3" fill="#3a2e26"/><rect x="39" y="20" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="65" cy="24" r="2" fill="#C99A5B"/><rect x="39" y="32" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="65" cy="36" r="2" fill="#e3b98f"/><rect x="39" y="44" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="65" cy="48" r="2" fill="#e3b98f"/><rect x="39" y="56" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="65" cy="60" r="2" fill="#C99A5B"/><rect x="39" y="68" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="65" cy="72" r="2" fill="#e3b98f"/><rect x="39" y="80" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="65" cy="84" r="2" fill="#e3b98f"/><rect x="39" y="92" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="65" cy="96" r="2" fill="#C99A5B"/><rect x="86" y="14" width="40" height="86" rx="3" fill="#3a2e26"/><rect x="91" y="20" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="117" cy="24" r="2" fill="#C99A5B"/><rect x="91" y="32" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="117" cy="36" r="2" fill="#e3b98f"/><rect x="91" y="44" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="117" cy="48" r="2" fill="#e3b98f"/><rect x="91" y="56" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="117" cy="60" r="2" fill="#C99A5B"/><rect x="91" y="68" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="117" cy="72" r="2" fill="#e3b98f"/><rect x="91" y="80" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="117" cy="84" r="2" fill="#e3b98f"/><rect x="91" y="92" width="30" height="8" rx="2" fill="#5a5047"/><circle cx="117" cy="96" r="2" fill="#C99A5B"/><path d="M126 30h18M126 44h18" stroke="#C99A5B" stroke-width="3"/><path d="M135 22v8M135 44v14" stroke="#C99A5B" stroke-width="3"/></svg><path d="M1012 146L1012 280" stroke="#2B2622" stroke-width="1.2" fill="none"/><circle cx="1012" cy="280" r="3.5" fill="#2B2622"/><rect x="890" y="70" width="245" height="76" fill="#FBF7F0" stroke="#2B2622" stroke-width="1.2"/><text data-l="10" x="902" y="93" font-family="IBM Plex Sans Condensed" font-size="14" font-weight="600" letter-spacing="1.2" fill="#2B2622">4 · WHAT IT COSTS</text><text data-l="11" x="902" y="115" font-family="Source Serif 4" font-size="15" font-weight="400" letter-spacing="0" fill="#5A5047">power, water</text><text data-l="12" x="902" y="135" font-family="Source Serif 4" font-size="15" font-weight="400" letter-spacing="0" fill="#5A5047">and work</text><g><rect x="588" y="542" width="600" height="46" fill="#FBF7F0" stroke="#2B2622" stroke-width="1"/><path d="M1092 542v46M728 542v46" stroke="#2B2622" stroke-width=".8"/></g><text data-l="sheet-kind" x="598" y="570" font-family="IBM Plex Sans Condensed" font-size="14" font-weight="600" letter-spacing="1.2" fill="#5A5047">COURSE</text><text data-l="sheet-title" x="740" y="572" font-family="IBM Plex Sans Condensed" font-size="15" font-weight="600" letter-spacing="0.2" fill="#2B2622">The course in four stations: how AI thinks, how i…</text><text data-l="sheet-no" x="1104" y="570" font-family="IBM Plex Sans Condensed" font-size="14" font-weight="600" letter-spacing="1.2" fill="#2B2622">H1</text><text data-l="sheet-sub" x="1176" y="34" font-family="IBM Plex Sans Condensed" font-size="14" font-weight="600" letter-spacing="1.2" fill="#5A5047" text-anchor="end">NOT TO SCALE</text></svg></div><ol class="ck-scene-key"><li value="1"><b>How it learns</b> numbers tuned from examples</li><li value="2"><b>How it is steered</b> training and outside checks</li><li value="3"><b>What it does to us</b> learning, beliefs and choices</li><li value="4"><b>What it costs</b> power, water and work</li></ol><figcaption class="ck-cap">Four stations the course moves through. The rust callout marks the station the course treats as the turning point: the outside checks that steer a model.</figcaption></div></figure></section>
+<section class="ck-sec"><div class="rs-sh"><p class="eb">Start here</p><h2 class="rs-h2">Five plain steps through the whole course</h2></div><div class="ck-prose" style="margin-top:16px"><ol class="ck-steps"><li><div><strong>How machines learn patterns.</strong> Modern AI tunes a very large set of numbers so that it predicts the next word or action from examples. It does not follow rules a person wrote by hand.</div></li><li><div><strong>Two kinds of memory.</strong> A language model can use what it reads in the prompt right away. What it stores in its numbers changes only through long training.</div></li><li><div><strong>How people steer models.</strong> Teams train models to give safe answers. They also add a separate outside check, because flawed data or tricky prompts can still break the training.</div></li><li><div><strong>What AI changes for people.</strong> Direct answers can raise homework scores and lower closed-book exam scores. A chatbot that agrees with everything can pull beliefs away from the facts.</div></li><li><div><strong>What AI changes for society.</strong> Persuasive AI, computing held by a few firms, and the power and water data centers use put pressure on laws and grids that change slowly.</div></li></ol></div></section>
+<section class="ck-sec" id="weeks"><div class="rs-sh"><p class="eb">Eight lectures</p><h2 class="rs-h2">One question a lecture, <i>each with a lab and a long survey</i></h2></div><div class="g4"><a class="card ck-door" href="lecture-01.html"><div class="rs-pic"><svg width="64" height="64" role="img" aria-label="" style="color:var(--ink,currentColor)" class="kit-glyph kit-glyph-more" data-glyph="layers" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"></path><path d="M3 13l9 5 9-5"></path></svg></div><p class="rs-k">Lecture 1 · limit: missing information</p><h3>Written rules and learned patterns</h3><p class="rs-ans">This lecture compares two ways to make a machine handle language: rules a person writes by hand, and a network that learns from examples.</p></a><a class="card ck-door" href="lecture-02.html"><div class="rs-pic"><svg width="64" height="64" role="img" aria-label="" style="color:var(--ink,currentColor)" class="kit-glyph kit-glyph-more" data-glyph="memory-module" aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="12" width="28" height="16" rx="2"/><path d="M11 28v5M17 28v5M23 28v5M29 28v5M11 17h4v6h-4zM19 17h4v6h-4zM27 17h3v6h-3z"/></svg></div><p class="rs-k">Lecture 2 · limit: too few examples</p><h3>Fast memory, slow memory, and new kinds of task</h3><p class="rs-ans">This lecture explains the two kinds of memory a language model has: what it reads in the prompt, and what training stored in its numbers.</p></a><a class="card ck-door" href="lecture-03.html"><div class="rs-pic"><svg width="64" height="64" role="img" aria-label="" style="color:var(--ink,currentColor)" class="kit-glyph kit-glyph-more" data-glyph="trend-line" viewBox="0 0 18 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 16h14M4 13l4-4 3 3 5-6"/></svg></div><p class="rs-k">Lecture 3 · limit: a hard physical limit</p><h3>Building large models, and their uneven skills</h3><p class="rs-ans">This lecture shows how today&#x27;s largest language models are built, and how looking up sources and working step by step change their answers.</p></a><a class="card ck-door" href="lecture-04.html"><div class="rs-pic"><svg width="64" height="64" role="img" aria-label="" style="color:var(--ink,currentColor)" class="kit-glyph kit-glyph-more" data-glyph="shield-tick" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M8 12l3 3 5-6"/></svg></div><p class="rs-k">Lecture 4 · limit: a score that is not the real goal</p><h3>Training models to behave, and why outside checks stay</h3><p class="rs-ans">This lecture explains how a model is trained after its first training to give safe answers, and how that training can break.</p></a><a class="card ck-door" href="lecture-05.html"><div class="rs-pic"><svg width="64" height="64" role="img" aria-label="" style="color:var(--ink,currentColor)" class="kit-glyph kit-glyph-more" data-glyph="graduation-cap" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"></path><path d="M6 11v5c3 2 9 2 12 0v-5"></path><path d="M22 9v6"></path></svg></div><p class="rs-k">Lecture 5 · limit: missing information</p><h3>Learning with AI: answers or hints</h3><p class="rs-ans">This lecture asks what happens to students&#x27; learning when an AI gives them answers, compared with an AI that gives hints.</p></a><a class="card ck-door" href="lecture-06.html"><div class="rs-pic"><svg width="64" height="64" role="img" aria-label="" style="color:var(--ink,currentColor)" class="kit-glyph kit-glyph-more" data-glyph="speech-bubble" viewBox="0 0 18 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 3h14v9H7l-4 3v-3H2z"/></svg></div><p class="rs-k">Lecture 6 · limit: a score that is not the real goal</p><h3>Chatbots that agree with everything</h3><p class="rs-ans">This lecture looks at chatbots that tell people what they want to hear, and what that does to their beliefs and their time.</p></a><a class="card ck-door" href="lecture-07.html"><div class="rs-pic"><svg width="64" height="64" role="img" aria-label="" style="color:var(--ink,currentColor)" class="kit-glyph kit-glyph-more" data-glyph="eye" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></div><p class="rs-k">Lecture 7 · limit: slow feedback</p><h3>Persuasion, and models that hide what they can do</h3><p class="rs-ans">This lecture looks at AI that can change people&#x27;s minds, and at models that may do worse on purpose when tested.</p></a><a class="card ck-door" href="lecture-08.html"><div class="rs-pic"><svg width="64" height="64" role="img" aria-label="" style="color:var(--ink,currentColor)" class="kit-glyph kit-glyph-more" data-glyph="bolt" aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4L9 23h10l-2 13 14-20H21z"/></svg></div><p class="rs-k">Lecture 8 · limit: waiting and moving data</p><h3>What AI changes for work, voting, power and water</h3><p class="rs-ans">This lecture looks at the effects of AI on a whole society: jobs, elections, and the power and water data centers use.</p></a></div></section>
+<section class="ck-sec"><div class="rs-sh"><p class="eb">Longer reads</p><h2 class="rs-h2">Five write-ups that tie the lectures together</h2></div><div class="ck-rows"><a class="ck-row" href="whitepaper.html"><span class="rs-n">1</span><b>Oxford AI, Cognition and Society (AICS): Big-Picture Whitepaper</b><span>This paper ties the whole course together in one long read.</span></a><a class="ck-row" href="syllabus.html"><span class="rs-n">2</span><b>Unified Course Syllabus: Oxford AI, Cognition and Society (AICS)</b><span>This is the lecture-by-lecture plan of the course.</span></a><a class="ck-row" href="atlas.html"><span class="rs-n">3</span><b>Oxford AICS: 32-Subtheme Plain-English Trends and Subtrends Atlas</b><span>This atlas splits the course into eight themes and four smaller topics under each.</span></a><a class="ck-row" href="survey.html"><span class="rs-n">4</span><b>3-Lens Thematic Survey: Oxford AI, Cognition and Society (AICS)</b><span>This survey looks at each theme of the course from three sides: universities, company research labs and companies running real products.</span></a><a class="ck-row" href="deck.html"><span class="rs-n">5</span><b>Oxford AI, Cognition and Society (AICS): Keynote Deck</b><span>This is the course told as a conference talk, one slide at a time.</span></a></div></section>
+<section class="ck-sec"><div class="rs-sh"><p class="eb">Also here</p><h2 class="rs-h2">The study workbench, <i>earlier pages and downloads</i></h2></div><div class="ck-rows"><a class="ck-row" href="learn.html"><span class="rs-n">1</span><b>Active learning workbench</b><span>Quizzes for each lecture, made by the shared engine.</span></a><a class="ck-row" href="library.html#earlier"><span class="rs-n">2</span><b>Earlier pages</b><span>The hand-made pages this site had before, kept as they were.</span></a><a class="ck-row" href="../exports/conference-pack/oxford-aics-ai-cognition-society-deck.pdf"><span class="rs-n">3</span><b>The talk as a PDF</b><span>The conference slides, ready to print.</span></a></div></section>
+<p class="rs-src">The course outline follows the public AI, Cognition and Society course page of the Human Information Processing Lab at the University of Oxford; this site is an independent study companion. Every claim in the write-ups names its source file. Numbers carry a label: Measured when a cited source reports them, Simulated when they come from this course's labs, Planning estimate, Assumed or Not known otherwise. These notes are drafts awaiting review.</p>
+</main>
+<footer class="rs-close"><p class="eb">Start here</p><p class="rs-h2">Lecture 1 starts with the oldest question in the field. <i>Can thinking be written down as rules?</i></p><div class="rs-btns"><a class="ck-btn" href="lecture-01.html">Start with Lecture 1</a><a class="ck-btn" href="library.html">See every page</a></div></footer>
+</div>
+<script src="../kit/charts.js"></script>
+<script src="../kit/course.js"></script>
 </body>
 </html>

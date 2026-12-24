@@ -5,66 +5,66 @@
   "domain_id": "oxford-aics-ai-cognition-society-concepts-research",
   "title": "When does an AI tutor help people learn versus quietly weaken their own skills?",
   "question_and_purpose": "When does an AI tutor help people learn versus quietly weaken their own skills?",
-  "prior_understanding": "Assumes zero prior background in Artificial Intelligence (AI), psychology, or economics.",
+  "prior_understanding": "You need no prior training in Artificial Intelligence (AI), psychology or economics.",
   "everyday_words": [
     "answers",
     "hints",
     "effort",
     "memory"
   ],
-  "layer_1_plain_answer": "Direct AI answers boost homework speed today but weaken test scores once the tool disappears. Guided hints preserve lasting human learning.",
+  "layer_1_plain_answer": "Getting full answers from AI makes homework faster today. But students then score lower on tests once the AI is gone. Getting hints instead keeps the learning. With hints, the student still does the thinking.",
   "why_ladder": {
-    "what_changed": "Generative AI floods online information spaces with synthetic text and media while offering instant answers to students and writers.",
-    "why_it_helps": "Scaffolded AI tutors that ask guiding questions and withhold final answers raise problem-solving mastery in controlled classroom trials.",
-    "why_that_matters": "Short-term task speed hides long-term skill loss unless schools measure unaided recall.",
+    "what_changed": "Generative AI is software that writes text and makes images. It now fills online spaces with machine-made text and media. It also gives students and writers instant answers.",
+    "why_it_helps": "Some AI tutors ask guiding questions and hold back the final answer. These are called scaffolded tutors. In controlled classroom trials, students who used them got better at solving problems.",
+    "why_that_matters": "Finishing tasks faster in the short term can hide skill loss over time. Schools see this only if they test what students can recall without help.",
     "fundamental_limit": "information",
-    "simple_picture": "A student who copies finished solutions skips the mental recall steps that build durable memory.",
-    "disproof_test": "Run a randomized controlled trial comparing direct-answer AI, Socratic-hint AI, and no-AI study groups on a closed-book transfer exam."
+    "simple_picture": "A student copies a finished solution from a chatbot. The student skips the step of pulling the method from their own memory. That step is what builds lasting memory.",
+    "disproof_test": "Run a randomized controlled trial, a study where people are put into groups by chance. One group gets direct answers from AI. One group gets AI that only asks guiding questions (Socratic hints). One group gets no AI. Then give everyone a closed-book exam with new kinds of problems. If the direct-answer group does not score lower, the explanation is wrong."
   },
   "familiar_situation": {
-    "example": "Two math classes study with AI; the group given final answers finishes faster in class but scores lower on the closed-book exam than the group given step-by-step hints.",
-    "what_analogy_does_not_preserve": "Higher productivity while using an assistant does not mean the user learned the underlying skill."
+    "example": "Two math classes study with AI. One class gets final answers. The other class gets step-by-step hints. The answers class finishes faster in class. But it scores lower on the closed-book exam than the hints class.",
+    "what_analogy_does_not_preserve": "The example does not show why the score gap appears. It does not show how long the gap lasts. Getting more done while using an assistant does not mean the user learned the skill."
   },
   "concepts": [
     {
       "word": "answers",
-      "meaning": "Core everyday factor governing AI and Human Knowledge: Learning Crutches & Digital Commons."
+      "meaning": "Full solutions the AI gives, which a learner can copy without working through them. This idea is part of the course topic AI and Human Knowledge: Learning Crutches & Digital Commons."
     },
     {
       "word": "hints",
-      "meaning": "Key lever engineers and researchers adjust in Lecture 5: AI and human knowledge."
+      "meaning": "Partial help that points to the next step but leaves the work to the learner. Engineers and researchers choose how much help to give. It is covered in Lecture 5: AI and human knowledge."
     }
   ],
   "relationships": [
-    "Withholding final answers in favor of structured hints preserves human retrieval practice and closed-book exam transfer."
+    "The tutor holds back final answers and gives structured hints. Learners then still practice pulling facts from memory. That practice carries over to closed-book exams."
   ],
   "mechanism": [
-    "Detect when a learner requests a full solution to a practice problem.",
-    "Return a targeted hint and ask the learner to attempt the next step.",
-    "Verify mastery on closed-book transfer problems with AI disabled."
+    "Detect when a learner asks for the full solution to a practice problem.",
+    "Give a targeted hint instead, and ask the learner to try the next step.",
+    "Check what the learner has mastered with new closed-book problems, with the AI turned off."
   ],
-  "boundary": "Direct answer generation acts as a cognitive shortcut: students perform better while the tool is open, then score worse than unassisted peers once the tool is removed.",
+  "boundary": "Getting direct answers is a mental shortcut. Students do better while the tool is open. Once the tool is removed, they score worse than peers who never had it.",
   "precise_terms": [
     {
       "term": "Cognitive Offloading",
-      "plain_anchor": "handing mental work to an external tool so the brain skips forming its own durable memory"
+      "plain_anchor": "handing mental work to an outside tool, so the brain does not build its own lasting memory of it"
     }
   ],
   "evidence": {
     "source": "research/deep-surveys/ai-and-human-knowledge-learning-commons.md",
     "inspection_scope": "selected_sections_read",
-    "what_proof_does_not_establish": "Pinned course lectures and lab simulations measure controlled mechanisms rather than predicting every future social outcome.",
-    "source_sha256": "a615a0c156bf5fa7626bab36f9ba09af8ceccb07d396ed20037db648c84396f1"
+    "what_proof_does_not_establish": "The source is a set of course lecture notes plus this repo's own lab simulations. They show how a mechanism works in controlled settings. They do not predict every future outcome in society. This is a draft; no person has reviewed it yet.",
+    "source_sha256": "5b290031db44fe5393f8d5f8e683b4389c8ed520c25fa34448a3925ef9b14491"
   },
   "challenge": "Is AI affecting our ability to learn? Is it making us dumber, or smarter, or neither?",
   "transfer": {
-    "scenario": "Two math classes study with AI; the group given final answers finishes faster in class but scores lower on the closed-book exam than the group given step-by-step hints.",
-    "question": "How would you test whether information is causing failure in this setting?"
+    "scenario": "A new employee uses an AI assistant to write every database query at work. A query is a request that pulls data from a database. The assistant writes the full query each time. Months later, the assistant stops working during an outage. The employee cannot write a simple query alone.",
+    "question": "How would you test whether the skill never got into the employee's own memory (information) and is causing the failure here?"
   },
   "rubric": {
-    "strong": "Names the exact mechanism, links failure to information, and specifies a concrete disproof test.",
-    "partial": "Describes the surface outcome accurately but omits the physical or cognitive limit causing failure.",
-    "misconception": "Treats short-term benchmark speed or user approval as proof of lasting reliability or safety."
+    "strong": "Says the employee never had to recall or build a query on their own. Links the failure to information: the skill was never stored in their memory. Names a test: compare unaided query tests for staff given full answers against staff given hints.",
+    "partial": "Says the employee depends on the tool. Does not explain that skipping the practice step stopped the skill from forming.",
+    "misconception": "Treats fast work while the tool is on as proof that the person has learned the skill."
   },
   "revision_data": {
     "version": 1,
