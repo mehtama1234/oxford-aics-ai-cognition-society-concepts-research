@@ -378,6 +378,8 @@ def scene_section(key, panel, caption):
     sc = KS.Scene(svg, keylist, title)
     fig = KS.scene_html(sc, panel, "Illustrative", caption)
     if shows_numbers(drawn_texts(fig)):   # e.g. "Solve 2x + 3 = 11" in the drawing: numbers shown, so not Illustrative
+        # and the caption must not say the drawing carries no numbers
+        caption = caption.replace("It carries no numbers; the numbers are", "Its few numbers are only part of the scene; the numbers that matter are")
         fig = KS.scene_html(sc, panel, "Assumed", caption)
     return '<section class="ck-sec" aria-label="The drawing">' + fig + "</section>"
 
