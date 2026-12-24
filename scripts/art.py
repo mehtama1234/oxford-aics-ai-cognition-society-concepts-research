@@ -2,7 +2,7 @@
 
 Reused or adapted from the course kit (kit/scenes.py builders, kit/scenes/board/*, kit/glyphs/more/*);
 the home and eight lecture scenes are new drawings of the real situation, made with the kit's sheet parts (Sheet, ground, person, callout) and small parts drawn in the same hand.
-Every drawing keeps one rust mark: the thing in focus. Drawings carry no numbers and are labelled Illustrative.
+Every drawing keeps one rust mark: the thing in focus. A drawing that carries no numbers is labelled Illustrative; one whose own text shows a number is labelled Assumed.
 """
 from __future__ import annotations
 import re, sys
