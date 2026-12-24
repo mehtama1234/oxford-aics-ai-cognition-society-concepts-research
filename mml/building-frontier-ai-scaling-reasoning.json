@@ -5,66 +5,66 @@
   "domain_id": "oxford-aics-ai-cognition-society-concepts-research",
   "title": "Why can frontier AI solve Olympiad math yet still fail simple common-sense checks?",
   "question_and_purpose": "Why can frontier AI solve Olympiad math yet still fail simple common-sense checks?",
-  "prior_understanding": "Assumes zero prior background in Artificial Intelligence (AI), psychology, or economics.",
+  "prior_understanding": "You need no prior training in Artificial Intelligence (AI), psychology or economics.",
   "everyday_words": [
     "compute",
     "search",
     "steps",
     "gaps"
   ],
-  "layer_1_plain_answer": "Adding compute, document lookup, and step-by-step reasoning lifts scores on verifiable tasks. Yet models still fail abruptly outside those tested boundaries.",
+  "layer_1_plain_answer": "AI makers add more computer power, document lookup and step-by-step working. This raises scores on tasks where answers can be checked. But the models still fail without warning outside those tested areas.",
   "why_ladder": {
-    "what_changed": "Modern AI stacks combine compute scaling laws, Retrieval-Augmented Generation (RAG), Chain-of-Thought (CoT) reasoning, and external tool scaffolds.",
-    "why_it_helps": "Spending compute on general search, external document retrieval, and step-by-step verification beats hand-coded heuristics on verifiable domains.",
-    "why_that_matters": "High benchmark scores hide a Jagged Frontier where strong math coexists with simple common-sense mistakes.",
+    "what_changed": "Modern AI systems combine several parts. Compute means computing power. Scaling laws are measured rules for how results change as compute grows. Retrieval-Augmented Generation (RAG) means the model looks up documents before it answers. Chain-of-Thought (CoT) reasoning means the model writes out steps before its answer. Tool scaffolds are outside programs, such as calculators, that the model can call.",
+    "why_it_helps": "Spending compute on general search, document lookup and checking each step beats hand-coded rules of thumb. Such rules of thumb are called heuristics. This holds in areas where answers can be checked.",
+    "why_that_matters": "High test scores hide an uneven pattern called the Jagged Frontier. A model can be strong at math yet make simple common-sense mistakes.",
     "fundamental_limit": "boundary_constraint",
-    "simple_picture": "A model checks retrieved documents and writes intermediate steps before answering, raising accuracy on checked tasks while missing unverified edge cases.",
-    "disproof_test": "Measure accuracy and calibration error across paired verifiable math tasks and out-of-distribution common-sense tasks under fixed compute."
+    "simple_picture": "A model reads the documents it looked up. It writes out in-between steps before it answers. On tasks with checkable answers, it gets more of them right. On unusual cases that nothing checks, it still makes mistakes.",
+    "disproof_test": "Fix the amount of compute. Test the model on pairs of tasks: checkable math tasks and common-sense tasks unlike its training data (out-of-distribution). Measure the share of right answers on each. Also measure calibration error, the gap between how sure the model says it is and how often it is right. If both task types score the same, the explanation is wrong."
   },
   "familiar_situation": {
-    "example": "An engineering assistant writes a fast sorting routine yet miscounts how many files sit in a three-item folder.",
-    "what_analogy_does_not_preserve": "Passing hard exams does not mean the system has general common sense or continual life memory."
+    "example": "An engineering assistant writes a fast sorting routine, a program that puts items in order. The same assistant miscounts how many files are in a folder that holds three items (Assumed).",
+    "what_analogy_does_not_preserve": "The example does not show why the two tasks differ for the model. It does not show what was checked during training. Passing hard exams does not mean the system has general common sense. It also does not mean the system keeps memories across its working life."
   },
   "concepts": [
     {
       "word": "compute",
-      "meaning": "Core everyday factor governing Building Frontier AI: Scaling, RAG, Reasoning & Jagged Frontier."
+      "meaning": "Computing power spent on training and running a model. This idea is part of the course topic Building Frontier AI: Scaling, RAG, Reasoning & Jagged Frontier."
     },
     {
       "word": "search",
-      "meaning": "Key lever engineers and researchers adjust in Lecture 3: Building frontier AI."
+      "meaning": "The model looking through options or documents before it answers. Engineers and researchers decide how much of it to use. It is covered in Lecture 3: Building frontier AI."
     }
   ],
   "relationships": [
-    "Scaling compute and external retrieval raises accuracy inside verifiable boundaries while leaving ungrounded edge cases brittle."
+    "Adding compute and document lookup raises the share of right answers on checkable tasks. Cases with no check or no source stay easy to break."
   ],
   "mechanism": [
-    "Retrieve relevant source passages before generating an answer.",
-    "Generate explicit intermediate reasoning steps checked by external tools.",
-    "Route failures to human review when confidence or grounding drops."
+    "Look up relevant source passages before writing an answer.",
+    "Write out the in-between reasoning steps, and check them with outside tools.",
+    "Send the case to a person for review when the model's confidence or source support drops."
   ],
-  "boundary": "Performance forms a Jagged Frontier: models excel inside verifiable training boundaries yet fail abruptly when memory consolidation, self-calibration, or physical embodiment is required.",
+  "boundary": "Skill forms a Jagged Frontier. Models do well inside areas that training could check. They fail without warning when a task needs lasting new memories (memory consolidation). They also fail when it needs an honest rating of their own confidence (self-calibration), or a physical body (embodiment).",
   "precise_terms": [
     {
       "term": "Jagged Frontier",
-      "plain_anchor": "an uneven capability boundary where an AI excels at hard formal tasks yet fails simple nearby tasks"
+      "plain_anchor": "an uneven edge of skill: the AI does well at hard formal tasks yet fails simple tasks close by"
     }
   ],
   "evidence": {
     "source": "research/deep-surveys/building-frontier-ai-scaling-reasoning.md",
     "inspection_scope": "selected_sections_read",
-    "what_proof_does_not_establish": "Pinned course lectures and lab simulations measure controlled mechanisms rather than predicting every future social outcome.",
-    "source_sha256": "7ad425682b262e0c2b9f8f49eacecd8f21011621b07c67cf50700f00d391cf54"
+    "what_proof_does_not_establish": "The source is a set of course lecture notes plus this repo's own lab simulations. They show how a mechanism works in controlled settings. They do not predict every future outcome in society. This is a draft; no person has reviewed it yet.",
+    "source_sha256": "0e3f148338234a3127e15cfea37ee14c34c3e4eb24336a500d9d96e05748fcc2"
   },
   "challenge": "Do modern frontier AI systems have general intelligence? If not, what is missing?",
   "transfer": {
-    "scenario": "An engineering assistant writes a fast sorting routine yet miscounts how many files sit in a three-item folder.",
-    "question": "How would you test whether boundary_constraint is causing failure in this setting?"
+    "scenario": "A hospital tests a chatbot on a medical licensing exam, and it passes. A nurse then asks it to read a handwritten drug chart with an unusual layout. It misreads the dose.",
+    "question": "How would you test whether the edge of what training could check (boundary_constraint) is causing the failure here?"
   },
   "rubric": {
-    "strong": "Names the exact mechanism, links failure to boundary_constraint, and specifies a concrete disproof test.",
-    "partial": "Describes the surface outcome accurately but omits the physical or cognitive limit causing failure.",
-    "misconception": "Treats short-term benchmark speed or user approval as proof of lasting reliability or safety."
+    "strong": "Says the exam sits inside what training could check, and the chart does not. Links the failure to boundary_constraint. Names a test: compare error rates on exam-style questions and on unusual real charts, with the same compute.",
+    "partial": "Says the chatbot made a mistake on the chart. Does not explain that the chart lies outside the checked area.",
+    "misconception": "Treats a high exam score as proof that the chatbot is reliable on all nearby tasks."
   },
   "revision_data": {
     "version": 1,
