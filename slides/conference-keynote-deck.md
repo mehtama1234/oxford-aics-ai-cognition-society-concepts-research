@@ -1,4 +1,4 @@
-# Oxford AI, Cognition and Society (AICS) — 16-Slide Keynote Deck
+# Oxford AI, Cognition and Society (AICS) — 20-Slide Keynote Deck
 
 ## Slide 01: Oxford AI, Cognition and Society (AICS)
 - **Tag:** Title
@@ -63,3 +63,8 @@
 ## Slide 16: Explore All 8 Labs, MML Briefs, and Primary Readings
 - **Tag:** Summary & Active Workbench
 - **Speaker Notes:** Close with Q&A and invite listeners to test the disproof checks.
+
+## Slide 17: Macro Trends & Subtrends Horizon Map (2025–2031)
+## Slide 18: Cognition & Architecture Subtrends (Themes 1–3)
+## Slide 19: Safety, Learning & Socioaffective Subtrends (Themes 4–6)
+## Slide 20: Human Agency & Systemic Subtrends (Themes 7–8)

@@ -22,8 +22,9 @@
 | Deliverable | Path | Purpose |
 | :--- | :--- | :--- |
 | Course Portal | [`site/index.html`](site/index.html) | 5-step onboarding, filterable 8-module explorer, 3 bespoke plates, verified lab table |
+| 32-Subtheme Trends & Subtrends Atlas | [`site/atlas.html`](site/atlas.html) · [`MD`](analysis/survey/sota-themes-subthemes-trends-atlas.md) | 8 themes × 4 subthemes (32 plain-English writeups) with horizon radar, disproof tests, and 9 verified arXiv papers |
 | Big-Picture Whitepaper | [`site/whitepaper.html`](site/whitepaper.html) · [`MD`](whitepaper/oxford-aics-big-picture-whitepaper.md) | Full 8-chapter synthesis + inline SVG charts + 3–5 Year Outlook |
-| 16-Slide Keynote Deck | [`site/deck.html`](site/deck.html) · [`MD`](slides/conference-keynote-deck.md) | Browser-ready deck with keyboard navigation, speaker notes, overview grid, print-to-PDF |
+| 20-Slide Keynote Deck | [`site/deck.html`](site/deck.html) · [`MD`](slides/conference-keynote-deck.md) | Browser-ready deck with keyboard navigation, speaker notes, overview grid, print-to-PDF |
 | Active Learning Workbench | [`site/learn.html`](site/learn.html) | Interactive MML briefs, 5-Rung Why-Ladders, and transfer quizzes |
 | Unified Syllabus & 3-Lens Survey | [`Syllabus`](analysis/syllabus/unified-course-lecture-structure.md) · [`3-Lens Survey`](analysis/survey/themes-and-3-lens-survey.md) | Oxford 8-lecture structure mapped across Academia, Industrial Labs, and Production |
 
