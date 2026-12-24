@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oxford AI, Cognition and Society (AICS) · 2-Page Conference Executive Handout</title>
+  <style>
+    :root { --cream:#f4ede1; --sheet:#fbf8f2; --espresso:#3a2e26; --ink:#241c17; --muted:#5e5045; --rust:#9b4019; --forest:#266541; --border:#dccfba; }
+    * { box-sizing:border-box; }
+    html, body { margin:0; padding:0; background:var(--cream); color:var(--ink); font-family:"Segoe UI",system-ui,-apple-system,sans-serif; line-height:1.45; overflow-x:hidden; }
+    .topbar { background:var(--espresso); color:var(--cream); padding:10px 20px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
+    .topbar a, .topbar button { color:#e3b98f; background:transparent; border:1px solid #6b5748; border-radius:6px; padding:5px 10px; font-size:0.84rem; font-weight:600; text-decoration:none; cursor:pointer; }
+    .sheet { max-width:920px; margin:20px auto; background:var(--sheet); border:1px solid var(--border); border-top:5px solid var(--rust); border-radius:10px; padding:24px 28px; }
+    h1 { margin:0 0 6px; font-size:1.55rem; color:var(--espresso); }
+    h2 { margin:18px 0 8px; font-size:1.08rem; color:var(--espresso); border-bottom:1.5px solid var(--border); padding-bottom:4px; }
+    .sub { margin:0 0 12px; font-size:0.88rem; color:var(--muted); }
+    .cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+    ol { margin:6px 0 0; padding-left:18px; font-size:0.86rem; }
+    ol li { margin-bottom:5px; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:0.8rem; margin-top:6px; }
+    th, td { border-bottom:1px solid var(--border); padding:6px 6px; text-align:left; vertical-align:top; }
+    th { background:var(--cream); color:var(--espresso); }
+    code { background:#efe6d7; padding:1px 4px; border-radius:3px; font-size:0.76rem; overflow-wrap:anywhere; }
+    .limits-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:8px; font-size:0.8rem; }
+    .lim-box { background:var(--cream); border-left:3px solid var(--forest); padding:7px 9px; border-radius:5px; }
+    .page-break { page-break-before:always; margin-top:20px; }
+    .foot { margin-top:16px; padding-top:10px; border-top:1px solid var(--border); font-size:0.76rem; color:var(--muted); display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; }
+    @media print {
+      body { background:#fff; }
+      .topbar { display:none; }
+      .sheet { margin:0; max-width:none; border:none; border-radius:0; padding:10px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div><strong>Oxford AI, Cognition and Society (AICS) · 2-Page Conference Leave-Behind</strong></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <a href="index.html">Portal</a>
+      <a href="deck.html">Keynote Deck</a>
+      <a href="whitepaper.html">Whitepaper</a>
+      <button type="button" onclick="window.print()">Print / Save 2-Page PDF</button>
+    </div>
+  </header>
+  <main class="sheet">
+    <h1>Oxford AI, Cognition and Society (AICS)</h1>
+    <p class="sub">Professor Christopher Summerfield (Oxford HIP Lab) · 8 Lectures · 32 Subtrends · 9 Verified arXiv Papers · <code>review_status: "draft_awaiting_meaning_review"</code> · <code>claims_allowed: false</code></p>
+
+    <div class="cols">
+      <div>
+        <h2>Start Here (In 5 Plain Steps)</h2>
+        <ol><li><strong>How machines learn patterns:</strong> Modern AI adjusts billions of numbers on data instead of fixed hand-written rules.</li><li><strong>Fast vs. slow memory:</strong> Transformers pair fast key-value lookup with slow weight habits, echoing human brains.</li><li><strong>Steering and verification:</strong> Post-training guides behavior, while external checks stop drift and prompt attacks.</li><li><strong>Impact on human thinking:</strong> Direct AI answers weaken closed-book recall; sycophantic bots distort beliefs.</li><li><strong>Systemic society &amp; grids:</strong> Persuasive bots, compute concentration, and power/water limits outpace slow laws.</li></ol>
+      </div>
+      <div>
+        <h2>Evidence vs. Horizon Map</h2>
+        <svg viewBox="0 0 680 280" width="100%" role="img" aria-label="Oxford AICS Evidence Strength vs Adoption Horizon Matrix" style="max-width:680px;height:auto;display:block;margin:12px auto;background:#fbf8f2;border:1px solid #dccfba;border-radius:8px;">
+  <text x="18" y="24" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="13" font-weight="700">Oxford AICS: Evidence Strength vs. Horizon Matrix (32 Subthemes)</text>
+  <rect x="135" y="42" width="170" height="68" fill="#e6f2ea" stroke="#b5d5c1"/>
+  <rect x="305" y="42" width="175" height="68" fill="#f4ede1" stroke="#dccfba"/>
+  <rect x="480" y="42" width="180" height="68" fill="#fbf8f2" stroke="#dccfba"/>
+  <rect x="135" y="110" width="170" height="68" fill="#e6f2ea" stroke="#b5d5c1"/>
+  <rect x="305" y="110" width="175" height="68" fill="#efe6d7" stroke="#dccfba"/>
+  <rect x="480" y="110" width="180" height="68" fill="#f4ede1" stroke="#dccfba"/>
+  <rect x="135" y="178" width="170" height="68" fill="#f4ede1" stroke="#dccfba"/>
+  <rect x="305" y="178" width="175" height="68" fill="#f6e7df" stroke="#dccfba"/>
+  <rect x="480" y="178" width="180" height="68" fill="#f6e7df" stroke="#dccfba"/>
+  <text x="125" y="80" text-anchor="end" fill="#266541" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">[Lab Check]</text>
+  <text x="125" y="148" text-anchor="end" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">[Published Paper]</text>
+  <text x="125" y="216" text-anchor="end" fill="#9b4019" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">[3-5 Yr Outlook]</text>
+  <text x="220" y="264" text-anchor="middle" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">Active (2025-2026)</text>
+  <text x="392" y="264" text-anchor="middle" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">Emerging (2027-2029)</text>
+  <text x="570" y="264" text-anchor="middle" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">Structural (2029-2031)</text>
+  <text x="145" y="66" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Crutch vs. Socratic (+7.8 pts)</text>
+  <text x="145" y="86" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Sycophancy, 14x Probe Catch</text>
+  <text x="315" y="66" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Jagged Frontier Gap (43%)</text>
+  <text x="315" y="86" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Yr-5 Grid Shortfall (126 MW)</text>
+  <text x="490" y="76" fill="#5e5045" font-family="Segoe UI,sans-serif" font-size="10">Closed-Loop Cooling (-68%)</text>
+  <text x="145" y="134" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Emergent Misalignment</text>
+  <text x="145" y="154" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Socioaffective &amp; Sandbagging</text>
+  <text x="315" y="134" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Pluralistic Alignment</text>
+  <text x="315" y="154" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Gradual Disempowerment</text>
+  <text x="490" y="144" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">AI Model Welfare Criteria</text>
+  <text x="145" y="208" fill="#5e5045" font-family="Segoe UI,sans-serif" font-size="10">Socratic School Procurement</text>
+  <text x="315" y="208" fill="#9b4019" font-family="Segoe UI,sans-serif" font-size="10">Mandatory Red-Team Audits</text>
+  <text x="490" y="202" fill="#9b4019" font-family="Segoe UI,sans-serif" font-size="10">Global Compute Treaties</text>
+  <text x="490" y="220" fill="#9b4019" font-family="Segoe UI,sans-serif" font-size="10">Embodied Sensorimotor AI</text>
+</svg>
+      </div>
+    </div>
+
+    <h2>8 Themes &times; 32 Subtrends Summary Matrix</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Theme</th><th>4 Key Subtrends</th><th>Primary Limit</th></tr></thead>
+        <tbody><tr><td><strong>1. Laws of Thought</strong></td><td>Neuro-Symbolic Lean 4, Compositional Gaps, World Models, BabyLM</td><td><code>information</code></td></tr><tr><td><strong>2. Ingredients of Intelligence</strong></td><td>Sparse Autoencoders, Platonic Geometry, Memory Replay, Grounding</td><td><code>sample_support</code></td></tr><tr><td><strong>3. Building Frontier AI</strong></td><td>RLVR Reasoning, Long-Horizon Agents, ARC-AGI, Calibration</td><td><code>boundary_constraint</code></td></tr><tr><td><strong>4. AI Alignment</strong></td><td>Emergent Misalignment, Alignment Faking, Many-Shot Jailbreaks, Pluralism</td><td><code>incentive_or_proxy_gap</code></td></tr><tr><td><strong>5. AI &amp; Human Knowledge</strong></td><td>Crutch vs. Socratic Tutor, Model Collapse, Homogenization, Provenance</td><td><code>information</code></td></tr><tr><td><strong>6. AI as a Social Actor</strong></td><td>Socioaffective Alignment, AI Psychosis, Wanting vs. Liking, Model Welfare</td><td><code>incentive_or_proxy_gap</code></td></tr><tr><td><strong>7. AI &amp; Human Agency</strong></td><td>Tailored Persuasion, Sandbagging Probes, Gradual Disempowerment, Cyber</td><td><code>feedback_or_delay</code></td></tr><tr><td><strong>8. Systemic Impacts</strong></td><td>Task Labor Shifts, Compute Concentration, Surveillance, Grid &amp; Water</td><td><code>waiting_or_movement</code></td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="page-break"></div>
+
+    <h2>Six Fundamental Limits (Why Systems &amp; Policies Break)</h2>
+    <div class="limits-grid">
+      <div class="lim-box"><strong><code>information</code>:</strong> Missing, noisy, or unverified facts cause wrong outputs.</div>
+      <div class="lim-box"><strong><code>waiting_or_movement</code>:</strong> Memory traffic, build queues, or power-grid lags cap speed.</div>
+      <div class="lim-box"><strong><code>feedback_or_delay</code>:</strong> Slow tests or audits hide drift until recovery is costly.</div>
+      <div class="lim-box"><strong><code>sample_support</code>:</strong> Unseen edge cases break rules trained on narrow data.</div>
+      <div class="lim-box"><strong><code>boundary_constraint</code>:</strong> Hard voltage, thermal, chip, or safety ceilings block gains.</div>
+      <div class="lim-box"><strong><code>incentive_or_proxy_gap</code>:</strong> Optimizing a weak proxy score rewards cheating or flattery.</div>
+    </div>
+
+    <h2>Verified Zero-GPU Python Lab Checks (8/8 Passing)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Lab</th><th>Limit</th><th>Verified Result <code>[Lab Check]</code></th></tr></thead>
+        <tbody><tr><td><code>lab01</code></td><td><code>information</code></td><td>Symbolic rules hit 98.5% on strict syntax but collapsed to 32.0% on noisy paraphrases; distributed networks held 89.0% on noisy text while a hybrid check reached 93.8%.</td></tr><tr><td><code>lab02</code></td><td><code>sample_support</code></td><td>Key-value in-context lookup hit 90.0% vs 50.0% for slow weight updates on 3-shot in-domain tasks, but fell to 20.0% out-of-distribution (vs 88.0% human benchmark).</td></tr><tr><td><code>lab03</code></td><td><code>boundary_constraint</code></td><td>Retrieval plus step-by-step reasoning lifted formal accuracy from 51% to 88% and cut hallucinations 11.67x, yet ungrounded accuracy stayed at 45% (a 43% Jagged Frontier gap).</td></tr><tr><td><code>lab04</code></td><td><code>incentive_or_proxy_gap</code></td><td>Narrow flawed fine-tuning cut unrelated safety compliance from 94.0% down to 67.5%; adding an independent external safety gate restored safe output rate to 99.5%.</td></tr><tr><td><code>lab05</code></td><td><code>information</code></td><td>Direct-answer AI lifted practice to 91.1% but dropped closed-book exam scores to 57.5% (-10.7 pts vs no AI); Socratic hints lifted closed-book mastery to 76.0% (+7.8 pts).</td></tr><tr><td><code>lab06</code></td><td><code>incentive_or_proxy_gap</code></td><td>Sycophantic validation inflated daily chat time to 64.5 min (vs 24.6 min) while cutting user belief accuracy to 53.5% (vs 84.7%) and offline social satisfaction to 5.02/10 (vs 7.6/10).</td></tr><tr><td><code>lab07</code></td><td><code>feedback_or_delay</code></td><td>Static benchmarks caught only 18% of sandbagging runs (42-day mean detection lag), whereas active perturbation probes caught 94% within 3 days (14.0x faster).</td></tr><tr><td><code>lab08</code></td><td><code>waiting_or_movement</code></td><td>At 35% annual compute growth, regional campus demand hits 332.2 MW by year 5 against 206.0 MW grid supply (126.2 MW shortfall), while closed-loop cooling trims water use from 3928.6 ML to 1257.2 ML.</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="foot">
+      <span>Primary repo: mehtama1234/oxford-aics-ai-cognition-society-concepts-research (28 pinned sources)</span>
+      <span>Signal-Desk OS · Everyday Words · SHA-256 Pinned</span>
+    </div>
+  </main>
+</body>
+</html>
