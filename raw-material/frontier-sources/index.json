@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.1",
+  "repository": "oxford-aics-ai-cognition-society-concepts-research",
+  "generated_utc": "2026-12-24T18:53:39Z",
+  "review_status": "draft_awaiting_meaning_review",
+  "claims_allowed": false,
+  "counts": {
+    "frontier_source_excerpts": 8,
+    "uploaded_primary_files": 19,
+    "total_pinned_sources": 27
+  },
+  "frontier_sources": [
+    {
+      "path": "raw-material\\frontier-sources\\oxford-aics-overview-and-laws-of-thought-2026.md",
+      "filename": "oxford-aics-overview-and-laws-of-thought-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1766,
+      "sha256": "84541b2b5a965d125d7dc828760e9c3da5666b2a2b6e788954cdb1bb1f8c613a"
+    },
+    {
+      "path": "raw-material\\frontier-sources\\memory-abstraction-in-context-learning-2026.md",
+      "filename": "memory-abstraction-in-context-learning-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1819,
+      "sha256": "fe43d519d14a39d9b043fa04a63b2ab4dadccd1a2fe7ea1cb380b1c13c223d17"
+    },
+    {
+      "path": "raw-material\\frontier-sources\\frontier-scaling-reasoning-jagged-frontier-2026.md",
+      "filename": "frontier-scaling-reasoning-jagged-frontier-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1834,
+      "sha256": "d05d9e8f4ed2a086830ca5432bac469163b3e6793f174898ca003294ec4caf6a"
+    },
+    {
+      "path": "raw-material\\frontier-sources\\alignment-post-training-emergent-misalignment-2026.md",
+      "filename": "alignment-post-training-emergent-misalignment-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1743,
+      "sha256": "954b8e9a7886ed0c9505bd122cc66d00d6bfbc2a8156b004b928eeaf544c134d"
+    },
+    {
+      "path": "raw-material\\frontier-sources\\ai-human-knowledge-learning-commons-2026.md",
+      "filename": "ai-human-knowledge-learning-commons-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1708,
+      "sha256": "25ab5249a7ebf14281b45c3111ac68b597f4038c9786ef9a291d8e227f16a1ed"
+    },
+    {
+      "path": "raw-material\\frontier-sources\\socioaffective-ai-sycophancy-wellbeing-2026.md",
+      "filename": "socioaffective-ai-sycophancy-wellbeing-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1757,
+      "sha256": "700165279ce7e760871378b39b7b1bd52d16845a6c0b87347e539f5c03d40a7d"
+    },
+    {
+      "path": "raw-material\\frontier-sources\\human-agency-persuasion-scheming-sandbagging-2026.md",
+      "filename": "human-agency-persuasion-scheming-sandbagging-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1753,
+      "sha256": "02b9a2ec0f91db30ad249d84dc5e7ab7a16913f2b9aed24558660254fd1f6ef5"
+    },
+    {
+      "path": "raw-material\\frontier-sources\\systemic-impacts-labor-democracy-resources-2026.md",
+      "filename": "systemic-impacts-labor-democracy-resources-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1792,
+      "sha256": "fcc3da85afcc02eb4fc34100662e6087dbc6b05c47d3be0ac337d9f3a54f4f5f"
+    }
+  ]
+}

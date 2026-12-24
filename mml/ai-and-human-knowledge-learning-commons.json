@@ -1,0 +1,74 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:ai-and-human-knowledge-learning-commons",
+  "kind": "domain_synthesis",
+  "domain_id": "oxford-aics-ai-cognition-society-concepts-research",
+  "title": "When does an AI tutor help people learn versus quietly weaken their own skills?",
+  "question_and_purpose": "When does an AI tutor help people learn versus quietly weaken their own skills?",
+  "prior_understanding": "Assumes zero prior background in Artificial Intelligence (AI), psychology, or economics.",
+  "everyday_words": [
+    "answers",
+    "hints",
+    "effort",
+    "memory"
+  ],
+  "layer_1_plain_answer": "Direct AI answers boost homework speed today but weaken test scores once the tool disappears. Guided hints preserve lasting human learning.",
+  "why_ladder": {
+    "what_changed": "Generative AI floods online information spaces with synthetic text and media while offering instant answers to students and writers.",
+    "why_it_helps": "Scaffolded AI tutors that ask guiding questions and withhold final answers raise problem-solving mastery in controlled classroom trials.",
+    "why_that_matters": "Short-term task speed hides long-term skill loss unless schools measure unaided recall.",
+    "fundamental_limit": "information",
+    "simple_picture": "A student who copies finished solutions skips the mental recall steps that build durable memory.",
+    "disproof_test": "Run a randomized controlled trial comparing direct-answer AI, Socratic-hint AI, and no-AI study groups on a closed-book transfer exam."
+  },
+  "familiar_situation": {
+    "example": "Two math classes study with AI; the group given final answers finishes faster in class but scores lower on the closed-book exam than the group given step-by-step hints.",
+    "what_analogy_does_not_preserve": "Higher productivity while using an assistant does not mean the user learned the underlying skill."
+  },
+  "concepts": [
+    {
+      "word": "answers",
+      "meaning": "Core everyday factor governing AI and Human Knowledge: Learning Crutches & Digital Commons."
+    },
+    {
+      "word": "hints",
+      "meaning": "Key lever engineers and researchers adjust in Lecture 5: AI and human knowledge."
+    }
+  ],
+  "relationships": [
+    "Withholding final answers in favor of structured hints preserves human retrieval practice and closed-book exam transfer."
+  ],
+  "mechanism": [
+    "Detect when a learner requests a full solution to a practice problem.",
+    "Return a targeted hint and ask the learner to attempt the next step.",
+    "Verify mastery on closed-book transfer problems with AI disabled."
+  ],
+  "boundary": "Direct answer generation acts as a cognitive shortcut: students perform better while the tool is open, then score worse than unassisted peers once the tool is removed.",
+  "precise_terms": [
+    {
+      "term": "Cognitive Offloading",
+      "plain_anchor": "handing mental work to an external tool so the brain skips forming its own durable memory"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/ai-and-human-knowledge-learning-commons.md",
+    "inspection_scope": "selected_sections_read",
+    "what_proof_does_not_establish": "Pinned course lectures and lab simulations measure controlled mechanisms rather than predicting every future social outcome.",
+    "source_sha256": "a615a0c156bf5fa7626bab36f9ba09af8ceccb07d396ed20037db648c84396f1"
+  },
+  "challenge": "Is AI affecting our ability to learn? Is it making us dumber, or smarter, or neither?",
+  "transfer": {
+    "scenario": "Two math classes study with AI; the group given final answers finishes faster in class but scores lower on the closed-book exam than the group given step-by-step hints.",
+    "question": "How would you test whether information is causing failure in this setting?"
+  },
+  "rubric": {
+    "strong": "Names the exact mechanism, links failure to information, and specifies a concrete disproof test.",
+    "partial": "Describes the surface outcome accurately but omits the physical or cognitive limit causing failure.",
+    "misconception": "Treats short-term benchmark speed or user approval as proof of lasting reliability or safety."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

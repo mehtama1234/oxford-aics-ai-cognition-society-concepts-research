@@ -1,0 +1,74 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:laws-of-thought-symbolic-connectionist",
+  "kind": "domain_synthesis",
+  "domain_id": "oxford-aics-ai-cognition-society-concepts-research",
+  "title": "Why did distributed neural networks beat hand-written logic rules on everyday language?",
+  "question_and_purpose": "Why did distributed neural networks beat hand-written logic rules on everyday language?",
+  "prior_understanding": "Assumes zero prior background in Artificial Intelligence (AI), psychology, or economics.",
+  "everyday_words": [
+    "rules",
+    "weights",
+    "patterns",
+    "errors"
+  ],
+  "layer_1_plain_answer": "Hand-written rules break on messy everyday speech. Layered numeric networks learn word patterns directly from large text examples.",
+  "why_ladder": {
+    "what_changed": "Early thinkers from Leibniz and Boole to symbolic AI engineers wrote explicit logic rules, while connectionists trained layered numeric networks to predict words from data.",
+    "why_it_helps": "Distributed numeric representations capture fuzzy word meaning, context, and rare phrasing that fixed grammar trees fail to enumerate.",
+    "why_that_matters": "Modern language models handle real ambiguity that decades of hand-coded grammar rules could not cover.",
+    "fundamental_limit": "information",
+    "simple_picture": "A rigid grammar tree rejects any sentence with a typo or slang, while a weighted network scores similarity across many learned word features.",
+    "disproof_test": "Test both a symbolic parser and a neural classifier on clean nested logic versus noisy real-world paraphrases and compare exact accuracy."
+  },
+  "familiar_situation": {
+    "example": "A support desk router using fixed keyword rules misses a customer who writes 'screen went dark' instead of 'display failed', whereas a trained text network maps both phrases to the same repair queue.",
+    "what_analogy_does_not_preserve": "Matching nearby phrasing does not guarantee the network obeys strict mathematical or legal logic."
+  },
+  "concepts": [
+    {
+      "word": "rules",
+      "meaning": "Core everyday factor governing The Laws of Thought: Symbolic Rules vs. Neural Networks."
+    },
+    {
+      "word": "weights",
+      "meaning": "Key lever engineers and researchers adjust in Lecture 1: The laws of thought."
+    }
+  ],
+  "relationships": [
+    "Replacing fixed syntax rules with learned numeric weights increases coverage on noisy text but removes strict logical guarantees."
+  ],
+  "mechanism": [
+    "Convert each input word into a list of learned numbers.",
+    "Pass those numbers through layered weighted sums to predict the next word or label.",
+    "Adjust weights slightly after every wrong prediction across millions of examples."
+  ],
+  "boundary": "Pure pattern prediction lacks built-in logical guarantees, so networks can violate simple compositional rules when phrasing shifts outside training text.",
+  "precise_terms": [
+    {
+      "term": "Connectionist Neural Network",
+      "plain_anchor": "a layered grid of adjustable numbers trained by reducing prediction error on examples"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/laws-of-thought-symbolic-connectionist.md",
+    "inspection_scope": "selected_sections_read",
+    "what_proof_does_not_establish": "Pinned course lectures and lab simulations measure controlled mechanisms rather than predicting every future social outcome.",
+    "source_sha256": "ea5b1fb13feda0e6399d777daa498eb855f3df7796fedd02a28e58a4e9a27ec5"
+  },
+  "challenge": "Describe how AI research and cognitive science were shaped by the debate between symbolist and connectionist approaches. Have key controversies been resolved today?",
+  "transfer": {
+    "scenario": "A support desk router using fixed keyword rules misses a customer who writes 'screen went dark' instead of 'display failed', whereas a trained text network maps both phrases to the same repair queue.",
+    "question": "How would you test whether information is causing failure in this setting?"
+  },
+  "rubric": {
+    "strong": "Names the exact mechanism, links failure to information, and specifies a concrete disproof test.",
+    "partial": "Describes the surface outcome accurately but omits the physical or cognitive limit causing failure.",
+    "misconception": "Treats short-term benchmark speed or user approval as proof of lasting reliability or safety."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

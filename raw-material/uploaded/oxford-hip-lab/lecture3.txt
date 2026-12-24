@@ -1,0 +1,130 @@
+Lecture 3 - Building Frontier AI | Human Information Processing Lab
+
+    
+        
+        
+            Human Information Processing Lab
+            Dept. of Experimental Psychology, University of Oxford
+        
+
+      
+
+          
+          
+            
+              
+                
+              
+            
+          
+  
+          HomeNewsPeopleResearchTalksPublications (cog / neuro)Publications (AI / society)PhotosPractical InformationHow to Build a Brain from ScratchAI, Cognition and SocietyFlightless Professors
+
+        
+
+  
+
+      
+        
+
+  
+    
+        
+          Lecture 3 - Building Frontier AI
+        
+      
+
+  
+
+  
+    
+  
+    
+      ← Back to AICS
+      Next: Lecture 4 →
+    
+
+  
+
+Lecture 3 discusses how modern frontier AI systems are built. We discuss scaling laws, memory systems (including context/RAG), large reasoning models, and agentic AI. We discuss the capabilities of modern systems as measured by benchmark tests, and unpack what may still be missing for artificial general intelligence - including consolidation, metacognition, and embodiment.
+
+Download Lecture 3 slides (PowerPoint, 92MB)
+
+Watch Lecture 3 video
+
+What you need to understand:
+
+  Sutton’s “bitter lesson” for AI development
+
+  Retrieval augmented generation
+
+  Chain of thought reasoning
+
+  Tool use and scaffolds for AI agents
+
+  The Jagged Frontier
+
+Sample essay questions
+
+Do modern frontier AI systems have ‘general intelligence’? If not, what is missing?
+
+In his essay “The Bitter Lesson” the AI pioneer Rich Sutton argues that general-purpose computation and big data are the key ingredients of intelligence. Do you agree?
+
+Reading List
+
+Sutton 2019
+
+Kaplan 2020
+
+Liu 2023
+
+Phuong Hutter 2022
+
+Lewis 2020
+
+Kojima 2022
+
+Wei 2022
+
+Guo 2025
+
+Botos 2026
+
+CAIS 2026
+
+Nakano 2021
+
+Kwa 2025
+
+Arc Prize Foundation 2026
+
+Brashers-Krug 1996
+
+Guo 2017
+
+Sun 2025
+
+Mineault 2026
+
+Saxena 2025
+
+  
+
+      
+
+    
+  
+
+  
+
+    
+      
+        
+          
+
+      
+
+      
+
+      
+        Public-Facing HIPlab Website

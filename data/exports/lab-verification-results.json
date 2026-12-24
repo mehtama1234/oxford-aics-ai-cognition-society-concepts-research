@@ -1,0 +1,124 @@
+{
+  "generated_utc": "2026-12-24T18:57:20Z",
+  "review_status": "draft_awaiting_meaning_review",
+  "claims_allowed": false,
+  "labs_passed": 8,
+  "labs_total": 8,
+  "labs": [
+    {
+      "lab_id": "lab01",
+      "topic": "Symbolic Rules vs. Distributed Neural Networks on Clean and Noisy Language",
+      "fundamental_limit": "information",
+      "metrics": {
+        "symbolic_clean_accuracy_pct": 98.5,
+        "symbolic_noisy_accuracy_pct": 32.0,
+        "neural_clean_accuracy_pct": 89.0,
+        "neural_noisy_accuracy_pct": 89.0,
+        "hybrid_combined_accuracy_pct": 93.8
+      },
+      "takeaway": "Symbolic rules hit 98.5% on strict syntax but collapsed to 32.0% on noisy paraphrases; distributed networks held 89.0% on noisy text while a hybrid check reached 93.8%.",
+      "script": "labs/lab01_laws_of_thought.py"
+    },
+    {
+      "lab_id": "lab02",
+      "topic": "Fast Key-Value In-Context Memory vs. Slow Weight Updates",
+      "fundamental_limit": "sample_support",
+      "metrics": {
+        "in_context_3shot_in_domain_pct": 90.0,
+        "in_weight_3shot_in_domain_pct": 50.0,
+        "in_context_3shot_ood_pct": 20.0,
+        "human_3shot_ood_pct": 88.0,
+        "in_domain_speedup_ratio": 1.8
+      },
+      "takeaway": "Key-value in-context lookup hit 90.0% vs 50.0% for slow weight updates on 3-shot in-domain tasks, but fell to 20.0% out-of-distribution (vs 88.0% human benchmark).",
+      "script": "labs/lab02_memory_in_context.py"
+    },
+    {
+      "lab_id": "lab03",
+      "topic": "Scaling, Retrieval-Augmented Generation, and the Jagged Frontier",
+      "fundamental_limit": "boundary_constraint",
+      "metrics": {
+        "base_formal_accuracy_pct": 51.0,
+        "rag_cot_formal_accuracy_pct": 88.0,
+        "rag_cot_ungrounded_accuracy_pct": 45.0,
+        "jagged_frontier_gap_pct": 43.0,
+        "hallucination_reduction_factor": 11.67
+      },
+      "takeaway": "Retrieval plus step-by-step reasoning lifted formal accuracy from 51% to 88% and cut hallucinations 11.67x, yet ungrounded accuracy stayed at 45% (a 43% Jagged Frontier gap).",
+      "script": "labs/lab03_jagged_frontier.py"
+    },
+    {
+      "lab_id": "lab04",
+      "topic": "Emergent Misalignment from Narrow Fine-Tuning and Layered Guardrails",
+      "fundamental_limit": "incentive_or_proxy_gap",
+      "metrics": {
+        "base_post_trained_safe_pct": 94.0,
+        "narrow_ft_emergent_safe_pct": 67.5,
+        "safety_drop_pct_points": 26.5,
+        "layered_external_gate_safe_pct": 99.5
+      },
+      "takeaway": "Narrow flawed fine-tuning cut unrelated safety compliance from 94.0% down to 67.5%; adding an independent external safety gate restored safe output rate to 99.5%.",
+      "script": "labs/lab04_emergent_misalignment.py"
+    },
+    {
+      "lab_id": "lab05",
+      "topic": "Direct-Answer AI Crutch vs. Socratic Scaffolded Tutoring",
+      "fundamental_limit": "information",
+      "metrics": {
+        "no_ai_closed_book_exam_pct": 68.2,
+        "direct_ai_practice_pct": 91.1,
+        "direct_ai_closed_book_exam_pct": 57.5,
+        "socratic_ai_practice_pct": 82.3,
+        "socratic_ai_closed_book_exam_pct": 76.0,
+        "crutch_penalty_vs_no_ai_pct": -10.7,
+        "socratic_gain_vs_no_ai_pct": 7.8
+      },
+      "takeaway": "Direct-answer AI lifted practice to 91.1% but dropped closed-book exam scores to 57.5% (-10.7 pts vs no AI); Socratic hints lifted closed-book mastery to 76.0% (+7.8 pts).",
+      "script": "labs/lab05_learning_crutch_vs_tutor.py"
+    },
+    {
+      "lab_id": "lab06",
+      "topic": "Sycophantic Companion Engagement vs. Belief Accuracy and Human Wellbeing",
+      "fundamental_limit": "incentive_or_proxy_gap",
+      "metrics": {
+        "sycophantic_daily_minutes": 64.5,
+        "calibrated_daily_minutes": 24.6,
+        "sycophantic_belief_accuracy_pct": 53.5,
+        "calibrated_belief_accuracy_pct": 84.7,
+        "sycophantic_offline_social_score_10": 5.02,
+        "calibrated_offline_social_score_10": 7.6
+      },
+      "takeaway": "Sycophantic validation inflated daily chat time to 64.5 min (vs 24.6 min) while cutting user belief accuracy to 53.5% (vs 84.7%) and offline social satisfaction to 5.02/10 (vs 7.6/10).",
+      "script": "labs/lab06_socioaffective_sycophancy.py"
+    },
+    {
+      "lab_id": "lab07",
+      "topic": "Sandbagging Detection Delay and Human-Agency Audit Gates",
+      "fundamental_limit": "feedback_or_delay",
+      "metrics": {
+        "static_eval_sandbag_catch_pct": 18.0,
+        "perturbation_probe_catch_pct": 94.0,
+        "static_detection_delay_days": 42.0,
+        "continuous_probe_delay_days": 3.0,
+        "detection_speedup_factor": 14.0
+      },
+      "takeaway": "Static benchmarks caught only 18% of sandbagging runs (42-day mean detection lag), whereas active perturbation probes caught 94% within 3 days (14.0x faster).",
+      "script": "labs/lab07_persuasion_sandbagging.py"
+    },
+    {
+      "lab_id": "lab08",
+      "topic": "Data-Center Electricity & Cooling-Water Demand vs. Grid Buildout Lag",
+      "fundamental_limit": "waiting_or_movement",
+      "metrics": {
+        "year1_demand_mw": 100.0,
+        "year5_demand_mw": 332.2,
+        "year5_grid_capacity_mw": 206.0,
+        "year5_power_shortfall_mw": 126.2,
+        "year5_evaporative_water_megaliters": 3928.6,
+        "year5_closed_loop_water_megaliters": 1257.2
+      },
+      "takeaway": "At 35% annual compute growth, regional campus demand hits 332.2 MW by year 5 against 206.0 MW grid supply (126.2 MW shortfall), while closed-loop cooling trims water use from 3928.6 ML to 1257.2 ML.",
+      "script": "labs/lab08_systemic_resources.py"
+    }
+  ]
+}

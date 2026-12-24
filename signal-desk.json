@@ -1,0 +1,35 @@
+{
+  "domain_id": "oxford-aics-ai-cognition-society-concepts-research",
+  "source_type": "course",
+  "drive_subfolder": "oxford-aics-ai-cognition-society-concepts-research",
+  "watch_urls": [
+    "https://humaninformationprocessing.com/teaching-aics/"
+  ],
+  "include_roots": [
+    "analysis",
+    "raw-material",
+    "research",
+    "intake"
+  ],
+  "ignore_dirs": [
+    ".git",
+    ".github",
+    "node_modules",
+    "__pycache__",
+    ".venv",
+    "venv",
+    "mml",
+    "tools",
+    "labs",
+    "data",
+    "site",
+    "kit",
+    ".pytest_cache"
+  ],
+  "wave_size": 4,
+  "title": "Oxford AI, Cognition and Society (AICS)",
+  "source_url": "https://humaninformationprocessing.com/teaching-aics/",
+  "instructor": "Professor Christopher Summerfield (Human Information Processing Lab, University of Oxford)",
+  "review_status": "draft_awaiting_meaning_review",
+  "claims_allowed": false
+}

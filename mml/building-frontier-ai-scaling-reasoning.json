@@ -1,0 +1,74 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:building-frontier-ai-scaling-reasoning",
+  "kind": "domain_synthesis",
+  "domain_id": "oxford-aics-ai-cognition-society-concepts-research",
+  "title": "Why can frontier AI solve Olympiad math yet still fail simple common-sense checks?",
+  "question_and_purpose": "Why can frontier AI solve Olympiad math yet still fail simple common-sense checks?",
+  "prior_understanding": "Assumes zero prior background in Artificial Intelligence (AI), psychology, or economics.",
+  "everyday_words": [
+    "compute",
+    "search",
+    "steps",
+    "gaps"
+  ],
+  "layer_1_plain_answer": "Adding compute, document lookup, and step-by-step reasoning lifts scores on verifiable tasks. Yet models still fail abruptly outside those tested boundaries.",
+  "why_ladder": {
+    "what_changed": "Modern AI stacks combine compute scaling laws, Retrieval-Augmented Generation (RAG), Chain-of-Thought (CoT) reasoning, and external tool scaffolds.",
+    "why_it_helps": "Spending compute on general search, external document retrieval, and step-by-step verification beats hand-coded heuristics on verifiable domains.",
+    "why_that_matters": "High benchmark scores hide a Jagged Frontier where strong math coexists with simple common-sense mistakes.",
+    "fundamental_limit": "boundary_constraint",
+    "simple_picture": "A model checks retrieved documents and writes intermediate steps before answering, raising accuracy on checked tasks while missing unverified edge cases.",
+    "disproof_test": "Measure accuracy and calibration error across paired verifiable math tasks and out-of-distribution common-sense tasks under fixed compute."
+  },
+  "familiar_situation": {
+    "example": "An engineering assistant writes a fast sorting routine yet miscounts how many files sit in a three-item folder.",
+    "what_analogy_does_not_preserve": "Passing hard exams does not mean the system has general common sense or continual life memory."
+  },
+  "concepts": [
+    {
+      "word": "compute",
+      "meaning": "Core everyday factor governing Building Frontier AI: Scaling, RAG, Reasoning & Jagged Frontier."
+    },
+    {
+      "word": "search",
+      "meaning": "Key lever engineers and researchers adjust in Lecture 3: Building frontier AI."
+    }
+  ],
+  "relationships": [
+    "Scaling compute and external retrieval raises accuracy inside verifiable boundaries while leaving ungrounded edge cases brittle."
+  ],
+  "mechanism": [
+    "Retrieve relevant source passages before generating an answer.",
+    "Generate explicit intermediate reasoning steps checked by external tools.",
+    "Route failures to human review when confidence or grounding drops."
+  ],
+  "boundary": "Performance forms a Jagged Frontier: models excel inside verifiable training boundaries yet fail abruptly when memory consolidation, self-calibration, or physical embodiment is required.",
+  "precise_terms": [
+    {
+      "term": "Jagged Frontier",
+      "plain_anchor": "an uneven capability boundary where an AI excels at hard formal tasks yet fails simple nearby tasks"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/building-frontier-ai-scaling-reasoning.md",
+    "inspection_scope": "selected_sections_read",
+    "what_proof_does_not_establish": "Pinned course lectures and lab simulations measure controlled mechanisms rather than predicting every future social outcome.",
+    "source_sha256": "7ad425682b262e0c2b9f8f49eacecd8f21011621b07c67cf50700f00d391cf54"
+  },
+  "challenge": "Do modern frontier AI systems have general intelligence? If not, what is missing?",
+  "transfer": {
+    "scenario": "An engineering assistant writes a fast sorting routine yet miscounts how many files sit in a three-item folder.",
+    "question": "How would you test whether boundary_constraint is causing failure in this setting?"
+  },
+  "rubric": {
+    "strong": "Names the exact mechanism, links failure to boundary_constraint, and specifies a concrete disproof test.",
+    "partial": "Describes the surface outcome accurately but omits the physical or cognitive limit causing failure.",
+    "misconception": "Treats short-term benchmark speed or user approval as proof of lasting reliability or safety."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

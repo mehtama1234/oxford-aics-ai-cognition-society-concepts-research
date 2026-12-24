@@ -1,0 +1,450 @@
+[
+  {
+    "lecture": 1,
+    "url": "https://humaninformationprocessing.com/teaching-aics/lecture1/",
+    "chars": 2132,
+    "ext_links": 14,
+    "sample_links": [
+      {
+        "label": "Dept. of Experimental Psychology",
+        "href": "https://www.psy.ox.ac.uk"
+      },
+      {
+        "label": "University of Oxford",
+        "href": "https://www.ox.ac.uk"
+      },
+      {
+        "label": "Watch Lecture 1 video",
+        "href": "http://archive.org/details/aics-lecture-1"
+      },
+      {
+        "label": "The Laws of Thought",
+        "href": "https://press.princeton.edu/books/hardcover/9780691242125/the-laws-of-thought"
+      },
+      {
+        "label": "The Deep Learning Revolution",
+        "href": "https://mitpress.mit.edu/9780262038034/the-deep-learning-revolution/"
+      },
+      {
+        "label": "These Strange New Minds",
+        "href": "https://www.penguin.co.uk/books/460891/these-strange-new-minds-by-summerfield-christopher/9781405966160"
+      },
+      {
+        "label": "Artificial Intelligence: A guide for thinking humans",
+        "href": "https://www.penguin.co.uk/books/309735/artificial-intelligence-by-mitchell-melanie/9780241404829"
+      },
+      {
+        "label": "Mikolov 2013",
+        "href": "https://arxiv.org/abs/1301.3781"
+      },
+      {
+        "label": "Wu 2016",
+        "href": "https://arxiv.org/abs/1609.08144"
+      },
+      {
+        "label": "Bengio 2003",
+        "href": "https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf"
+      },
+      {
+        "label": "Elman 1990",
+        "href": "https://papers.baulab.info/papers/Elman-1990.pdf"
+      },
+      {
+        "label": "Popper 1966",
+        "href": "http://www.the-rathouse.com/Of_Clouds_and_Clocks_Part_1.pdf"
+      }
+    ]
+  },
+  {
+    "lecture": 2,
+    "url": "https://humaninformationprocessing.com/teaching-aics/lecture2/",
+    "chars": 2246,
+    "ext_links": 22,
+    "sample_links": [
+      {
+        "label": "Dept. of Experimental Psychology",
+        "href": "https://www.psy.ox.ac.uk"
+      },
+      {
+        "label": "University of Oxford",
+        "href": "https://www.ox.ac.uk"
+      },
+      {
+        "label": "Watch Lecture 2 video",
+        "href": "http://archive.org/details/aics-lecture-2"
+      },
+      {
+        "label": "Summerfield & Stachenfeld 2026",
+        "href": "https://www.cell.com/neuron/fulltext/S0896-6273(26)00643-4"
+      },
+      {
+        "label": "Lake 2016",
+        "href": "https://arxiv.org/abs/1604.00289"
+      },
+      {
+        "label": "Hassabis 2017",
+        "href": "https://doi.org/10.1016/j.neuron.2017.06.011"
+      },
+      {
+        "label": "Silver 2016",
+        "href": "https://www.nature.com/articles/nature16961"
+      },
+      {
+        "label": "Bubeck 2023",
+        "href": "https://arxiv.org/abs/2303.12712"
+      },
+      {
+        "label": "Teyler DiScenna 1986",
+        "href": "https://doi.org/10.1002/hipo.20350"
+      },
+      {
+        "label": "Brown 2020",
+        "href": "https://arxiv.org/abs/2005.14165"
+      },
+      {
+        "label": "Abramson 2020",
+        "href": "https://arxiv.org/abs/2012.05672"
+      },
+      {
+        "label": "Bender & Koller 2020",
+        "href": "https://aclanthology.org/2020.acl-main.463/"
+      }
+    ]
+  },
+  {
+    "lecture": 3,
+    "url": "https://humaninformationprocessing.com/teaching-aics/lecture3/",
+    "chars": 2013,
+    "ext_links": 21,
+    "sample_links": [
+      {
+        "label": "Dept. of Experimental Psychology",
+        "href": "https://www.psy.ox.ac.uk"
+      },
+      {
+        "label": "University of Oxford",
+        "href": "https://www.ox.ac.uk"
+      },
+      {
+        "label": "Watch Lecture 3 video",
+        "href": "http://archive.org/details/aics-lecture-3"
+      },
+      {
+        "label": "Sutton 2019",
+        "href": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
+      },
+      {
+        "label": "Kaplan 2020",
+        "href": "https://arxiv.org/abs/2001.08361"
+      },
+      {
+        "label": "Liu 2023",
+        "href": "https://arxiv.org/abs/2307.03172"
+      },
+      {
+        "label": "Phuong Hutter 2022",
+        "href": "https://arxiv.org/abs/2207.09238"
+      },
+      {
+        "label": "Lewis 2020",
+        "href": "https://arxiv.org/abs/2005.11401"
+      },
+      {
+        "label": "Kojima 2022",
+        "href": "https://dl.acm.org/doi/10.5555/3600270.3601883"
+      },
+      {
+        "label": "Wei 2022",
+        "href": "https://arxiv.org/abs/2201.11903"
+      },
+      {
+        "label": "Guo 2025",
+        "href": "https://www.nature.com/articles/s41586-025-09422-z"
+      },
+      {
+        "label": "Botos 2026",
+        "href": "https://arxiv.org/abs/2605.08019"
+      }
+    ]
+  },
+  {
+    "lecture": 4,
+    "url": "https://humaninformationprocessing.com/teaching-aics/lecture4/",
+    "chars": 2038,
+    "ext_links": 22,
+    "sample_links": [
+      {
+        "label": "Dept. of Experimental Psychology",
+        "href": "https://www.psy.ox.ac.uk"
+      },
+      {
+        "label": "University of Oxford",
+        "href": "https://www.ox.ac.uk"
+      },
+      {
+        "label": "Watch Lecture 4 video",
+        "href": "http://archive.org/details/aics-lecture-4"
+      },
+      {
+        "label": "Ziegler 2019",
+        "href": "https://arxiv.org/abs/1909.08593"
+      },
+      {
+        "label": "Ouyang 2022",
+        "href": "https://arxiv.org/abs/2203.02155"
+      },
+      {
+        "label": "Bai 2022",
+        "href": "https://arxiv.org/abs/2212.08073"
+      },
+      {
+        "label": "Rafailov 2023",
+        "href": "https://arxiv.org/abs/2305.18290"
+      },
+      {
+        "label": "Li 2024",
+        "href": "https://arxiv.org/abs/2406.16235"
+      },
+      {
+        "label": "Bianchi 2023",
+        "href": "https://arxiv.org/abs/2309.07875"
+      },
+      {
+        "label": "Betley 2026",
+        "href": "https://www.nature.com/articles/s41586-025-09937-5"
+      },
+      {
+        "label": "Soligo 2026",
+        "href": "https://arxiv.org/abs/2602.07852"
+      },
+      {
+        "label": "Cloud 2026",
+        "href": "https://www.nature.com/articles/s41586-026-10319-8"
+      }
+    ]
+  },
+  {
+    "lecture": 5,
+    "url": "https://humaninformationprocessing.com/teaching-aics/lecture5/",
+    "chars": 1800,
+    "ext_links": 24,
+    "sample_links": [
+      {
+        "label": "Dept. of Experimental Psychology",
+        "href": "https://www.psy.ox.ac.uk"
+      },
+      {
+        "label": "University of Oxford",
+        "href": "https://www.ox.ac.uk"
+      },
+      {
+        "label": "Watch Lecture 5 video",
+        "href": "http://archive.org/details/aics-lecture-5"
+      },
+      {
+        "label": "Mazumdar 2026",
+        "href": "https://research.nvidia.com/labs/amri/projects/video-fdb/"
+      },
+      {
+        "label": "Gausen 2026",
+        "href": "https://arxiv.org/abs/2606.00168"
+      },
+      {
+        "label": "Noroozian 2025",
+        "href": "https://arxiv.org/abs/2508.06470"
+      },
+      {
+        "label": "Simon 2025",
+        "href": "https://knightcolumbia.org/content/dont-panic-yet-assessing-the-evidence-and-discourse-around-generative-ai-and-elections"
+      },
+      {
+        "label": "Waight 2026",
+        "href": "https://www.nature.com/articles/s41586-026-10506-7"
+      },
+      {
+        "label": "Sourati 2026",
+        "href": "https://www.nature.com/articles/s41562-026-02550-0"
+      },
+      {
+        "label": "De Ceci 2026",
+        "href": "https://www.science.org/doi/10.1126/sciadv.adw5578"
+      },
+      {
+        "label": "Kusmegi 2025",
+        "href": "https://www.science.org/doi/10.1126/science.adw3000"
+      },
+      {
+        "label": "Luettgau 2026",
+        "href": "https://arxiv.org/pdf/2509.05219v5"
+      }
+    ]
+  },
+  {
+    "lecture": 6,
+    "url": "https://humaninformationprocessing.com/teaching-aics/lecture6/",
+    "chars": 2308,
+    "ext_links": 25,
+    "sample_links": [
+      {
+        "label": "Dept. of Experimental Psychology",
+        "href": "https://www.psy.ox.ac.uk"
+      },
+      {
+        "label": "University of Oxford",
+        "href": "https://www.ox.ac.uk"
+      },
+      {
+        "label": "Watch Lecture 6 video",
+        "href": "http://archive.org/details/aics-lecture-6"
+      },
+      {
+        "label": "Nass 1994",
+        "href": "https://concetticontrastivi.org/wp-content/uploads/2022/12/computer_are_social_actors.pdf"
+      },
+      {
+        "label": "Dennett 1971",
+        "href": "https://home.csulb.edu/~cwallis/382/readings/483/dennett.intentional.systems.1971.pdf"
+      },
+      {
+        "label": "Weizenbaum 1966",
+        "href": "https://dl.acm.org/doi/10.1145/365153.365168"
+      },
+      {
+        "label": "Kirk 2025",
+        "href": "https://arxiv.org/abs/2502.02528"
+      },
+      {
+        "label": "Akbulut 2025",
+        "href": "https://dl.acm.org/doi/10.5555/3716662.3716664"
+      },
+      {
+        "label": "Kirk 2026",
+        "href": "https://arxiv.org/pdf/2512.01991"
+      },
+      {
+        "label": "Rauh 2026",
+        "href": "http://arxiv.org/abs/2605.08093"
+      },
+      {
+        "label": "Pataranutaporn 2021",
+        "href": "https://www.nature.com/articles/s42256-021-00417-9"
+      },
+      {
+        "label": "Zhang2026b",
+        "href": "https://www.nature.com/articles/s41562-026-02516-2"
+      }
+    ]
+  },
+  {
+    "lecture": 7,
+    "url": "https://humaninformationprocessing.com/teaching-aics/lecture7/",
+    "chars": 2329,
+    "ext_links": 28,
+    "sample_links": [
+      {
+        "label": "Dept. of Experimental Psychology",
+        "href": "https://www.psy.ox.ac.uk"
+      },
+      {
+        "label": "University of Oxford",
+        "href": "https://www.ox.ac.uk"
+      },
+      {
+        "label": "Watch Lecture 7 video",
+        "href": "http://archive.org/details/aics-lecture-7"
+      },
+      {
+        "label": "Braendle 2025",
+        "href": "https://www.nature.com/articles/s41562-023-01661-2"
+      },
+      {
+        "label": "Yiu 2025",
+        "href": "https://arxiv.org/abs/2512.08230"
+      },
+      {
+        "label": "Salge 2013",
+        "href": "https://arxiv.org/abs/1310.1863v2"
+      },
+      {
+        "label": "Mumford 1934",
+        "href": "https://monoskop.org/images/f/fa/Mumford_Lewis_Technics_and_Civilization.pdf"
+      },
+      {
+        "label": "Sharma 2026",
+        "href": "https://arxiv.org/abs/2601.19062"
+      },
+      {
+        "label": "Sturgeon 2026",
+        "href": "https://arxiv.org/pdf/2509.08494"
+      },
+      {
+        "label": "Kulevit 2025",
+        "href": "https://arxiv.org/abs/2501.16946"
+      },
+      {
+        "label": "Costello 2024",
+        "href": "https://www.science.org/doi/10.1126/science.adq1814"
+      },
+      {
+        "label": "Summerfield 2025",
+        "href": "https://www.nature.com/articles/s41562-025-02309-z"
+      }
+    ]
+  },
+  {
+    "lecture": 8,
+    "url": "https://humaninformationprocessing.com/teaching-aics/lecture8/",
+    "chars": 2100,
+    "ext_links": 22,
+    "sample_links": [
+      {
+        "label": "Dept. of Experimental Psychology",
+        "href": "https://www.psy.ox.ac.uk"
+      },
+      {
+        "label": "University of Oxford",
+        "href": "https://www.ox.ac.uk"
+      },
+      {
+        "label": "Watch Lecture 8 video",
+        "href": "http://archive.org/details/aics-lecture-8"
+      },
+      {
+        "label": "Handa 2026",
+        "href": "https://arxiv.org/abs/2601.18447"
+      },
+      {
+        "label": "Massenkoff & McCrory 2026",
+        "href": "https://www.nber.org/papers/w33373"
+      },
+      {
+        "label": "Brynjolfsson 2026",
+        "href": "https://www.science.org/doi/10.1126/science.adn9072"
+      },
+      {
+        "label": "Tucker 2026",
+        "href": "https://www.nber.org/papers/w33118"
+      },
+      {
+        "label": "Yotzov 2026",
+        "href": "https://arxiv.org/abs/2606.09783"
+      },
+      {
+        "label": "Pew Research 2025",
+        "href": "https://www.pewresearch.org/short-reads/2024/12/16/americans-see-potential-for-ai-to-help-and-to-harm/"
+      },
+      {
+        "label": "Acemoglu 2026",
+        "href": "https://www.aeaweb.org/articles?id=10.1257/jep.38.1.123"
+      },
+      {
+        "label": "Gimbel 2026",
+        "href": "https://link.springer.com/article/10.1007/s13347-023-00616-9"
+      },
+      {
+        "label": "Chandar 2026",
+        "href": "https://www.imf.org/en/Publications/fandd/issues/2024/12/PT-ai-automation-jobs-Gopinath-Pradan-Chandar"
+      }
+    ]
+  }
+]

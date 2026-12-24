@@ -1,0 +1,136 @@
+Lecture 4 - AI Alignment | Human Information Processing Lab
+
+    
+        
+        
+            Human Information Processing Lab
+            Dept. of Experimental Psychology, University of Oxford
+        
+
+      
+
+          
+          
+            
+              
+                
+              
+            
+          
+  
+          HomeNewsPeopleResearchTalksPublications (cog / neuro)Publications (AI / society)PhotosPractical InformationHow to Build a Brain from ScratchAI, Cognition and SocietyFlightless Professors
+
+        
+
+  
+
+      
+        
+
+  
+    
+        
+          Lecture 4 - AI Alignment
+        
+      
+
+  
+
+  
+    
+  
+    
+      ← Back to AICS
+      Next: Lecture 5 →
+    
+
+  
+
+Lecture 4 is an introduction to the concept of alignment in AI safety. We define the alignment problem, and explain how post-training methods (SFT, RLHF, RLAIF) can be used to align models. We ask whether post-training works, how alignment and misalignment generalise, and discuss how it can be reverse via jailbreakin. Finally, we discuss various categories of AI use and misuse in the real world that are due to failures of alignment.
+
+Download Lecture 4 slides (PowerPoint, 18MB)
+
+Watch Lecture 4 video
+
+What you need to understand:
+
+  The Alignment problem
+
+  SFT and RL methods for post-training (e.g. PPO, DPO)
+
+  Emergent misalignment
+
+  Hallucinations and misguided attention
+
+  How and why jailbreaking works
+
+  Risks from misuse of Frontier AI
+
+  Pluralistic alignment
+
+Sample essay questions
+
+What methods do AI developers use to align models, and have they been successful?
+
+What are the major safety and security risks from AI? how can we mitigate them?
+
+Reading List
+
+Ziegler 2019
+
+Ouyang 2022
+
+Bai 2022
+
+Rafailov 2023
+
+Li 2024
+
+Bianchi 2023
+
+Betley 2026
+
+Soligo 2026
+
+Cloud 2026
+
+McCoy 2023
+
+Kamachee 2026
+
+Wei 2023
+
+Shen 2023
+
+Anil 2024
+
+Davies 2026
+
+Hubinger 2024
+
+AISI 2025
+
+Sorensen 2024
+
+Villalobos 2022
+
+  
+
+      
+
+    
+  
+
+  
+
+    
+      
+        
+          
+
+      
+
+      
+
+      
+        Public-Facing HIPlab Website

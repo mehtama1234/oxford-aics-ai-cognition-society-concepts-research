@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "source": "University of Oxford Human Information Processing (HIP) Lab - AI, Cognition and Society (AICS)",
+  "instructor": "Professor Christopher Summerfield",
+  "url": "https://humaninformationprocessing.com/teaching-aics/",
+  "generated_utc": "2026-12-24T18:53:39Z",
+  "review_status": "draft_awaiting_meaning_review",
+  "claims_allowed": false,
+  "file_count": 19,
+  "files": [
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture1.html",
+      "filename": "lecture1.html",
+      "bytes": 7362,
+      "sha256": "d150d101c914b1185d34af4f399ddee405f261f43bc6978b2286146733037cb6",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture1.txt",
+      "filename": "lecture1.txt",
+      "bytes": 2255,
+      "sha256": "662b8ac5bb1a8e5767c21d0394fa5600786da45549185b7bc2c8556014079415",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture2.html",
+      "filename": "lecture2.html",
+      "bytes": 7796,
+      "sha256": "9a229579803e86b2af31b49db43cc5aff9c7cba40244fd44d149f0118a5f9fff",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture2.txt",
+      "filename": "lecture2.txt",
+      "bytes": 2387,
+      "sha256": "f213a7b4a331cf53afd337fd2dc01d7120d839cab588008c91db5b6dcc89400f",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture3.html",
+      "filename": "lecture3.html",
+      "bytes": 7369,
+      "sha256": "758a32187087695d0c4c35d7ab174d3c13e811a86ca4655132a5a4c856e9eb5c",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture3.txt",
+      "filename": "lecture3.txt",
+      "bytes": 2160,
+      "sha256": "268db3006242ae88b38fd07a89f963b641eaa3c27605da5a29d00c11b380064c",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture4.html",
+      "filename": "lecture4.html",
+      "bytes": 7463,
+      "sha256": "5d3dd1cea643749dbda5743ff9cde4077bcddb62f26903a78e9133b77099f412",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture4.txt",
+      "filename": "lecture4.txt",
+      "bytes": 2177,
+      "sha256": "0957508ebb0f801982f05f62cec1f11b5f3c5d21ff6e7a28784d44f8f64be707",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture5.html",
+      "filename": "lecture5.html",
+      "bytes": 7637,
+      "sha256": "c38c913f5619f15d8f1cd397a290bfaf88ca51014923dfb3d98bae0401fde00b",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture5.txt",
+      "filename": "lecture5.txt",
+      "bytes": 1937,
+      "sha256": "82bbe5adb2b17b6a6ff0219b218fdd86de5d27446b00b8b0f1964520a39bb001",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture6.html",
+      "filename": "lecture6.html",
+      "bytes": 8088,
+      "sha256": "d01d9adff331d3974558da8015948ebfddfd7dfdb9de73eac41af07b2f39e43b",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture6.txt",
+      "filename": "lecture6.txt",
+      "bytes": 2478,
+      "sha256": "b138a8a587d5b9c67438671aadbaae36b4a956243101a549f96df4b12df0b7d9",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture7.html",
+      "filename": "lecture7.html",
+      "bytes": 8287,
+      "sha256": "5d7ab08a249d918747fec9db539ce54c4583aec344bdc33bc1678ee29b97b439",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture7.txt",
+      "filename": "lecture7.txt",
+      "bytes": 2473,
+      "sha256": "4a424bcca8fe8a03a0da7469b7b51f3e2c82c152f6cafbfe5d1f9c344cb7bdd2",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture8.html",
+      "filename": "lecture8.html",
+      "bytes": 7609,
+      "sha256": "8018cd8ba446a720c658803fd21ea135c1f931138ddae1d1d21d90a5bca00690",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lecture8.txt",
+      "filename": "lecture8.txt",
+      "bytes": 2236,
+      "sha256": "6f37d3cece120a196f1fb3d9b10c004b72d1578d770f7061a8a54df145efa386",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\lectures_summary.json",
+      "filename": "lectures_summary.json",
+      "bytes": 12920,
+      "sha256": "5f7c23f8f3b60e63f4c8e4d6b86a09ef82b202e2a9b1c919562b14aba42323e5",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\teaching-aics-home.html",
+      "filename": "teaching-aics-home.html",
+      "bytes": 17418,
+      "sha256": "197aed2518db7cf376c1999357894465b8cbe61cc94fcca2971d38c3d6464297",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    },
+    {
+      "path": "raw-material\\uploaded\\oxford-hip-lab\\teaching-aics-home.txt",
+      "filename": "teaching-aics-home.txt",
+      "bytes": 9567,
+      "sha256": "5ba54d7218a9282c8cfb6309ed0cf0ece97ddcee9bdf8747ffece9b549882c58",
+      "source_url": "https://humaninformationprocessing.com/teaching-aics/"
+    }
+  ]
+}
