@@ -335,8 +335,8 @@ def map_figure(title, secs, chip="Illustrative"):
             "chart": {"type": "tree", "title": f"The parts of this page, in order", "desc": "; ".join(k["label"] for k in kids), "root": root}}
 
 
-def icon_html(slug, size=28):
-    return '<span class="ck-icn" aria-hidden="true" style="display:inline-flex;vertical-align:middle;margin-right:10px;color:currentColor">' + art.icon(slug, size).replace('stroke="#2B2622"', 'stroke="currentColor" style="stroke:currentColor"') + "</span>"
+def icon_html(slug, size=28, color="currentColor"):
+    return f'<span class="ck-icn" aria-hidden="true" style="display:inline-flex;vertical-align:middle;margin-right:10px;color:{color}">' + art.icon(slug, size).replace('stroke="#2B2622"', 'stroke="currentColor" style="stroke:currentColor"') + "</span>"
 
 
 def scene_section(key, panel, caption):
@@ -476,20 +476,10 @@ def week_page(w, labs):
     out = R.render_lecture(doc, kit_href(w["page"]), {"title": BRAND, "mark": MARK, "count": len(WEEKS)}, None, nav)
     scene = scene_section(w["slug"], f"Lecture {w['n']} · what it looks like", "A drawing of the real situation this lecture is about. It carries no numbers; the numbers are in the chart above and the lab table below.")
     out = out.replace('<nav class="ck-jump"', scene + '<nav class="ck-jump"', 1)
-    out = out.replace(f'<p class="eb">Lecture {w["n"]} · one question', f'<p class="eb">{icon_html(w["slug"])}Lecture {w["n"]} · one question', 1)
+    out = out.replace(f'<p class="eb">Lecture {w["n"]} · one question', f'<p class="eb">{icon_html(w["slug"], color="var(--peach)")}Lecture {w["n"]} · one question', 1)
     return out.replace(">All lectures<", ">Every page<")
 
 # ------------------------------------------------------------------------------------------- home and library
-
-def arc_figure():
-    return {"chip": "Illustrative", "caption": "The course in three parts. Each box names the lectures that belong to it.",
-            "chart": {"type": "flow", "title": "The course in three parts", "cols": 3, "rows": 1,
-                      "desc": "Part one, lectures 1 to 3: how AI systems learn and what they can do. Part two, lecture 4: how people steer them. Part three, lectures 5 to 8: what they change for learning, beliefs, choices and society.",
-                      "nodes": [{"id": "a", "label": "How AI learns · L1–3", "col": 0, "row": 0},
-                                {"id": "b", "label": "How it is steered · L4", "col": 1, "row": 0, "dark": True},
-                                {"id": "c", "label": "What it changes · L5–8", "col": 2, "row": 0}],
-                      "edges": [{"from": "a", "to": "b", "route": "h"}, {"from": "b", "to": "c", "route": "h"}]}}
-
 
 def home_page(titles):
     steps = ["**How machines learn patterns.** Modern AI tunes a very large set of numbers so that it predicts the next word or action from examples. It does not follow rules a person wrote by hand.",
@@ -508,12 +498,12 @@ def home_page(titles):
                         "It is for curious readers with no training in AI, psychology or neuroscience. "
                         "You will leave knowing what each lecture's main idea is, what a small lab shows about it, and where the evidence stops.",
                         extra='<div class="rs-btns"><a class="ck-btn" href="lecture-01.html">Start with Lecture 1</a><a class="ck-btn" href="library.html">See every page</a></div>',
-                        long=True, figure=arc_figure()),
+                        long=True, figure={"chip": "Illustrative", "svg": art.hero_home(), "caption": "Racks of chips train a model. Its answers, drawn as pages on a belt, pass a separate outside check, marked in rust, before a person reads them."}),
             '<main id="main" style="display:contents">',
-            R.strip_html([{"label": "Status", "value": DRAFT}, {"label": "Lectures", "value": f"{len(WEEKS)} (Measured: count of lecture briefs in `mml/`)"},
+            R.strip_html([{"label": "Status", "value": DRAFT}, {"label": "Lectures", "value": f"{len(WEEKS)} lectures, counted from the lecture notes (Measured)"},
                           {"label": "Reading pages", "value": f"{n_md} (Measured: count of Markdown files shown on this site)"},
                           {"label": "Labs", "value": "8 small simulations; their numbers are labelled Simulated"}], "Course home"),
-            scene_section("home", "The course, drawn", "Four stations the course moves through. The rust callout marks the station the course treats as the turning point: the outside checks that steer a model."),
+            scene_section("home", "The course, drawn with labels", "The drawing at the top of the page, with each part named: training, answers going out, the outside check, and people using the answers."),
             '<section class="ck-sec">' + R.section_head("Start here", "Five plain steps through the whole course")
             + '<div class="ck-prose" style="margin-top:16px"><ol class="ck-steps">' + "".join(f"<li><div>{R.inline(s)}</div></li>" for s in steps) + "</ol></div></section>",
             '<section class="ck-sec" id="weeks">' + R.section_head("Eight lectures", "One question a lecture, each with a lab and a long survey") + f'<div class="g4">{doors}</div></section>',

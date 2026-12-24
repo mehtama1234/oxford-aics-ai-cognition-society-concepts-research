@@ -199,8 +199,8 @@ Safety work moves away from refusal habits fixed in the weights. It moves toward
 
 Floods of machine-made content and homework shortcuts push people to check where content came from. They also push teachers to check skill without help.
 
-- **Causal Classroom Evidence: Crutch vs. Socratic Tutor:** trials that test whether direct-answer AI or question-asking AI causes learning gains or losses.
-- **Synthetic Content Overwhelm & Model Collapse:** model collapse is the loss of rare details when models train on text made by earlier models.
+- **Classroom trials: direct answers versus question-asking tutors:** trials that test whether direct-answer AI or question-asking AI causes learning gains or losses.
+- **Too much machine-made text, and model collapse:** model collapse is the loss of rare details when models train on text made by earlier models.
 - **Idea Homogenization in Assisted Writing:** writers who use the same AI end up with ideas that are more alike.
 - **Cryptographic Provenance & Deepfake Disclosure:** digital signatures that record where a photo or video came from, and labels on fake media made by AI.
 
@@ -227,6 +227,6 @@ Persuasive bots, hidden skills and slow audits test whether institutions stay un
 Software spreads in weeks. Power grids, water permits, worker retraining and treaties between countries take years.
 
 - **Task-Level Labor Exposure vs. Full-Job Replacement:** the question of whether AI takes over single tasks inside jobs or whole jobs.
-- **Compute Market Concentration & Capital Moats:** a few firms own most computing power, and the high cost keeps new firms out.
+- **Computing power held by a few firms, and high entry costs:** a few firms own most computing power, and the high cost keeps new firms out.
 - **Democracy, Autocracy & Surveillance Asymmetry:** AI watching tools may help governments that monitor citizens more than they help citizens.
 - **Data-Center Megawatts, Cooling Water & Local Backlash:** large power and water use by data centers, and local opposition to new sites.
