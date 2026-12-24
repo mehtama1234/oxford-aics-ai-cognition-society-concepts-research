@@ -325,12 +325,46 @@ def plain_heading(h: str) -> str:
     return re.sub(r"[`*_]", "", h).strip()
 
 
+# House rule: "Illustrative" is only for a drawing that shows no numbers. A drawing whose own text shows a number
+# (a count, a year, an example figure) is labelled "Assumed" instead. Numbers that only name or order things do not
+# count: "Step 2", "1 · Inflow", "5-Rung", "S3", "Lecture 1", course codes, and bare 1, 2, 3 ... marks.
+_ORDINAL = re.compile(
+    r"(?<![\w.])\d{1,2}\s*·"
+    r"|(?<![\w.,])\d{1,2}\.\s+(?=[A-Za-z]|\d{1,2}-[A-Z])"
+    r"|(?i:\b(?:step|image|piece|round|layer|part|stage|unit|item|token|lecture|session|slide|option|case|node|row|column"
+    r"|frame|panel|example|figure|phase|level|week|day|chapter|survey|brief|module|episode|talk|pillar|theme|track"
+    r"|wave|sheet|act|scene|principle)\s+\d{1,3}\b(?![.,]\d))"
+    r"|\b\d{1,2}-(?=[A-Z][a-z])"
+    r"|\b\d{1,2} more (?:parts?|items?|steps?) follow"
+    r"|\bL-?\d{1,2}\b"
+    r"|\b[A-Z]{2,4}\s?\d{2,4}[A-Za-z]?\b"
+    r"|\b[A-Z]\d{1,2}\b")
+_NOT_DRAWN = re.compile(r'<div class="rs-mh">.*?</div>|<figcaption\b.*?</figcaption>|<text class="mkt"[^>]*>.*?</text>'
+                        r'|<script\b.*?</script>|<style\b.*?</style>', re.S)
+
+
+def shows_numbers(texts) -> bool:
+    """True if any of these strings, as drawn, shows a number that is not just a name, an order or a part mark."""
+    texts = [html.unescape(t).strip() for t in texts if t and t.strip()]
+    marks = sorted({int(t) for t in texts if re.fullmatch(r"\d{1,2}", t)})
+    if marks and marks == list(range(1, len(marks) + 1)) and len(marks) <= 12:
+        texts = [t for t in texts if not re.fullmatch(r"\d{1,2}", t)]
+    return any(re.search(r"\d", _ORDINAL.sub(" ", t)) for t in texts)
+
+
+def drawn_texts(fig_html: str):
+    """The text a drawing's own marks show: not its title row, caption, numbered marks or scripts."""
+    return re.findall(r">([^<]+)<", _NOT_DRAWN.sub(" ", fig_html))
+
+
 def map_figure(title, secs, chip="Illustrative"):
     kids = [{"label": plain_heading(s["heading"])} for s in secs[:12]]
     note = f"{len(secs) - 12} more parts follow on the page" if len(secs) > 12 else ""
     root = {"label": plain_heading(title), "dark": True, "children": kids}
     if note:
         root["children"].append({"label": note})
+    if chip == "Illustrative" and shows_numbers([root["label"]] + [k["label"] for k in root["children"]]):
+        chip = "Assumed"
     return {"chip": chip, "caption": f"The map of this page: its {len(secs)} parts in reading order. Each part is a section below.",
             "chart": {"type": "tree", "title": f"The parts of this page, in order", "desc": "; ".join(k["label"] for k in kids), "root": root}}
 
@@ -342,7 +376,10 @@ def icon_html(slug, size=28, color="currentColor"):
 def scene_section(key, panel, caption):
     svg, keylist, title = art.scene_for(key)
     sc = KS.Scene(svg, keylist, title)
-    return '<section class="ck-sec" aria-label="The drawing">' + KS.scene_html(sc, panel, "Illustrative", caption) + "</section>"
+    fig = KS.scene_html(sc, panel, "Illustrative", caption)
+    if shows_numbers(drawn_texts(fig)):   # e.g. "Solve 2x + 3 = 11" in the drawing: numbers shown, so not Illustrative
+        fig = KS.scene_html(sc, panel, "Assumed", caption)
+    return '<section class="ck-sec" aria-label="The drawing">' + fig + "</section>"
 
 
 def foot(eyebrow, line, buttons):
