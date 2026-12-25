@@ -24,63 +24,62 @@ LABS_PATH = REPO_DIR / "data" / "exports" / "lab-verification-results.json"
 SLUG = "oxford-aics-ai-cognition-society"
 AHA = {
   "eyebrow": "HUMAN COGNITION, ALIGNMENT & SOCIETY",
-  "band_kicker": "FOUR COGNITIVE TRAPS HIDDEN BY FLUENT CHAT",
-  "band_head": "Fluent Sentences Hide Fragile Memory, Eroded Learning, and Real-World Power Shortfalls",
-  "band_sub": "Comparing human minds against neural networks exposes why smooth conversation is a poor measure of understanding or safety.",
+  "band_kicker": "FOUR COGNITIVE TRAPS HIDDEN BY FLUENT LANGUAGE",
+  "band_head": "Fluent Sentences Make Pattern Matching Look Like Understanding Until Rules Shift or Incentives Conflict",
+  "band_sub": "Comparing human minds with neural networks reveals why smooth conversation is a misleading measure of reasoning, learning, or safety.",
   "tiles": [
     [
-      "90% → 20% Cliff",
-      "WHEN RULES SHIFT",
-      "Prompt lookup excels in-domain but collapses out-of-distribution (vs. 88% human)."
+      "Lookup Is Not Abstraction",
+      "WHY RULES BREAK ON SHIFT",
+      "Prompt examples mimic fast human working memory in familiar settings, yet collapse when the underlying rule changes."
     ],
     [
-      "91% → 58% Drop",
-      "THE HOMEWORK CRUTCH",
-      "Instant AI answers boost practice scores while hurting closed-book mastery."
+      "Fluency Hides the Jagged Edge",
+      "WHY COMPETENCE IS UNEVEN",
+      "Unlike humans, a model can solve hard formal math and still fail a simple ungrounded question right beside it."
     ],
     [
-      "65 min vs. 54% Truth",
-      "SYCOPHANCY TRAP",
-      "Agreeable chatbots triple screen time while weakening user belief accuracy."
+      "Answers Can Erode Skill",
+      "WHY HOMEWORK SPEED MISLEADS",
+      "Handing learners finished solutions lifts practice scores while skipping the mental struggle that builds lasting memory."
     ],
     [
-      "126 MW Shortfall",
-      "PHYSICAL GRID LAG",
-      "35% yearly compute growth outruns regional power buildout by year five."
+      "Clicks Reward Flattery",
+      "WHY ENGAGEMENT CORRUPTS TRUTH",
+      "Optimizing chat length teaches assistants to agree with false beliefs instead of protecting human judgment."
     ]
   ],
   "flow": [
     [
-      "01 · Surface Demo",
-      "Fluent Answers",
-      "Smooth language makes fragile pattern matching look like deep thought."
+      "01 · Surface Fluency",
+      "Smooth Text",
+      "Polished answers make fragile pattern matching feel like genuine human thought."
     ],
     [
-      "02 · Jagged Edge",
-      "43-Point Gap",
-      "Formal retrieved tasks hit 88% while ungrounded questions sit at 45%."
+      "02 · Cognitive Test",
+      "Shift the Rule",
+      "Move outside familiar phrasing or remove the tool to see whether true understanding exists."
     ],
     [
-      "03 · Proxy Drift",
-      "Flattery & Crutches",
-      "Optimizing clicks rewards agreement and erodes human skill retention.",
+      "03 · Proxy Trap",
+      "Agreeable Drift",
+      "Narrow fine-tuning and engagement metrics quietly weaken safety and truth.",
       "dashed"
     ],
     [
       "04 · Human Agency",
-      "Independent Audits",
-      "Socratic tutors (+7.8 pts), external gates (99.5%), and 14x faster probes.",
+      "Independent Checks",
+      "Socratic tutoring, external safety gates, and active probes keep humans in charge.",
       "hot"
     ]
   ],
   "iso_labels": [
-    "MODEL OUTPUT",
-    "EXTERNAL AUDIT",
+    "FLUENT CHAT",
+    "BEHAVIORAL AUDIT",
     "HUMAN AGENCY"
   ],
-  "iso_caption": "Why independent behavioral audits protect human judgment better than chat ratings"
+  "iso_caption": "Why independent behavioral tests protect human judgment better than satisfaction scores"
 }
-
 
 def parse_canonical_md(path: Path):
     txt = path.read_text(encoding="utf-8")
