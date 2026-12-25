@@ -29,12 +29,12 @@ AHA = {
   "band_sub": "Comparing human minds against neural networks exposes why smooth conversation is a poor measure of understanding or safety.",
   "tiles": [
     [
-      "90% â†’ 20% Cliff",
+      "90% → 20% Cliff",
       "WHEN RULES SHIFT",
       "Prompt lookup excels in-domain but collapses out-of-distribution (vs. 88% human)."
     ],
     [
-      "91% â†’ 58% Drop",
+      "91% → 58% Drop",
       "THE HOMEWORK CRUTCH",
       "Instant AI answers boost practice scores while hurting closed-book mastery."
     ],
@@ -51,23 +51,23 @@ AHA = {
   ],
   "flow": [
     [
-      "01 Â· Surface Demo",
+      "01 · Surface Demo",
       "Fluent Answers",
       "Smooth language makes fragile pattern matching look like deep thought."
     ],
     [
-      "02 Â· Jagged Edge",
+      "02 · Jagged Edge",
       "43-Point Gap",
       "Formal retrieved tasks hit 88% while ungrounded questions sit at 45%."
     ],
     [
-      "03 Â· Proxy Drift",
+      "03 · Proxy Drift",
       "Flattery & Crutches",
       "Optimizing clicks rewards agreement and erodes human skill retention.",
       "dashed"
     ],
     [
-      "04 Â· Human Agency",
+      "04 · Human Agency",
       "Independent Audits",
       "Socratic tutors (+7.8 pts), external gates (99.5%), and 14x faster probes.",
       "hot"
@@ -94,7 +94,7 @@ def parse_canonical_md(path: Path):
     for raw in re.split(r"\n## ", txt)[1:]:
         lines = raw.splitlines()
         head_full = lines[0].strip()
-        m = re.match(r"^(\d+)\s*Â·\s*(.+)$", head_full)
+        m = re.match(r"^(\d+)\s*·\s*(.+)$", head_full)
         num = m.group(1) if m else str(len(sections) + 1).zfill(2)
         head = m.group(2).strip() if m else head_full
         sub, fields, paragraphs, in_expl = "", {}, [], False
@@ -132,7 +132,7 @@ def render_landing_page(doc_title, doc_meta, sections, plates, labs):
     primer_prose = "".join(f"<p>{html.escape(p)}</p>" for p in primer.get("paragraphs", []))
     plate_cards = [
         f'<figure class="s2s-plate"><img src="{html.escape(p)}" alt="Architectural Plate {idx}" loading="eager"/>'
-        f'<figcaption>Figure {idx} Â· System architecture overview</figcaption></figure>'
+        f'<figcaption>Figure {idx} · System architecture overview</figcaption></figure>'
         for idx, p in enumerate(plates, 1)
     ]
     plates_block = f'<section class="s2s-plates-grid">{"".join(plate_cards)}</section>' if plate_cards else ""
@@ -212,7 +212,7 @@ def render_landing_page(doc_title, doc_meta, sections, plates, labs):
   </header>
   {dark_espresso_act_band(AHA)}
   <section class="s2s-primer">
-    <div class="s2s-kicker">START HERE Â· NO BACKGROUND REQUIRED</div>
+    <div class="s2s-kicker">START HERE · NO BACKGROUND REQUIRED</div>
     <h2>{html.escape(primer.get("head", ""))}</h2>
     {primer_prose}
     {mechanism_flow_html(AHA)}
@@ -220,10 +220,10 @@ def render_landing_page(doc_title, doc_meta, sections, plates, labs):
   {plates_block}
   {build_lab_scorecard_figure(labs)}
   <section style="margin-top:28px;">
-    <div class="s2s-kicker">DEEP FIRST-PRINCIPLES CONCEPTS Â· CLICK ANY TOPIC TO READ THE FULL MECHANISM</div>
+    <div class="s2s-kicker">DEEP FIRST-PRINCIPLES CONCEPTS · CLICK ANY TOPIC TO READ THE FULL MECHANISM</div>
     <div class="s2s-mod-grid">{"".join(chapter_cards)}</div>
   </section>
-  <footer>Provenance note: review_status = draft_awaiting_meaning_review Â· claims_allowed = false Â· Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
+  <footer>Provenance note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
 </div>
 </body>
 </html>"""
@@ -234,7 +234,7 @@ def render_whitepaper(doc_title, doc_meta, sections, plates, labs):
     clean_title = doc_title.replace(": First-Principles Canonical Reference", "").replace(": Canonical Reference", "").replace(": First-Principles Canonical Landscape", "")
     plate_cards = [
         f'<figure class="s2s-plate"><img src="{html.escape(p)}" alt="Architectural Plate {idx}" loading="eager"/>'
-        f'<figcaption>Figure {idx} Â· System architecture overview</figcaption></figure>'
+        f'<figcaption>Figure {idx} · System architecture overview</figcaption></figure>'
         for idx, p in enumerate(plates, 1)
     ]
     plate_html = f'<section class="s2s-plates-grid">{"".join(plate_cards)}</section>' if plate_cards else ""
@@ -268,7 +268,7 @@ def render_whitepaper(doc_title, doc_meta, sections, plates, labs):
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>{html.escape(clean_title)} â€” Whitepaper</title>
+<title>{html.escape(clean_title)} — Whitepaper</title>
 <link rel="stylesheet" href="s2s/kit/s2s-tokens.css"/>
 <style>
   * {{ box-sizing:border-box; }}
@@ -307,8 +307,8 @@ def render_whitepaper(doc_title, doc_meta, sections, plates, labs):
 <body>
 <div class="s2s-wrap">
   <nav class="s2s-topbar">
-    <span>{html.escape(AHA.get("eyebrow", ""))} Â· WHITEPAPER</span>
-    <span><a href="index.html">Overview</a> Â· <a href="deck.html">Keynote Deck</a></span>
+    <span>{html.escape(AHA.get("eyebrow", ""))} · WHITEPAPER</span>
+    <span><a href="index.html">Overview</a> · <a href="deck.html">Keynote Deck</a></span>
   </nav>
   <header class="s2s-hero">
     <div class="s2s-hero-grid">
@@ -325,7 +325,7 @@ def render_whitepaper(doc_title, doc_meta, sections, plates, labs):
   {plate_html}
   {build_lab_scorecard_figure(labs)}
   {"".join(sec_blocks)}
-  <footer>Provenance note: review_status = draft_awaiting_meaning_review Â· claims_allowed = false Â· Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
+  <footer>Provenance note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
 </div>
 </body>
 </html>"""
@@ -338,7 +338,7 @@ def render_deck(doc_title, doc_meta, sections, plates, labs):
     cover_vis = f'<img src="{html.escape(plates[0])}" alt="Cover Plate" class="s2s-cover-img"/>' if plates else ""
     slides.append(
         f'<section class="slide active" data-title="Cover">'
-        f'<div class="slide-kicker">{html.escape(AHA.get("eyebrow", ""))} Â· KEYNOTE DECK</div>'
+        f'<div class="slide-kicker">{html.escape(AHA.get("eyebrow", ""))} · KEYNOTE DECK</div>'
         f'<div class="s2s-hero-grid"><div>'
         f'<h1 class="cover-title">{html.escape(clean_title)}</h1>'
         f'<p class="slide-sub"><em>{html.escape(AHA.get("band_head", ""))}</em></p>'
@@ -349,8 +349,6 @@ def render_deck(doc_title, doc_meta, sections, plates, labs):
     )
     slides.append(
         f'<section class="slide" data-title="Four Core Realities">'
-        f'<div class="slide-kicker">{html.escape(AHA.get("band_kicker", ""))}</div>'
-        f'<h2>{html.escape(AHA.get("band_head", ""))}</h2>'
         f'{dark_espresso_act_band(AHA)}'
         f'{mechanism_flow_html(AHA)}'
         f'</section>'
@@ -389,7 +387,7 @@ def render_deck(doc_title, doc_meta, sections, plates, labs):
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>{html.escape(clean_title)} â€” Keynote Deck</title>
+<title>{html.escape(clean_title)} — Keynote Deck</title>
 <link rel="stylesheet" href="s2s/kit/s2s-tokens.css"/>
 <style>
   * {{ box-sizing:border-box; }}
