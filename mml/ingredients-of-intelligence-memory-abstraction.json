@@ -5,66 +5,66 @@
   "domain_id": "oxford-aics-ai-cognition-society-concepts-research",
   "title": "How does fast in-context lookup differ from slow weight updates in brains and transformers?",
   "question_and_purpose": "How does fast in-context lookup differ from slow weight updates in brains and transformers?",
-  "prior_understanding": "Assumes zero prior background in Artificial Intelligence (AI), psychology, or economics.",
+  "prior_understanding": "You need no prior training in Artificial Intelligence (AI), psychology or economics.",
   "everyday_words": [
     "lookup",
     "weights",
     "examples",
     "memory"
   ],
-  "layer_1_plain_answer": "Transformers store recent examples in fast key-value memory. That lets them adapt in seconds without changing their slow trained weights.",
+  "layer_1_plain_answer": "An AI model can read a few examples in your message and follow their pattern. It does this in seconds. It does not change what it learned in its long training. This fast skill fails when a task is far from anything it saw before.",
   "why_ladder": {
-    "what_changed": "Transformer attention implements a fast key-value memory over recent tokens, mirroring hippocampal associative recall, while weight updates store slow statistical habits.",
-    "why_it_helps": "Matching new queries against stored key-value examples lets a model adapt to a new rule in seconds without altering billions of parameters.",
-    "why_that_matters": "Separating fast lookup from slow weight updates explains how brains and transformers switch tasks quickly.",
+    "what_changed": "A transformer is the type of AI model behind modern chatbots. Inside it, a step called attention acts as a fast memory over the recent words (tokens). Each word gets a key, used to find it, and a value, the content it passes on. The course links this key-value memory to associative recall in the hippocampus. The hippocampus is a brain area that links related memories. Slow changes to the model's weights, the numbers set in training, store long-term statistical habits.",
+    "why_it_helps": "The model matches a new question against the stored keys and values. This lets it pick up a new rule in seconds. It does not have to change any of its billions of parameters, the stored numbers set in training.",
+    "why_that_matters": "Keeping fast lookup apart from slow weight changes explains one thing. It shows how brains and transformers can switch tasks quickly.",
     "fundamental_limit": "sample_support",
-    "simple_picture": "Attention compares a new question against keys in the current text window and copies the matching values forward.",
-    "disproof_test": "Compare few-shot accuracy of in-context lookup against slow gradient fine-tuning on novel compositional tasks with only 3 examples."
+    "simple_picture": "A user's message sits in the model's current text window. Attention compares the newest question with the keys of earlier words in that window. It then copies the matching values forward into the answer.",
+    "disproof_test": "Pick new tasks that combine known parts in new ways (compositional tasks). Give only 3 (Assumed) examples per task. Compare the share of right answers from in-context lookup with slow gradient fine-tuning. Gradient fine-tuning makes small step-by-step changes to the weights. If lookup does not do as well from so few examples, the explanation is wrong."
   },
   "familiar_situation": {
-    "example": "A reader learns a new board-game rule from three examples on the instruction card without retraining years of reading habits.",
-    "what_analogy_does_not_preserve": "Human children grasp new rules from far fewer total lifetime words than a transformer needs during pre-training."
+    "example": "A user pastes three (Assumed) examples into a chatbot. Each shows a date in one style and the same date in a new, made-up style. The user then types another date. The chatbot writes it in the new style. Nobody retrained the chatbot.",
+    "what_analogy_does_not_preserve": "The example does not show what happens inside the model. It does not show that the new rule lives only in the current message. It also leaves out how much text the model needed first. Human children grasp new rules from far fewer total lifetime words than a transformer needs during pre-training, its first large training run."
   },
   "concepts": [
     {
       "word": "lookup",
-      "meaning": "Core everyday factor governing Ingredients of Intelligence: Key-Value Memory & Abstraction."
+      "meaning": "Finding earlier words in the message that match the current question, and using what they hold. This idea is part of the course topic Ingredients of Intelligence: Key-Value Memory & Abstraction."
     },
     {
       "word": "weights",
-      "meaning": "Key lever engineers and researchers adjust in Lecture 2: Ingredients of intelligence."
+      "meaning": "The stored numbers in a model that slow training changes. Engineers and researchers adjust them. They are covered in Lecture 2: Ingredients of intelligence."
     }
   ],
   "relationships": [
-    "Key-value attention over the active prompt enables rapid few-shot adaptation whenever the task resembles pre-training patterns."
+    "Key-value attention over the current prompt lets a model adapt from a few examples. This works whenever the task looks like patterns from pre-training."
   ],
   "mechanism": [
-    "Encode each prompt token into a query vector, a key vector, and a value vector.",
-    "Score how closely the current query matches every earlier key in the context window.",
-    "Blend the matching values to produce the next output without updating model weights."
+    "Turn each word (token) of the prompt into three lists of numbers (vectors): a query, a key and a value.",
+    "Score how closely the current query matches every earlier key in the context window. The context window is the text the model can see at once.",
+    "Mix the matching values to produce the next output. The model's weights do not change."
   ],
-  "boundary": "When a task falls far outside the distribution seen during pre-training, in-context examples stop generalizing and human-level sample efficiency disappears.",
+  "boundary": "Some tasks fall far outside what the model saw in pre-training. Then the examples in the prompt stop helping. The model no longer learns from as few examples as a human does.",
   "precise_terms": [
     {
       "term": "In-Context Learning",
-      "plain_anchor": "adapting to a new rule from examples in the current prompt without changing stored weights"
+      "plain_anchor": "picking up a new rule from examples in the current prompt, without changing stored weights"
     }
   ],
   "evidence": {
     "source": "research/deep-surveys/ingredients-of-intelligence-memory-abstraction.md",
     "inspection_scope": "selected_sections_read",
-    "what_proof_does_not_establish": "Pinned course lectures and lab simulations measure controlled mechanisms rather than predicting every future social outcome.",
-    "source_sha256": "1e93d3b5675c0625c6b1185b9df873da79b7a0eedd4c20ab270932be578184c7"
+    "what_proof_does_not_establish": "The source is a set of course lecture notes plus this repo's own lab simulations. They show how a mechanism works in controlled settings. They do not predict every future outcome in society. This is a draft; no person has reviewed it yet.",
+    "source_sha256": "a863d6e72d1d93260b9fa7a312c334e95002b901c2631cd0896279690aca5e7b"
   },
   "challenge": "Discuss the difference between in-context and in-weight learning in transformer networks. Is this distinction useful for understanding natural intelligence?",
   "transfer": {
-    "scenario": "A reader learns a new board-game rule from three examples on the instruction card without retraining years of reading habits.",
-    "question": "How would you test whether sample_support is causing failure in this setting?"
+    "scenario": "A support worker pastes a few past tickets into a chatbot. Each ticket shows the team that handled it. The chatbot then sorts new tickets to the right teams. Then a ticket arrives about a product launched after the model was trained. The chatbot sends it to the wrong team.",
+    "question": "How would you test whether too few relevant examples (sample_support) is causing the failure here?"
   },
   "rubric": {
-    "strong": "Names the exact mechanism, links failure to sample_support, and specifies a concrete disproof test.",
-    "partial": "Describes the surface outcome accurately but omits the physical or cognitive limit causing failure.",
-    "misconception": "Treats short-term benchmark speed or user approval as proof of lasting reliability or safety."
+    "strong": "Says prompt examples help only when the task looks like what the model saw in pre-training. Links the failure to sample_support. Names a test: add examples about the new product to the prompt, and see if the sorting becomes right.",
+    "partial": "Says the chatbot sorted the ticket wrongly. Does not explain why the few examples were not enough.",
+    "misconception": "Treats right answers on familiar tickets as proof that the chatbot can handle any new ticket."
   },
   "revision_data": {
     "version": 1,

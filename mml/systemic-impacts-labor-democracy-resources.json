@@ -5,66 +5,66 @@
   "domain_id": "oxford-aics-ai-cognition-society-concepts-research",
   "title": "Why do compute concentration and grid limits shape who wins from AI across society?",
   "question_and_purpose": "Why do compute concentration and grid limits shape who wins from AI across society?",
-  "prior_understanding": "Assumes zero prior background in Artificial Intelligence (AI), psychology, or economics.",
+  "prior_understanding": "You need no prior training in Artificial Intelligence (AI), psychology or economics.",
   "everyday_words": [
     "power",
     "water",
     "jobs",
     "rules"
   ],
-  "layer_1_plain_answer": "Frontier AI concentrates chips, electricity, and cooling water in a few giant firms. Physical grids and labor retraining move far slower than software.",
+  "layer_1_plain_answer": "The most advanced AI needs chips, electricity and cooling water. These end up held by a few giant firms. Power grids and worker retraining move far slower than software.",
   "why_ladder": {
-    "what_changed": "Frontier AI requires concentrated chip supply chains, gigawatt data centers, and cooling water while reshaping cognitive labor markets and state surveillance capacity.",
-    "why_it_helps": "Centralizing compute and capital drives rapid capability gains and high productivity for firms that own frontier infrastructure.",
-    "why_that_matters": "Infrastructure bottlenecks and market concentration decide who captures gains and who bears costs.",
+    "what_changed": "Frontier AI means the most advanced AI systems. It needs chip supply chains held by a few firms. It needs data centers, buildings full of computers, that draw gigawatts of power. It also needs cooling water. At the same time, it is changing jobs built on thinking work. It also adds to what states can do to watch people (surveillance).",
+    "why_it_helps": "Putting compute, meaning computing power, and money in one place lets a firm improve its models fast. Firms that own the frontier chips, buildings and power lines (infrastructure) get high productivity.",
+    "why_that_matters": "Bottlenecks in infrastructure and the concentration of the market decide who captures the gains. They also decide who bears the costs.",
     "fundamental_limit": "waiting_or_movement",
-    "simple_picture": "Software deploys worldwide in weeks while high-voltage power lines, water permits, and worker retraining take years.",
-    "disproof_test": "Compare regional data-center megawatt and cooling-water demand growth against local grid-interconnection build time and measured worker transition rates."
+    "simple_picture": "A company can release software around the world in weeks. High-voltage power lines take years to build. Water permits and worker retraining also take years.",
+    "disproof_test": "In each region, measure how fast data-center power demand in megawatts grows. Measure how fast cooling-water demand grows. Compare both with the time it takes to connect new supply to the local grid. Also compare them with measured rates of workers moving to new jobs. If supply and retraining keep pace with demand, the explanation is wrong."
   },
   "familiar_situation": {
-    "example": "A regional utility faces a five-year substation wait queue while local AI data-center power requests triple.",
-    "what_analogy_does_not_preserve": "Faster software releases do not remove physical limits on power generation, cooling water, or democratic oversight."
+    "example": "A regional power company has a five-year (Assumed) wait list for new substations. A substation is a site that lowers power from big lines for local use. Meanwhile, local requests for power from AI data centers triple (Assumed). This is a sample case, not a reported measurement.",
+    "what_analogy_does_not_preserve": "The example shows power only. It does not show water use, job changes or democratic oversight. Faster software releases do not remove physical limits on power generation, cooling water or democratic oversight."
   },
   "concepts": [
     {
       "word": "power",
-      "meaning": "Core everyday factor governing Systemic Impacts of AI: Labor, Democracy, Geopolitics & Power."
+      "meaning": "Electricity for data centers, and the control that comes with owning them. This idea is part of the course topic Systemic Impacts of AI: Labor, Democracy, Geopolitics & Power."
     },
     {
       "word": "water",
-      "meaning": "Key lever engineers and researchers adjust in Lecture 8: Systemic impacts of AI."
+      "meaning": "Water used to cool the computers in data centers. Engineers and researchers measure and limit it. It is covered in Lecture 8: Systemic impacts of AI."
     }
   ],
   "relationships": [
-    "Concentrated compute investment and slow grid expansion widen economic and geopolitical gaps faster than public rules adapt."
+    "Compute investment sits with a few firms, and grids grow slowly. Together these widen economic gaps and gaps between countries (geopolitical gaps). The gaps widen faster than public rules change."
   ],
   "mechanism": [
-    "Track task-level labor exposure separately from full-job displacement.",
-    "Measure megawatt power draw and local cooling-water use per training and serving cluster.",
-    "Compare software rollout speed against grid buildout and public governance timelines."
+    "Track which tasks in a job AI can do, separately from whether whole jobs disappear.",
+    "Measure power draw in megawatts and local cooling-water use for each cluster that trains or runs models. A cluster is a large group of linked computers.",
+    "Compare how fast software rolls out with how fast grids are built and public rules are made."
   ],
-  "boundary": "Physical grid buildout, water limits, and slow institutional retraining lag rapid software rollout, concentrating market power and widening economic and geopolitical tension.",
+  "boundary": "Grid building, water limits and slow retraining in institutions all lag behind fast software rollout. This concentrates market power. It also widens economic and geopolitical tension.",
   "precise_terms": [
     {
       "term": "Systemic AI Risk",
-      "plain_anchor": "wide economic, political, or physical infrastructure harm that builds gradually across society rather than in one single accident"
+      "plain_anchor": "wide harm to the economy, politics or physical systems such as power grids, which builds up slowly across society rather than in one single accident"
     }
   ],
   "evidence": {
     "source": "research/deep-surveys/systemic-impacts-labor-democracy-resources.md",
     "inspection_scope": "selected_sections_read",
-    "what_proof_does_not_establish": "Pinned course lectures and lab simulations measure controlled mechanisms rather than predicting every future social outcome.",
-    "source_sha256": "6bd98256011feb66cf0b960d72476b02104efab2c1f2ce92a56ca29a95b8b680"
+    "what_proof_does_not_establish": "The source is a set of course lecture notes plus this repo's own lab simulations. They show how a mechanism works in controlled settings. They do not predict every future outcome in society. This is a draft; no person has reviewed it yet.",
+    "source_sha256": "032ad19cec82e3691e444277697715e5b1ecab2f83f391edb63a1a24f375eeac"
   },
   "challenge": "Discuss the global impact of AI on the economy, democracy, and geopolitical stability.",
   "transfer": {
-    "scenario": "A regional utility faces a five-year substation wait queue while local AI data-center power requests triple.",
-    "question": "How would you test whether waiting_or_movement is causing failure in this setting?"
+    "scenario": "A town approves a large new warehouse run by robots. The robots arrive within months. The local college needs years to start a course that retrains the workers who lost their jobs.",
+    "question": "How would you test whether slow movement of workers into new jobs (waiting_or_movement) is causing the harm here?"
   },
   "rubric": {
-    "strong": "Names the exact mechanism, links failure to waiting_or_movement, and specifies a concrete disproof test.",
-    "partial": "Describes the surface outcome accurately but omits the physical or cognitive limit causing failure.",
-    "misconception": "Treats short-term benchmark speed or user approval as proof of lasting reliability or safety."
+    "strong": "Says the robots arrive faster than retraining can happen. Links the harm to waiting_or_movement. Names a test: compare the dates jobs were cut with the dates retrained workers found new jobs.",
+    "partial": "Says workers lost jobs. Does not explain the gap between fast rollout and slow retraining.",
+    "misconception": "Treats a fast rollout or quick profit as proof that the change helps the whole town."
   },
   "revision_data": {
     "version": 1,
