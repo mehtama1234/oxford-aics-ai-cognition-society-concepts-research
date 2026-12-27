@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mehtama1234.github.io/oxford-aics-ai-cognition-society-concepts-research/sitemap.xml
