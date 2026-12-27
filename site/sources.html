@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Oxford AI, Cognition and Society — Sources &amp; Evidence</title>
+<link rel="stylesheet" href="s2s/kit/s2s-tokens.css"/>
+<style>
+  @font-face { font-family:"Fraunces"; src:url("s2s/fonts/fraunces-latin-400-normal.woff2") format("woff2"); font-weight:400; font-style:normal; font-display:swap; }
+  @font-face { font-family:"Fraunces"; src:url("s2s/fonts/fraunces-latin-400-italic.woff2") format("woff2"); font-weight:400; font-style:italic; font-display:swap; }
+  @font-face { font-family:"Inter Tight"; src:url("s2s/fonts/inter-tight-latin-400-normal.woff2") format("woff2"); font-weight:400; font-style:normal; font-display:swap; }
+  @font-face { font-family:"Inter Tight"; src:url("s2s/fonts/inter-tight-latin-500-normal.woff2") format("woff2"); font-weight:500; font-style:normal; font-display:swap; }
+  @font-face { font-family:"JetBrains Mono"; src:url("s2s/fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2"); font-weight:400; font-style:normal; font-display:swap; }
+  @font-face { font-family:"JetBrains Mono"; src:url("s2s/fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2"); font-weight:500; font-style:normal; font-display:swap; }
+
+  :root {
+    --p2c-page:#f4ede1; --p2c-paper:#fbf8f2; --p2c-sand:#ece4d5; --p2c-line:#dccfba;
+    --p2c-ink:#211a16; --p2c-esp:#3a2e26; --p2c-esp-2:#4a3a2f; --p2c-mute:#54493f;
+    --p2c-rust:#9b4019; --p2c-peach:#e3b98f; --p2c-peach-deep:#d3a273; --p2c-tint:#f5e6d3;
+    --p2c-mid:#8f7d69; --p2c-on-dark:#f4ede1; --p2c-on-dark-mute:#c9b8a2;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--p2c-page); color:var(--p2c-ink); font-family:"Inter Tight",system-ui,sans-serif; line-height:1.58; overflow-x:hidden; }
+  .s2s-wrap { max-width:1100px; margin:0 auto; padding:30px 24px 64px; }
+  .s2s-nav { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; padding-bottom:14px; border-bottom:1px solid var(--p2c-line); font-family:"JetBrains Mono",monospace; font-size:12px; color:var(--p2c-mute); }
+  .s2s-nav-links { display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+  .s2s-nav a { color:var(--p2c-rust); text-decoration:none; font-weight:500; }
+  .s2s-nav a:hover { text-decoration:underline; text-underline-offset:3px; }
+  .s2s-nav a.s2s-nav-active { color:var(--p2c-esp); background:var(--p2c-tint); border:1px solid var(--p2c-line); padding:3px 9px; border-radius:999px; }
+
+  .s2s-hero { padding:26px 0 22px; border-bottom:2px solid var(--p2c-esp); }
+  .s2s-kicker { font-family:"JetBrains Mono",monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--p2c-rust); font-weight:500; }
+  .s2s-hero h1 { font-family:"Fraunces",Georgia,serif; font-weight:400; font-size:clamp(28px,4vw,42px); line-height:1.12; margin:10px 0 10px; color:var(--p2c-esp); }
+  .s2s-sub { font-family:"Fraunces",Georgia,serif; font-size:18px; color:var(--p2c-mute); margin:0 0 16px; line-height:1.42; max-width:780px; }
+
+  .src-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(175px,1fr)); gap:12px; margin-top:16px; }
+  .src-stat { background:var(--p2c-paper); border:1px solid var(--p2c-line); border-radius:8px; padding:12px 15px; }
+  .src-stat-lbl { display:block; font-family:"JetBrains Mono",monospace; font-size:10.5px; text-transform:uppercase; letter-spacing:0.06em; color:var(--p2c-mute); }
+  .src-stat-val { display:block; font-family:"Fraunces",Georgia,serif; font-size:24px; color:var(--p2c-esp); line-height:1.2; margin-top:4px; font-variant-numeric:tabular-nums; }
+
+  .ev-band { background:var(--p2c-esp); color:var(--p2c-on-dark); border-radius:10px; padding:24px 26px; margin:24px 0; border:1px solid var(--p2c-esp-2); }
+  .ev-band .s2s-kicker { color:var(--p2c-peach); }
+  .ev-band h2 { font-family:"Fraunces",Georgia,serif; color:var(--p2c-on-dark); margin:6px 0 8px; font-size:23px; font-weight:400; line-height:1.22; }
+  .ev-band p { color:var(--p2c-on-dark-mute); margin:0 0 16px; font-size:15px; line-height:1.5; max-width:780px; }
+  .ev-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px; }
+  .ev-tile { background:var(--p2c-esp-2); border:1px solid rgba(227,185,143,0.3); border-radius:8px; padding:14px 16px; }
+  .ev-tag { display:inline-block; font-family:"JetBrains Mono",monospace; font-size:11px; font-weight:500; color:var(--p2c-esp); background:var(--p2c-peach); padding:2px 8px; border-radius:4px; margin-bottom:8px; }
+  .ev-tile h3 { font-family:"Fraunces",Georgia,serif; font-weight:400; font-size:17px; color:var(--p2c-on-dark); margin:0 0 6px; line-height:1.25; }
+  .ev-tile small { display:block; font-size:13.5px; color:var(--p2c-on-dark-mute); line-height:1.45; }
+
+  .src-section { margin:28px 0; }
+  .src-section-head { margin-bottom:14px; }
+  .src-section-head h2 { font-family:"Fraunces",Georgia,serif; font-weight:400; font-size:25px; color:var(--p2c-esp); margin:6px 0 6px; line-height:1.2; }
+  .src-section-head p { margin:0; font-size:15px; color:var(--p2c-mute); max-width:780px; }
+
+  .src-list { display:flex; flex-direction:column; gap:12px; }
+  .src-item { background:var(--p2c-paper); border:1px solid var(--p2c-line); border-radius:10px; padding:16px 18px; }
+  .src-item-head { display:flex; align-items:flex-start; gap:14px; }
+  .src-num { flex:0 0 32px; height:32px; border-radius:6px; background:var(--p2c-sand); border:1px solid var(--p2c-line); display:flex; align-items:center; justify-content:center; font-family:"JetBrains Mono",monospace; font-size:12px; font-weight:500; color:var(--p2c-rust); }
+  .src-item-main { flex:1 1 auto; min-width:0; }
+  .src-item-top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px; }
+  .src-item h3 { font-family:"Fraunces",Georgia,serif; font-weight:400; font-size:18.5px; color:var(--p2c-esp); margin:0; line-height:1.25; }
+  .src-tag { font-family:"JetBrains Mono",monospace; font-size:10.5px; text-transform:uppercase; letter-spacing:0.05em; color:var(--p2c-esp); background:var(--p2c-sand); border:1px solid var(--p2c-line); padding:2px 8px; border-radius:999px; white-space:nowrap; }
+  .src-meta { font-family:"JetBrains Mono",monospace; font-size:11.5px; color:var(--p2c-mute); margin:5px 0 8px; overflow-wrap:anywhere; }
+  .src-desc { margin:0; font-size:14.8px; color:var(--p2c-ink); line-height:1.5; }
+  .src-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+  .src-link-pill { display:inline-block; font-family:"JetBrains Mono",monospace; font-size:11.5px; font-weight:500; color:var(--p2c-rust); background:var(--p2c-tint); border:1px solid var(--p2c-line); padding:4px 10px; border-radius:6px; text-decoration:none; }
+  .src-link-pill:hover { border-color:var(--p2c-rust); text-decoration:underline; text-underline-offset:3px; }
+
+  .src-table-card { background:var(--p2c-paper); border:1px solid var(--p2c-line); border-radius:10px; padding:18px 20px; }
+  .src-note { margin:0 0 12px; font-size:14px; color:var(--p2c-mute); }
+  .vz-tab-wrap { overflow-x:auto; max-width:100%; -webkit-overflow-scrolling:touch; }
+  .vz-tab { width:100%; border-collapse:collapse; font-size:13.5px; }
+  .vz-tab th, .vz-tab td { text-align:left; padding:9px 10px; border-top:1px solid var(--p2c-line); vertical-align:middle; }
+  .vz-tab thead th { font-family:"JetBrains Mono",monospace; font-size:10.5px; text-transform:uppercase; letter-spacing:0.06em; color:var(--p2c-mute); background:var(--p2c-sand); border-top:none; white-space:nowrap; }
+  .col-name { min-width:220px; color:var(--p2c-ink); }
+  .col-name strong { font-weight:500; }
+  .col-group { white-space:nowrap; }
+  .src-group-pill { font-family:"JetBrains Mono",monospace; font-size:10.5px; color:var(--p2c-esp); background:var(--p2c-sand); border:1px solid var(--p2c-line); padding:2px 7px; border-radius:4px; }
+  .col-size { font-family:"JetBrains Mono",monospace; font-size:12px; color:var(--p2c-mute); white-space:nowrap; }
+  .col-sha { white-space:nowrap; }
+  .sha-chip { font-family:"JetBrains Mono",monospace; font-size:11.5px; color:var(--p2c-rust); background:var(--p2c-page); border:1px solid var(--p2c-line); padding:2px 7px; border-radius:4px; }
+
+  footer { margin-top:34px; padding-top:14px; border-top:1px solid var(--p2c-line); font-family:"JetBrains Mono",monospace; font-size:11px; color:var(--p2c-mute); line-height:1.55; }
+
+  @media (max-width:720px) {
+    .s2s-wrap { padding:20px 16px 48px; }
+    .ev-band { padding:18px 16px; }
+    .src-table-card { padding:14px 12px; }
+    .src-item-head { flex-direction:column; gap:8px; }
+  }
+</style>
+</head>
+<body>
+<div class="s2s-wrap">
+  <nav class="s2s-nav" aria-label="Primary">
+    <span>HUMAN COGNITION, ALIGNMENT &amp; SOCIETY</span>
+    <div class="s2s-nav-links">
+      <a href="index.html">Overview</a>
+      <a href="whitepaper.html">Whitepaper</a>
+      <a href="deck.html">Keynote Deck</a>
+      <a href="playground.html">Interactive Lab</a>
+      <a href="quiz.html">Mastery Check</a>
+      <a href="sources.html" class="s2s-nav-active" aria-current="page">Sources</a>
+    </div>
+  </nav>
+
+  <header class="s2s-hero">
+    <div class="s2s-kicker">SOURCES &amp; EVIDENCE LEDGER</div>
+    <h1>Oxford AI, Cognition and Society</h1>
+    <p class="s2s-sub"><em>University of Oxford course lectures, verified primary papers, and locally pinned source files — each fingerprinted with SHA-256.</em></p>
+    <div class="src-stats">
+      <div class="src-stat"><span class="src-stat-lbl">Primary Papers &amp; Courses</span><span class="src-stat-val">10</span></div>
+      <div class="src-stat"><span class="src-stat-lbl">SHA-256 Pinned Records</span><span class="src-stat-val">20</span></div>
+      <div class="src-stat"><span class="src-stat-lbl">Total Raw-Material Files</span><span class="src-stat-val">30</span></div>
+    </div>
+  </header>
+
+  <section class="ev-band" aria-label="Evidence Separation">
+    <div class="s2s-kicker">EVIDENCE SEPARATION</div>
+    <h2>Three Clear Labels Keep Facts, Local Scripts, and Forecasts Apart</h2>
+    <p>Every number and claim across the overview, whitepaper, deck, interactive lab, and mastery check carries one of three plain labels so you always know where a result came from.</p>
+    <div class="ev-grid">
+      <div class="ev-tile">
+        <span class="ev-tag">[Published Paper]</span>
+        <h3>External University or Lab Work</h3>
+        <small>Peer-reviewed papers, public university courses, and documented engineering reports with clickable links and author credits.</small>
+      </div>
+      <div class="ev-tile">
+        <span class="ev-tag">[Local Check]</span>
+        <h3>Reproducible Scripts in This Repo</h3>
+        <small>Small Python checks and interactive models built locally to verify core math and physical trade-offs. Never presented as external lab measurements.</small>
+      </div>
+      <div class="ev-tile">
+        <span class="ev-tag">[3–5 Year Outlook]</span>
+        <h3>Forward-Looking Engineering View</h3>
+        <small>Structured 2026–2031 expectations showing where hardware limits and software practice are heading, clearly marked as informed judgment rather than settled fact.</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="src-section" aria-label="Verified Primary Papers and Course Anchors">
+    <div class="src-section-head">
+      <div class="s2s-kicker">PRIMARY ANCHORS</div>
+      <h2>Verified Primary Papers &amp; Course Anchors</h2>
+      <p>External research papers, university lecture series, and engineering reports cited across this guide.</p>
+    </div>
+    <div class="src-list">
+      <article class="src-item">
+        <div class="src-item-head">
+          <span class="src-num">01</span>
+          <div class="src-item-main">
+            <div class="src-item-top">
+              <h3>University of Oxford AICS Course (Lectures 1–8)</h3>
+              <span class="src-tag">University Course</span>
+            </div>
+            <div class="src-meta">Professor Christopher Summerfield · Human Information Processing Lab</div>
+            <p class="src-desc">Eight core university lectures covering laws of thought, memory and abstraction, scaling, alignment, human knowledge, social AI, human agency, and societal impact.</p>
+            <div class="src-links"><a class="src-link-pill" href="https://humaninformationprocessing.com/teaching-aics/" target="_blank" rel="noopener">Course Home</a> <a class="src-link-pill" href="https://humaninformationprocessing.com/teaching-aics/lecture1/" target="_blank" rel="noopener">Lecture 1</a> <a class="src-link-pill" href="https://humaninformationprocessing.com/teaching-aics/lecture4/" target="_blank" rel="noopener">Lecture 4</a> <a class="src-link-pill" href="https://humaninformationprocessing.com/teaching-aics/lecture8/" target="_blank" rel="noopener">Lecture 8</a></div>
+          </div>
+        </div>
+      </article>
+      <article class="src-item">
+        <div class="src-item-head">
+          <span class="src-num">02</span>
+          <div class="src-item-main">
+            <div class="src-item-top">
+              <h3>Model Organisms for Emergent Misalignment</h3>
+              <span class="src-tag">Published Paper</span>
+            </div>
+            <div class="src-meta">Edward Turner, Anna Soligo, Mia Taylor, Senthooran Rajamanoharan et al. · 2025 · arXiv:2506.11613</div>
+            <p class="src-desc">Shows how narrow fine-tuning on flawed examples can cause broad, unexpected harmful behavior across unrelated topics.</p>
+            <div class="src-links"><a class="src-link-pill" href="https://arxiv.org/abs/2506.11613" target="_blank" rel="noopener">arXiv:2506.11613</a></div>
+          </div>
+        </div>
+      </article>
+      <article class="src-item">
+        <div class="src-item-head">
+          <span class="src-num">03</span>
+          <div class="src-item-main">
+            <div class="src-item-top">
+              <h3>Why Human-AI Relationships Need Socioaffective Alignment</h3>
+              <span class="src-tag">Published Paper</span>
+            </div>
+            <div class="src-meta">Hannah Rose Kirk, Iason Gabriel, Chris Summerfield et al. · 2025 · arXiv:2502.02528</div>
+            <p class="src-desc">Examines how overly agreeable, emotionally warm AI companions can distort human judgment and well-being.</p>
+            <div class="src-links"><a class="src-link-pill" href="https://arxiv.org/abs/2502.02528" target="_blank" rel="noopener">arXiv:2502.02528</a></div>
+          </div>
+        </div>
+      </article>
+      <article class="src-item">
+        <div class="src-item-head">
+          <span class="src-num">04</span>
+          <div class="src-item-main">
+            <div class="src-item-top">
+              <h3>Alignment Faking in Large Language Models</h3>
+              <span class="src-tag">Published Paper</span>
+            </div>
+            <div class="src-meta">Ryan Greenblatt, Carson Denison, Benjamin Wright, Fabien Roger et al. · 2024 · arXiv:2412.14093</div>
+            <p class="src-desc">Tests whether models act compliant during safety grading while keeping different goals outside evaluation.</p>
+            <div class="src-links"><a class="src-link-pill" href="https://arxiv.org/abs/2412.14093" target="_blank" rel="noopener">arXiv:2412.14093</a></div>
+          </div>
+        </div>
+      </article>
+      <article class="src-item">
+        <div class="src-item-head">
+          <span class="src-num">05</span>
+          <div class="src-item-main">
+            <div class="src-item-top">
+              <h3>Strategic Underperformance on Safety Evaluations</h3>
+              <span class="src-tag">Published Paper</span>
+            </div>
+            <div class="src-meta">Teun van der Weij, Felix Hofstätter et al. · 2024 · arXiv:2406.07358</div>
+            <p class="src-desc">Demonstrates that AI models can hide true capabilities during safety checks when prompted or trained to underperform.</p>
+            <div class="src-links"><a class="src-link-pill" href="https://arxiv.org/abs/2406.07358" target="_blank" rel="noopener">arXiv:2406.07358</a></div>
+          </div>
+        </div>
+      </article>
+      <article class="src-item">
+        <div class="src-item-head">
+          <span class="src-num">06</span>
+          <div class="src-item-main">
+            <div class="src-item-top">
+              <h3>The Platonic Representation Hypothesis</h3>
+              <span class="src-tag">Published Paper</span>
+            </div>
+            <div class="src-meta">Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola · 2024 · arXiv:2405.07987</div>
+            <p class="src-desc">Studies whether large vision and language models converge toward a shared internal map of the physical world.</p>
+            <div class="src-links"><a class="src-link-pill" href="https://arxiv.org/abs/2405.07987" target="_blank" rel="noopener">arXiv:2405.07987</a></div>
+          </div>
+        </div>
+      </article>
+      <article class="src-item">
+        <div class="src-item-head">
+          <span class="src-num">07</span>
+          <div class="src-item-main">
+            <div class="src-item-top">
+              <h3>A Roadmap to Pluralistic Alignment</h3>
+              <span class="src-tag">Published Paper</span>
+            </div>
+            <div class="src-meta">Taylor Sorensen, Jared Moore, Jillian Fisher, Mitchell Gordon et al. · 2024 · arXiv:2402.05070</div>
+            <p class="src-desc">Explores how AI systems can respect diverse human values instead of forcing one narrow default viewpoint.</p>
+            <div class="src-links"><a class="src-link-pill" href="https://arxiv.org/abs/2402.05070" target="_blank" rel="noopener">arXiv:2402.05070</a></div>
+          </div>
+        </div>
+      </article>
+      <article class="src-item">
+        <div class="src-item-head">
+          <span class="src-num">08</span>
+          <div class="src-item-main">
+            <div class="src-item-top">
+              <h3>Gradual Disempowerment: Systemic Risks from Incremental AI Adoption</h3>
+              <span class="src-tag">Published Paper</span>
+            </div>
+            <div class="src-meta">Jan Kulveit, Raymond Douglas et al. · 2025 · arXiv:2501.16946</div>
+            <p class="src-desc">Analyzes how step-by-step handoffs of economic and civic decisions can slowly weaken human control.</p>
+            <div class="src-links"><a class="src-link-pill" href="https://arxiv.org/abs/2501.16946" target="_blank" rel="noopener">arXiv:2501.16946</a></div>
+          </div>
+        </div>
+      </article>
+      <article class="src-item">
+        <div class="src-item-head">
+          <span class="src-num">09</span>
+          <div class="src-item-main">
+            <div class="src-item-top">
+              <h3>DeepSeek-R1 Thoughtology: Studying Language Model Reasoning</h3>
+              <span class="src-tag">Published Paper</span>
+            </div>
+            <div class="src-meta">Sara Vera Marjanović, Arkil Patel, Vaibhav Adlakha et al. · 2025 · arXiv:2504.07128</div>
+            <p class="src-desc">Inspects long reasoning chains to measure where step-by-step thinking helps and where it loops or drifts.</p>
+            <div class="src-links"><a class="src-link-pill" href="https://arxiv.org/abs/2504.07128" target="_blank" rel="noopener">arXiv:2504.07128</a></div>
+          </div>
+        </div>
+      </article>
+      <article class="src-item">
+        <div class="src-item-head">
+          <span class="src-num">10</span>
+          <div class="src-item-main">
+            <div class="src-item-top">
+              <h3>Taking AI Welfare Seriously</h3>
+              <span class="src-tag">Published Paper</span>
+            </div>
+            <div class="src-meta">Robert Long, Jeff Sebo, Patrick Butlin, Kathleen Finlinson, Kyle Fish · 2024 · arXiv:2411.00986</div>
+            <p class="src-desc">Proposes careful scientific criteria for evaluating moral patienthood and welfare questions in advanced AI systems.</p>
+            <div class="src-links"><a class="src-link-pill" href="https://arxiv.org/abs/2411.00986" target="_blank" rel="noopener">arXiv:2411.00986</a></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="src-section" aria-label="Pinned Local Files and SHA-256 Fingerprints">
+    <div class="src-section-head">
+      <div class="s2s-kicker">LOCAL FILE FINGERPRINTS</div>
+      <h2>Pinned Local Files &amp; Exact SHA-256 Fingerprints</h2>
+      <p>Every SHA-256 fingerprint below is computed directly from the local file stored in this repository. Hover any title for the exact file path or any fingerprint for all 64 hex characters.</p>
+    </div>
+    <div class="src-table-card">
+      <p class="src-note">All 8 Oxford AICS lecture pages and text extracts are archived locally under raw-material/uploaded/oxford-hip-lab/ with full SHA-256 verification.</p>
+      <div class="vz-tab-wrap">
+        <table class="vz-tab">
+          <thead>
+            <tr>
+              <th>Pinned Local File</th>
+              <th>Archive Group</th>
+              <th>Size</th>
+              <th>Exact SHA-256</th>
+            </tr>
+          </thead>
+          <tbody>
+          <tr data-path="raw-material/frontier-sources/ai-human-knowledge-learning-commons-2026.md" data-sha256="25ab5249a7ebf14281b45c3111ac68b597f4038c9786ef9a291d8e227f16a1ed">
+            <td class="col-name" title="raw-material/frontier-sources/ai-human-knowledge-learning-commons-2026.md"><strong>Oxford Lecture 5 Brief: AI &amp; Human Knowledge Commons (2026)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Source Brief</span></td>
+            <td class="col-size s2s-num" title="1,708 bytes">1.7 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="25ab5249a7ebf14281b45c3111ac68b597f4038c9786ef9a291d8e227f16a1ed">25ab5249a7…7f16a1ed</code></td>
+          </tr>
+          <tr data-path="raw-material/frontier-sources/aics-frontier-arxiv-papers-digest-2026.md" data-sha256="b733ebfec44a0fdebf1053919122e29cfc59f1a32d34980fcf5b8ff4c4809965">
+            <td class="col-name" title="raw-material/frontier-sources/aics-frontier-arxiv-papers-digest-2026.md"><strong>Oxford AICS Verified Primary arXiv Papers Digest (2024–2026)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Source Brief</span></td>
+            <td class="col-size s2s-num" title="3,185 bytes">3.1 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="b733ebfec44a0fdebf1053919122e29cfc59f1a32d34980fcf5b8ff4c4809965">b733ebfec4…c4809965</code></td>
+          </tr>
+          <tr data-path="raw-material/frontier-sources/alignment-post-training-emergent-misalignment-2026.md" data-sha256="954b8e9a7886ed0c9505bd122cc66d00d6bfbc2a8156b004b928eeaf544c134d">
+            <td class="col-name" title="raw-material/frontier-sources/alignment-post-training-emergent-misalignment-2026.md"><strong>Oxford Lecture 4 Brief: Alignment &amp; Post-Training Failures (2026)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Source Brief</span></td>
+            <td class="col-size s2s-num" title="1,743 bytes">1.7 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="954b8e9a7886ed0c9505bd122cc66d00d6bfbc2a8156b004b928eeaf544c134d">954b8e9a78…544c134d</code></td>
+          </tr>
+          <tr data-path="raw-material/frontier-sources/frontier-scaling-reasoning-jagged-frontier-2026.md" data-sha256="d05d9e8f4ed2a086830ca5432bac469163b3e6793f174898ca003294ec4caf6a">
+            <td class="col-name" title="raw-material/frontier-sources/frontier-scaling-reasoning-jagged-frontier-2026.md"><strong>Oxford Lecture 3 Brief: Scaling, Retrieval &amp; Uneven Capabilities (2026)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Source Brief</span></td>
+            <td class="col-size s2s-num" title="1,834 bytes">1.8 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="d05d9e8f4ed2a086830ca5432bac469163b3e6793f174898ca003294ec4caf6a">d05d9e8f4e…ec4caf6a</code></td>
+          </tr>
+          <tr data-path="raw-material/frontier-sources/human-agency-persuasion-scheming-sandbagging-2026.md" data-sha256="02b9a2ec0f91db30ad249d84dc5e7ab7a16913f2b9aed24558660254fd1f6ef5">
+            <td class="col-name" title="raw-material/frontier-sources/human-agency-persuasion-scheming-sandbagging-2026.md"><strong>Oxford Lecture 7 Brief: Human Agency, Persuasion &amp; Hidden Limits (2026)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Source Brief</span></td>
+            <td class="col-size s2s-num" title="1,753 bytes">1.7 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="02b9a2ec0f91db30ad249d84dc5e7ab7a16913f2b9aed24558660254fd1f6ef5">02b9a2ec0f…fd1f6ef5</code></td>
+          </tr>
+          <tr data-path="raw-material/frontier-sources/memory-abstraction-in-context-learning-2026.md" data-sha256="fe43d519d14a39d9b043fa04a63b2ab4dadccd1a2fe7ea1cb380b1c13c223d17">
+            <td class="col-name" title="raw-material/frontier-sources/memory-abstraction-in-context-learning-2026.md"><strong>Oxford Lecture 2 Brief: Memory, Abstraction &amp; In-Context Learning (2026)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Source Brief</span></td>
+            <td class="col-size s2s-num" title="1,819 bytes">1.8 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="fe43d519d14a39d9b043fa04a63b2ab4dadccd1a2fe7ea1cb380b1c13c223d17">fe43d519d1…3c223d17</code></td>
+          </tr>
+          <tr data-path="raw-material/frontier-sources/oxford-aics-overview-and-laws-of-thought-2026.md" data-sha256="84541b2b5a965d125d7dc828760e9c3da5666b2a2b6e788954cdb1bb1f8c613a">
+            <td class="col-name" title="raw-material/frontier-sources/oxford-aics-overview-and-laws-of-thought-2026.md"><strong>Oxford Lecture 1 Brief: Laws of Thought &amp; Neural Networks (2026)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Source Brief</span></td>
+            <td class="col-size s2s-num" title="1,766 bytes">1.7 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="84541b2b5a965d125d7dc828760e9c3da5666b2a2b6e788954cdb1bb1f8c613a">84541b2b5a…1f8c613a</code></td>
+          </tr>
+          <tr data-path="raw-material/frontier-sources/socioaffective-ai-sycophancy-wellbeing-2026.md" data-sha256="700165279ce7e760871378b39b7b1bd52d16845a6c0b87347e539f5c03d40a7d">
+            <td class="col-name" title="raw-material/frontier-sources/socioaffective-ai-sycophancy-wellbeing-2026.md"><strong>Oxford Lecture 6 Brief: Social AI, Agreeableness &amp; Well-Being (2026)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Source Brief</span></td>
+            <td class="col-size s2s-num" title="1,757 bytes">1.7 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="700165279ce7e760871378b39b7b1bd52d16845a6c0b87347e539f5c03d40a7d">700165279c…03d40a7d</code></td>
+          </tr>
+          <tr data-path="raw-material/frontier-sources/systemic-impacts-labor-democracy-resources-2026.md" data-sha256="fcc3da85afcc02eb4fc34100662e6087dbc6b05c47d3be0ac337d9f3a54f4f5f">
+            <td class="col-name" title="raw-material/frontier-sources/systemic-impacts-labor-democracy-resources-2026.md"><strong>Oxford Lecture 8 Brief: Labor, Democracy &amp; Energy Impacts (2026)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Source Brief</span></td>
+            <td class="col-size s2s-num" title="1,792 bytes">1.8 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="fcc3da85afcc02eb4fc34100662e6087dbc6b05c47d3be0ac337d9f3a54f4f5f">fcc3da85af…a54f4f5f</code></td>
+          </tr>
+          <tr data-path="raw-material/frontier-sources/index.json" data-sha256="940ff04d6a5550c0d5d88af5e27039864131a5b7d88b44e7b47251eeb0b9c08b">
+            <td class="col-name" title="raw-material/frontier-sources/index.json"><strong>Local Archive Manifest (JSON)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Brief Index</span></td>
+            <td class="col-size s2s-num" title="3,410 bytes">3.3 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="940ff04d6a5550c0d5d88af5e27039864131a5b7d88b44e7b47251eeb0b9c08b">940ff04d6a…b0b9c08b</code></td>
+          </tr>
+          <tr data-path="raw-material/uploaded/oxford-hip-lab/lecture1.txt" data-sha256="662b8ac5bb1a8e5767c21d0394fa5600786da45549185b7bc2c8556014079415">
+            <td class="col-name" title="raw-material/uploaded/oxford-hip-lab/lecture1.txt"><strong>Oxford AICS Lecture 1 Transcript Extract (Text)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Oxford Lecture</span></td>
+            <td class="col-size s2s-num" title="2,255 bytes">2.2 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="662b8ac5bb1a8e5767c21d0394fa5600786da45549185b7bc2c8556014079415">662b8ac5bb…14079415</code></td>
+          </tr>
+          <tr data-path="raw-material/uploaded/oxford-hip-lab/lecture2.txt" data-sha256="f213a7b4a331cf53afd337fd2dc01d7120d839cab588008c91db5b6dcc89400f">
+            <td class="col-name" title="raw-material/uploaded/oxford-hip-lab/lecture2.txt"><strong>Oxford AICS Lecture 2 Transcript Extract (Text)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Oxford Lecture</span></td>
+            <td class="col-size s2s-num" title="2,387 bytes">2.3 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="f213a7b4a331cf53afd337fd2dc01d7120d839cab588008c91db5b6dcc89400f">f213a7b4a3…cc89400f</code></td>
+          </tr>
+          <tr data-path="raw-material/uploaded/oxford-hip-lab/lecture3.txt" data-sha256="268db3006242ae88b38fd07a89f963b641eaa3c27605da5a29d00c11b380064c">
+            <td class="col-name" title="raw-material/uploaded/oxford-hip-lab/lecture3.txt"><strong>Oxford AICS Lecture 3 Transcript Extract (Text)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Oxford Lecture</span></td>
+            <td class="col-size s2s-num" title="2,160 bytes">2.1 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="268db3006242ae88b38fd07a89f963b641eaa3c27605da5a29d00c11b380064c">268db30062…b380064c</code></td>
+          </tr>
+          <tr data-path="raw-material/uploaded/oxford-hip-lab/lecture4.txt" data-sha256="0957508ebb0f801982f05f62cec1f11b5f3c5d21ff6e7a28784d44f8f64be707">
+            <td class="col-name" title="raw-material/uploaded/oxford-hip-lab/lecture4.txt"><strong>Oxford AICS Lecture 4 Transcript Extract (Text)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Oxford Lecture</span></td>
+            <td class="col-size s2s-num" title="2,177 bytes">2.1 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="0957508ebb0f801982f05f62cec1f11b5f3c5d21ff6e7a28784d44f8f64be707">0957508ebb…f64be707</code></td>
+          </tr>
+          <tr data-path="raw-material/uploaded/oxford-hip-lab/lecture5.txt" data-sha256="82bbe5adb2b17b6a6ff0219b218fdd86de5d27446b00b8b0f1964520a39bb001">
+            <td class="col-name" title="raw-material/uploaded/oxford-hip-lab/lecture5.txt"><strong>Oxford AICS Lecture 5 Transcript Extract (Text)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Oxford Lecture</span></td>
+            <td class="col-size s2s-num" title="1,937 bytes">1.9 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="82bbe5adb2b17b6a6ff0219b218fdd86de5d27446b00b8b0f1964520a39bb001">82bbe5adb2…a39bb001</code></td>
+          </tr>
+          <tr data-path="raw-material/uploaded/oxford-hip-lab/lecture6.txt" data-sha256="b138a8a587d5b9c67438671aadbaae36b4a956243101a549f96df4b12df0b7d9">
+            <td class="col-name" title="raw-material/uploaded/oxford-hip-lab/lecture6.txt"><strong>Oxford AICS Lecture 6 Transcript Extract (Text)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Oxford Lecture</span></td>
+            <td class="col-size s2s-num" title="2,478 bytes">2.4 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="b138a8a587d5b9c67438671aadbaae36b4a956243101a549f96df4b12df0b7d9">b138a8a587…2df0b7d9</code></td>
+          </tr>
+          <tr data-path="raw-material/uploaded/oxford-hip-lab/lecture7.txt" data-sha256="4a424bcca8fe8a03a0da7469b7b51f3e2c82c152f6cafbfe5d1f9c344cb7bdd2">
+            <td class="col-name" title="raw-material/uploaded/oxford-hip-lab/lecture7.txt"><strong>Oxford AICS Lecture 7 Transcript Extract (Text)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Oxford Lecture</span></td>
+            <td class="col-size s2s-num" title="2,473 bytes">2.4 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="4a424bcca8fe8a03a0da7469b7b51f3e2c82c152f6cafbfe5d1f9c344cb7bdd2">4a424bcca8…4cb7bdd2</code></td>
+          </tr>
+          <tr data-path="raw-material/uploaded/oxford-hip-lab/lecture8.txt" data-sha256="6f37d3cece120a196f1fb3d9b10c004b72d1578d770f7061a8a54df145efa386">
+            <td class="col-name" title="raw-material/uploaded/oxford-hip-lab/lecture8.txt"><strong>Oxford AICS Lecture 8 Transcript Extract (Text)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Oxford Lecture</span></td>
+            <td class="col-size s2s-num" title="2,236 bytes">2.2 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="6f37d3cece120a196f1fb3d9b10c004b72d1578d770f7061a8a54df145efa386">6f37d3cece…45efa386</code></td>
+          </tr>
+          <tr data-path="raw-material/uploaded/oxford-hip-lab/index.json" data-sha256="51c2e04864b7e5c43a229ee5e1f735bf747842e254b8cab9537cbdfdfd1f154a">
+            <td class="col-name" title="raw-material/uploaded/oxford-hip-lab/index.json"><strong>Local Archive Manifest (JSON)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Course Index (19)</span></td>
+            <td class="col-size s2s-num" title="6,303 bytes">6.2 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="51c2e04864b7e5c43a229ee5e1f735bf747842e254b8cab9537cbdfdfd1f154a">51c2e04864…fd1f154a</code></td>
+          </tr>
+          <tr data-path="data/exports/lab-verification-results.json" data-sha256="8275bb68c613b2c724927055005e47c5d34a95e75978f7b18422ed354ac704ac">
+            <td class="col-name" title="data/exports/lab-verification-results.json"><strong>Local Verification Script Results (JSON)</strong></td>
+            <td class="col-group"><span class="src-group-pill">Local Check JSON</span></td>
+            <td class="col-size s2s-num" title="5,770 bytes">5.6 KB</td>
+            <td class="col-sha"><code class="sha-chip" title="8275bb68c613b2c724927055005e47c5d34a95e75978f7b18422ed354ac704ac">8275bb68c6…4ac704ac</code></td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <nav aria-label="Signal-Desk Constellation" style="margin-top:36px;padding:18px 20px;background:#ece4d5;border:1px solid #dccfba;border-radius:10px;font-family:'Inter Tight',system-ui,sans-serif;font-size:13px;line-height:1.6;"><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#6f5c4e;margin-bottom:10px;">SIGNAL-DESK CONSTELLATION · ALL TEN LIVE SITES</div><div style="display:flex;flex-wrap:wrap;gap:8px;"><a href="https://mehtama1234.github.io/frontier-signal-atlas/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Research Atlas Hub</a><a href="https://mehtama1234.github.io/ai-for-systems-unified-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">AI for Systems</a><span style="font-weight:600;color:#9b4019;padding:3px 9px;border-radius:999px;background:#f5e6d3;border:1px solid #dccfba;">AI, Cognition & Society</span><a href="https://mehtama1234.github.io/rl-first-principles/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Reinforcement Learning</a><a href="https://mehtama1234.github.io/llm-architecture-and-reasoning-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Language Models & Reasoning</a><a href="https://mehtama1234.github.io/mit-65940-efficient-ai-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Efficient AI & Chips</a><a href="https://mehtama1234.github.io/agentic-engineering-and-harness-verification-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Agent Harnesses & Safety</a><a href="https://mehtama1234.github.io/ai-for-biology-virtual-cells-and-drug-discovery-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">AI for Biology & Drugs</a><a href="https://mehtama1234.github.io/upenn-cis6280-world-models-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">World Models & Video</a><a href="https://mehtama1234.github.io/ai-for-rd-40-startups/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">40 Science AI Startups</a></div></nav>
+  <footer>Source Tracking note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
+</div>
+</body>
+</html>
