@@ -1,0 +1,18 @@
+{
+  "handoff": {
+    "schema_version": "mission-spec-handoff.v1",
+    "mission_id": "mission-oxford-aics-ai-cognition-society-concepts-research-drawing-set",
+    "source_repo": "oxford-aics-ai-cognition-society-concepts-research",
+    "source_path": "signal-desk.json",
+    "source_sha256": "b75c42aa549313e9b9d7337f4bad75901e37a9c0177d607038686e3289a6709f",
+    "target_product": "citedesk",
+    "fundamental_limit": "incentive_or_proxy_gap",
+    "objective": "Four interlocking products built on one shared evidence-pinned kernel for oxford-aics-ai-cognition-society-concepts-research.",
+    "max_budget_usd": 25.0,
+    "max_latency_ms": 5000,
+    "payload_sha256": "d0e3cc8c3e498e618b34b2ff43ee5a3339e2ab3c0b4ab1374efd6e31966550f1"
+  },
+  "handoff_b64": "eyJmdW5kYW1lbnRhbF9saW1pdCI6ImluY2VudGl2ZV9vcl9wcm94eV9nYXAiLCJtYXhfYnVkZ2V0X3VzZCI6MjUuMCwibWF4X2xhdGVuY3lfbXMiOjUwMDAsIm1pc3Npb25faWQiOiJtaXNzaW9uLW94Zm9yZC1haWNzLWFpLWNvZ25pdGlvbi1zb2NpZXR5LWNvbmNlcHRzLXJlc2VhcmNoLWRyYXdpbmctc2V0Iiwib2JqZWN0aXZlIjoiRm91ciBpbnRlcmxvY2tpbmcgcHJvZHVjdHMgYnVpbHQgb24gb25lIHNoYXJlZCBldmlkZW5jZS1waW5uZWQga2VybmVsIGZvciBveGZvcmQtYWljcy1haS1jb2duaXRpb24tc29jaWV0eS1jb25jZXB0cy1yZXNlYXJjaC4iLCJwYXlsb2FkX3NoYTI1NiI6ImQwZTNjYzhjM2U0OThlNjE4YjM0YjJmZjQzZWU1YTMzMzllMmFiM2MwYjRhYjEzNzRlZmQ2ZTMxOTY2NTUwZjEiLCJzY2hlbWFfdmVyc2lvbiI6Im1pc3Npb24tc3BlYy1oYW5kb2ZmLnYxIiwic291cmNlX3BhdGgiOiJzaWduYWwtZGVzay5qc29uIiwic291cmNlX3JlcG8iOiJveGZvcmQtYWljcy1haS1jb2duaXRpb24tc29jaWV0eS1jb25jZXB0cy1yZXNlYXJjaCIsInNvdXJjZV9zaGEyNTYiOiJiNzVjNDJhYTU0OTMxM2U5YjlkNzMzN2Y0YmFkNzU5MDFlMzdhOWMwMTc3ZDYwNzAzODY4NmUzMjg5YTY3MDlmIiwidGFyZ2V0X3Byb2R1Y3QiOiJjaXRlZGVzayJ9",
+  "review_status": "draft_awaiting_meaning_review",
+  "claims_allowed": false
+}
